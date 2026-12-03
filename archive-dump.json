@@ -1,0 +1,2005 @@
+{
+  "generatedAt": "2026-12-03T13:45:35.209Z",
+  "snapshotMeta": {
+    "sourceFile": "ORIGINAL.html",
+    "bytes": 520916,
+    "lines": 5559,
+    "serverMachineId": "WEB1860",
+    "estimatedSnapshotDate": "~2019-03-29 (from pubads_impl_2019032901.js & latest chat Mar 26)",
+    "regionHint": "adservice.google.com.vn",
+    "deviceType": "computer",
+    "locale": "en_us"
+  },
+  "account": {
+    "username": "wikiepeidia",
+    "userId": "186311650",
+    "isUnder13": false,
+    "ageBracketLabel": "wikiepeidia: 13+",
+    "adTargetingAge": "13",
+    "adTargetingGender": "Male",
+    "membershipClass": "Non-BC (Free)",
+    "robuxBalance": "0",
+    "unreadMessagesCount": 140,
+    "friendRequestsCount": 266,
+    "totalFriendsShown": "200",
+    "unreadChatConversations": 3,
+    "originalAvatarUrl": "https://t6.rbxcdn.com/055b04a6d0f845cc959832fc818898f4"
+  },
+  "stats": {
+    "visibleHomeFriends": 9,
+    "totalUniqueDiscoveredUsers": 42,
+    "totalChatConversations": 30,
+    "unreadChats": 3,
+    "groupChats": 2,
+    "directChats": 28,
+    "march5BroadcastChats": 25,
+    "totalGameCards": 24,
+    "uniqueHomeGames": 21,
+    "hiddenPlaceIdsFound": 7,
+    "environmentUrlsCount": 47
+  },
+  "friendsList": [
+    {
+      "userId": "549039236",
+      "username": "133EnchantedRedPro",
+      "profileUrl": "/users/549039236/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t2.rbxcdn.com/4d792bc7a5a18bb70603da66212f64a0"
+    },
+    {
+      "userId": "14301129",
+      "username": "1evilzombie1",
+      "profileUrl": "/users/14301129/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t6.rbxcdn.com/9e76720b7d793ce46c2c85cd8873377f"
+    },
+    {
+      "userId": "220916862",
+      "username": "25aavila16576",
+      "profileUrl": "/users/220916862/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t0.rbxcdn.com/1fe45a20296cc117a9ecd17d7f5057d7"
+    },
+    {
+      "userId": "500772853",
+      "username": "360NOSOPE_REPORTED",
+      "profileUrl": "/users/500772853/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t4.rbxcdn.com/469fc1ae29ca26ec383b82909a21340f"
+    },
+    {
+      "userId": "289900428",
+      "username": "aeiou09090909",
+      "profileUrl": "/users/289900428/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t2.rbxcdn.com/83386e0b36d539c8ad9887a60ae818c3"
+    },
+    {
+      "userId": "7345360",
+      "username": "ahmadsb",
+      "profileUrl": "/users/7345360/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t6.rbxcdn.com/3146292924a4d16b7599ffc70ae92c89"
+    },
+    {
+      "userId": "783892117",
+      "username": "alantasdf",
+      "profileUrl": "/users/783892117/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t7.rbxcdn.com/afb8cfdf6be0288a2cc69aac628d5254"
+    },
+    {
+      "userId": "148087082",
+      "username": "alexromorio",
+      "profileUrl": "/users/148087082/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t6.rbxcdn.com/84112691554f7422ec76ec3f83e98649"
+    },
+    {
+      "userId": "547045920",
+      "username": "andemar122",
+      "profileUrl": "/users/547045920/profile",
+      "presenceHint": "Website",
+      "originalAvatarUrl": "https://t1.rbxcdn.com/6a30d4d4aaf0045a2d73dc411c5ba495"
+    }
+  ],
+  "allDiscoveredUsers": [
+    {
+      "username": "133EnchantedRedPro",
+      "userId": "549039236",
+      "sources": [
+        "home-friends-row",
+        "chat-group"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/4d792bc7a5a18bb70603da66212f64a0",
+      "lastChatTimestamp": "Mar 24",
+      "lastChatPreview": null
+    },
+    {
+      "username": "1evilzombie1",
+      "userId": "14301129",
+      "sources": [
+        "home-friends-row",
+        "chat-group"
+      ],
+      "originalAvatarUrl": "https://t6.rbxcdn.com/9e76720b7d793ce46c2c85cd8873377f",
+      "lastChatTimestamp": "Mar 24",
+      "lastChatPreview": null
+    },
+    {
+      "username": "25aavila16576",
+      "userId": "220916862",
+      "sources": [
+        "home-friends-row",
+        "chat-group"
+      ],
+      "originalAvatarUrl": "https://t0.rbxcdn.com/1fe45a20296cc117a9ecd17d7f5057d7",
+      "lastChatTimestamp": "Mar 24",
+      "lastChatPreview": null
+    },
+    {
+      "username": "360NOSOPE_REPORTED",
+      "userId": "500772853",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t4.rbxcdn.com/469fc1ae29ca26ec383b82909a21340f",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "aeiou09090909",
+      "userId": "289900428",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/83386e0b36d539c8ad9887a60ae818c3",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "ahmadsb",
+      "userId": "7345360",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t6.rbxcdn.com/3146292924a4d16b7599ffc70ae92c89",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "alantasdf",
+      "userId": "783892117",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t7.rbxcdn.com/afb8cfdf6be0288a2cc69aac628d5254",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "alexromorio",
+      "userId": "148087082",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t6.rbxcdn.com/84112691554f7422ec76ec3f83e98649",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "andemar122",
+      "userId": "547045920",
+      "sources": [
+        "home-friends-row"
+      ],
+      "originalAvatarUrl": "https://t1.rbxcdn.com/6a30d4d4aaf0045a2d73dc411c5ba495",
+      "lastChatTimestamp": null,
+      "lastChatPreview": null
+    },
+    {
+      "username": "BaconWarrior201",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/af8b041bc5358195ab0e77d1452d7c6d",
+      "lastChatTimestamp": "Mar 26",
+      "lastChatPreview": "would u give robux to mah sissy?"
+    },
+    {
+      "username": "CreativityGaming0824",
+      "userId": null,
+      "sources": [
+        "chat-group"
+      ],
+      "originalAvatarUrl": null,
+      "lastChatTimestamp": "Mar 11",
+      "lastChatPreview": null
+    },
+    {
+      "username": "desmond_dost",
+      "userId": null,
+      "sources": [
+        "chat-group"
+      ],
+      "originalAvatarUrl": null,
+      "lastChatTimestamp": "Mar 11",
+      "lastChatPreview": null
+    },
+    {
+      "username": "iilkyle",
+      "userId": null,
+      "sources": [
+        "chat-group"
+      ],
+      "originalAvatarUrl": null,
+      "lastChatTimestamp": "Mar 11",
+      "lastChatPreview": null
+    },
+    {
+      "username": "infinituscafe",
+      "userId": "298439189",
+      "sources": [
+        "chat-group"
+      ],
+      "originalAvatarUrl": null,
+      "lastChatTimestamp": "Mar 24",
+      "lastChatPreview": null
+    },
+    {
+      "username": "kio00087",
+      "userId": null,
+      "sources": [
+        "chat-group",
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t1.rbxcdn.com/0e77357fd77807b4c82db409126ba8cf",
+      "lastChatTimestamp": "Mar 24",
+      "lastChatPreview": "."
+    },
+    {
+      "username": "TheDabby_GURL",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t0.rbxcdn.com/7b999a42d5f7193dd7bc8350aab4b784",
+      "lastChatTimestamp": "Mar 12",
+      "lastChatPreview": "oh I mean elE vEn robux"
+    },
+    {
+      "username": "themikelgaming",
+      "userId": null,
+      "sources": [
+        "chat-group"
+      ],
+      "originalAvatarUrl": null,
+      "lastChatTimestamp": "Mar 11",
+      "lastChatPreview": null
+    },
+    {
+      "username": "Tobyisawesom",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/e231788ecf70077fb93b731e823e66aa",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "Tomaszxx",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t7.rbxcdn.com/7a0402bf0e8d8fbab60ae0b3826fdd21",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "totolili",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t6.rbxcdn.com/ca4d0a387967bf94b9c1494dec470556",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "Tstan20049",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t7.rbxcdn.com/24d1570be5730d396c5e2fb77f15c5db",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "TwixBandits555",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t1.rbxcdn.com/89751e18f13469694490c9efd49ab200",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "UAPTAiN",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t5.rbxcdn.com/7c2685635af55c84c852da7c527f0cf1",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "UnderZone99",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t3.rbxcdn.com/6e715d7d5d5b99e47e18f79f60e8f2b4",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "villarube214",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t4.rbxcdn.com/356e078e2d62c7e9a82a990641ec15d1",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "vitquay",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t5.rbxcdn.com/e80d08eaff79ad0749f392a664f9a8a2",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "voltzrom",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t6.rbxcdn.com/6d8b54c700d718b8c8ba5cfac1e43836",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "warhammer1980",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t3.rbxcdn.com/bdf98fd59dc5160f525f3d29dd806259",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "willyncabilao123",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t5.rbxcdn.com/db02dcd8b424fc30d317806f972226aa",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "windows2000get0wn3d",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/07d7851a810f754dff46e12af3c70c42",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "windows2000sp4",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t0.rbxcdn.com/c54cb272820b475734f52478eea0360c",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "witheredfoxy2099",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t7.rbxcdn.com/b2cd7ad13e37a93d4e243202f1bb28b2",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "WoodierCosine4",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t0.rbxcdn.com/9885231e6d037d7ef8c39d4a94879d25",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "WuShuang",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t7.rbxcdn.com/25405733caffbd193f85fb5d93cb3a2c",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "XBUBBLEX12",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t4.rbxcdn.com/6a9ee5185f3c7b272670e3cb7cfef6de",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "XxKillerMachineXxs",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/0a97630f7fd46b3e30221b6cf8d715f0",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "Yancheek",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/fb20d202fdae7c2ad5e7014c22b23efc",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "YaserNiazi16",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t2.rbxcdn.com/62aa8ceecfa399528ca3b51610077cf7",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "Yautjamurderer",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t3.rbxcdn.com/ffcf5a177a1d3977a6701bb27bbfa7f8",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "ZiNyK",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t5.rbxcdn.com/600471db8b7012e3b9c1d10a45d5549e",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "ZODAZAZO1234",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t3.rbxcdn.com/b723d12fbe6c0fde541243f8b2a1da64",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    },
+    {
+      "username": "zyboneq",
+      "userId": null,
+      "sources": [
+        "chat-dm"
+      ],
+      "originalAvatarUrl": "https://t3.rbxcdn.com/5e4e13f86f8f356511d66309e778ed1a",
+      "lastChatTimestamp": "Mar 5",
+      "lastChatPreview": "https://www.roblox.com/games/2805203007"
+    }
+  ],
+  "unresolvedGroupUids": [
+    {
+      "userId": "275379412",
+      "foundInGroup": "133EnchantedRedPro, 1evilzombie1, 25aavila16576, infinituscafe, kio00087",
+      "possibleUsernames": [
+        "kio00087"
+      ],
+      "originalAvatarUrl": "https://t1.rbxcdn.com/0e77357fd77807b4c82db409126ba8cf"
+    },
+    {
+      "userId": "536685441",
+      "foundInGroup": "CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming",
+      "possibleUsernames": [
+        "CreativityGaming0824",
+        "desmond_dost",
+        "iilkyle",
+        "themikelgaming"
+      ],
+      "originalAvatarUrl": "https://t0.rbxcdn.com/86305a72ab3a87aa1b35770dda550584"
+    },
+    {
+      "userId": "911371260",
+      "foundInGroup": "CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming",
+      "possibleUsernames": [
+        "CreativityGaming0824",
+        "desmond_dost",
+        "iilkyle",
+        "themikelgaming"
+      ],
+      "originalAvatarUrl": "https://t1.rbxcdn.com/dba1abc9c2a085e6dc8f0f6e70a088b7"
+    },
+    {
+      "userId": "52090346",
+      "foundInGroup": "CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming",
+      "possibleUsernames": [
+        "CreativityGaming0824",
+        "desmond_dost",
+        "iilkyle",
+        "themikelgaming"
+      ],
+      "originalAvatarUrl": "https://t4.rbxcdn.com/48e432bbf3632d4f4b160464d11e4203"
+    }
+  ],
+  "gameSections": [
+    {
+      "section": "Continue Playing",
+      "count": 6,
+      "games": [
+        {
+          "index": 1,
+          "section": "Continue Playing",
+          "title": "Adonis Admin House",
+          "votePercentage": "73%",
+          "playingCount": "34",
+          "originalThumbUrl": "https://t3.rbxcdn.com/88378948bb00f2acc3c1d717d5134cdd"
+        },
+        {
+          "index": 2,
+          "section": "Continue Playing",
+          "title": "[HD FIXED] Kohls Admin House Infinite Edition",
+          "votePercentage": "75%",
+          "playingCount": "21",
+          "originalThumbUrl": "https://t0.rbxcdn.com/3210fee0ed651a7123e8355c227fe3a7"
+        },
+        {
+          "index": 3,
+          "section": "Continue Playing",
+          "title": "Free Admin In Jailbreak! (🎉NEW UPDATE! 🎉)",
+          "votePercentage": "60%",
+          "playingCount": "10",
+          "originalThumbUrl": "https://t3.rbxcdn.com/2519d881a2cea98f3e4cea265b5a7eb7"
+        },
+        {
+          "index": 4,
+          "section": "Continue Playing",
+          "title": "Catalog Heaven",
+          "votePercentage": "88%",
+          "playingCount": "119",
+          "originalThumbUrl": "https://t3.rbxcdn.com/f119edb0dcd3484640fd019891b5b544"
+        },
+        {
+          "index": 5,
+          "section": "Continue Playing",
+          "title": "Car Crash Simulator",
+          "votePercentage": "81%",
+          "playingCount": "10",
+          "originalThumbUrl": "https://t3.rbxcdn.com/5b05207507fe4aa0dd4364408fdc9af0"
+        },
+        {
+          "index": 6,
+          "section": "Continue Playing",
+          "title": "RoCitizens",
+          "votePercentage": "89%",
+          "playingCount": "1.1K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/bf3e3059bdf4dc4719f07a62ed0c6c29"
+        }
+      ]
+    },
+    {
+      "section": "Favorites",
+      "count": 6,
+      "games": [
+        {
+          "index": 1,
+          "section": "Favorites",
+          "title": "[🎉CODE: \"10m\"] God Simulator",
+          "votePercentage": "85%",
+          "playingCount": "1.7K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/5d91ad2f83e661104951d059a738d99c"
+        },
+        {
+          "index": 2,
+          "section": "Favorites",
+          "title": "Free Admin In Jailbreak! (🎉NEW UPDATE! 🎉)",
+          "votePercentage": "60%",
+          "playingCount": "10",
+          "originalThumbUrl": "https://t3.rbxcdn.com/2519d881a2cea98f3e4cea265b5a7eb7"
+        },
+        {
+          "index": 3,
+          "section": "Favorites",
+          "title": "Bubble Gum Simulator",
+          "votePercentage": "91%",
+          "playingCount": "4.1K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/d4fc2462100eed971ce016cb3555770f"
+        },
+        {
+          "index": 4,
+          "section": "Favorites",
+          "title": "The Jewish State: Nazareth City",
+          "votePercentage": "100%",
+          "playingCount": "0",
+          "originalThumbUrl": "https://t4.rbxcdn.com/c5468f09f8414c220f0966c9cb7e4644"
+        },
+        {
+          "index": 5,
+          "section": "Favorites",
+          "title": "plane roleplay",
+          "votePercentage": "100%",
+          "playingCount": "0",
+          "originalThumbUrl": "https://t0.rbxcdn.com/e08fbe3442b257cf5e4922ed49666e43"
+        },
+        {
+          "index": 6,
+          "section": "Favorites",
+          "title": "RoCitizens",
+          "votePercentage": "89%",
+          "playingCount": "1.1K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/bf3e3059bdf4dc4719f07a62ed0c6c29"
+        }
+      ]
+    },
+    {
+      "section": "Friends Playing",
+      "count": 6,
+      "games": [
+        {
+          "index": 1,
+          "section": "Friends Playing",
+          "title": "Theme Park HeideLand",
+          "votePercentage": "72%",
+          "playingCount": "564",
+          "originalThumbUrl": "https://t3.rbxcdn.com/c32ec10cb90eb7d1ea63be54eb50b09b"
+        },
+        {
+          "index": 2,
+          "section": "Friends Playing",
+          "title": "Ultimate Driving: Westover Islands",
+          "votePercentage": "90%",
+          "playingCount": "347",
+          "originalThumbUrl": "https://t1.rbxcdn.com/277a2804f77b68a7168ce503b95aba0d"
+        },
+        {
+          "index": 3,
+          "section": "Friends Playing",
+          "title": "Bubble Gum Simulator",
+          "votePercentage": "91%",
+          "playingCount": "4.1K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/d4fc2462100eed971ce016cb3555770f"
+        },
+        {
+          "index": 4,
+          "section": "Friends Playing",
+          "title": "Tradelands Tutorial",
+          "votePercentage": "50%",
+          "playingCount": "5",
+          "originalThumbUrl": "https://t6.rbxcdn.com/37ed97df88872bb49673e2da94fb6557"
+        },
+        {
+          "index": 5,
+          "section": "Friends Playing",
+          "title": "Tradelands",
+          "votePercentage": "85%",
+          "playingCount": "65",
+          "originalThumbUrl": "https://t4.rbxcdn.com/3c66c558f6af499c8456429627f529c8"
+        },
+        {
+          "index": 6,
+          "section": "Friends Playing",
+          "title": "Welcome to Bloxburg [BETA]",
+          "votePercentage": "96%",
+          "playingCount": "4.4K",
+          "originalThumbUrl": "https://t2.rbxcdn.com/5a3313e2db953dca2dce8abbe0bbe79d"
+        }
+      ]
+    },
+    {
+      "section": "Recommended",
+      "count": 6,
+      "games": [
+        {
+          "index": 1,
+          "section": "Recommended",
+          "title": "Restaurant Tycoon",
+          "votePercentage": "94%",
+          "playingCount": "1.3K",
+          "originalThumbUrl": "https://t0.rbxcdn.com/2a7902ed849ec75d0526fd9ea9add301"
+        },
+        {
+          "index": 2,
+          "section": "Recommended",
+          "title": "Mining Simulator",
+          "votePercentage": "93%",
+          "playingCount": "2.4K",
+          "originalThumbUrl": "https://t4.rbxcdn.com/616adbfd5ac4c1320dc5e11fcaa11e22"
+        },
+        {
+          "index": 3,
+          "section": "Recommended",
+          "title": "Flee the Facility [Beta]",
+          "votePercentage": "92%",
+          "playingCount": "1.4K",
+          "originalThumbUrl": "https://t1.rbxcdn.com/ce4b56999258630fbf96129992c951e8"
+        },
+        {
+          "index": 4,
+          "section": "Recommended",
+          "title": "Pokemon Brick Bronze (Trade and battle)",
+          "votePercentage": "83%",
+          "playingCount": "2.2K",
+          "originalThumbUrl": "https://t0.rbxcdn.com/ab86070fe5deb24d9aee624e53121b45"
+        },
+        {
+          "index": 5,
+          "section": "Recommended",
+          "title": "🍕Work at a Pizza Place",
+          "votePercentage": "94%",
+          "playingCount": "2.8K",
+          "originalThumbUrl": "https://t7.rbxcdn.com/acdd1c4b98ee89a86929b25be9acf1e8"
+        },
+        {
+          "index": 6,
+          "section": "Recommended",
+          "title": "Pizza Factory Tycoon",
+          "votePercentage": "89%",
+          "playingCount": "1.5K",
+          "originalThumbUrl": "https://t4.rbxcdn.com/86cd27ef1a54659df63734cdd3a24236"
+        }
+      ]
+    }
+  ],
+  "uniqueHomeGames": [
+    {
+      "title": "Adonis Admin House",
+      "sections": [
+        "Continue Playing"
+      ],
+      "votePercentage": "73%",
+      "playingCount": "34",
+      "originalThumbUrl": "https://t3.rbxcdn.com/88378948bb00f2acc3c1d717d5134cdd"
+    },
+    {
+      "title": "[HD FIXED] Kohls Admin House Infinite Edition",
+      "sections": [
+        "Continue Playing"
+      ],
+      "votePercentage": "75%",
+      "playingCount": "21",
+      "originalThumbUrl": "https://t0.rbxcdn.com/3210fee0ed651a7123e8355c227fe3a7"
+    },
+    {
+      "title": "Free Admin In Jailbreak! (🎉NEW UPDATE! 🎉)",
+      "sections": [
+        "Continue Playing",
+        "Favorites"
+      ],
+      "votePercentage": "60%",
+      "playingCount": "10",
+      "originalThumbUrl": "https://t3.rbxcdn.com/2519d881a2cea98f3e4cea265b5a7eb7"
+    },
+    {
+      "title": "Catalog Heaven",
+      "sections": [
+        "Continue Playing"
+      ],
+      "votePercentage": "88%",
+      "playingCount": "119",
+      "originalThumbUrl": "https://t3.rbxcdn.com/f119edb0dcd3484640fd019891b5b544"
+    },
+    {
+      "title": "Car Crash Simulator",
+      "sections": [
+        "Continue Playing"
+      ],
+      "votePercentage": "81%",
+      "playingCount": "10",
+      "originalThumbUrl": "https://t3.rbxcdn.com/5b05207507fe4aa0dd4364408fdc9af0"
+    },
+    {
+      "title": "RoCitizens",
+      "sections": [
+        "Continue Playing",
+        "Favorites"
+      ],
+      "votePercentage": "89%",
+      "playingCount": "1.1K",
+      "originalThumbUrl": "https://t2.rbxcdn.com/bf3e3059bdf4dc4719f07a62ed0c6c29"
+    },
+    {
+      "title": "[🎉CODE: \"10m\"] God Simulator",
+      "sections": [
+        "Favorites"
+      ],
+      "votePercentage": "85%",
+      "playingCount": "1.7K",
+      "originalThumbUrl": "https://t2.rbxcdn.com/5d91ad2f83e661104951d059a738d99c"
+    },
+    {
+      "title": "Bubble Gum Simulator",
+      "sections": [
+        "Favorites",
+        "Friends Playing"
+      ],
+      "votePercentage": "91%",
+      "playingCount": "4.1K",
+      "originalThumbUrl": "https://t2.rbxcdn.com/d4fc2462100eed971ce016cb3555770f"
+    },
+    {
+      "title": "The Jewish State: Nazareth City",
+      "sections": [
+        "Favorites"
+      ],
+      "votePercentage": "100%",
+      "playingCount": "0",
+      "originalThumbUrl": "https://t4.rbxcdn.com/c5468f09f8414c220f0966c9cb7e4644"
+    },
+    {
+      "title": "plane roleplay",
+      "sections": [
+        "Favorites"
+      ],
+      "votePercentage": "100%",
+      "playingCount": "0",
+      "originalThumbUrl": "https://t0.rbxcdn.com/e08fbe3442b257cf5e4922ed49666e43"
+    },
+    {
+      "title": "Theme Park HeideLand",
+      "sections": [
+        "Friends Playing"
+      ],
+      "votePercentage": "72%",
+      "playingCount": "564",
+      "originalThumbUrl": "https://t3.rbxcdn.com/c32ec10cb90eb7d1ea63be54eb50b09b"
+    },
+    {
+      "title": "Ultimate Driving: Westover Islands",
+      "sections": [
+        "Friends Playing"
+      ],
+      "votePercentage": "90%",
+      "playingCount": "347",
+      "originalThumbUrl": "https://t1.rbxcdn.com/277a2804f77b68a7168ce503b95aba0d"
+    },
+    {
+      "title": "Tradelands Tutorial",
+      "sections": [
+        "Friends Playing"
+      ],
+      "votePercentage": "50%",
+      "playingCount": "5",
+      "originalThumbUrl": "https://t6.rbxcdn.com/37ed97df88872bb49673e2da94fb6557"
+    },
+    {
+      "title": "Tradelands",
+      "sections": [
+        "Friends Playing"
+      ],
+      "votePercentage": "85%",
+      "playingCount": "65",
+      "originalThumbUrl": "https://t4.rbxcdn.com/3c66c558f6af499c8456429627f529c8"
+    },
+    {
+      "title": "Welcome to Bloxburg [BETA]",
+      "sections": [
+        "Friends Playing"
+      ],
+      "votePercentage": "96%",
+      "playingCount": "4.4K",
+      "originalThumbUrl": "https://t2.rbxcdn.com/5a3313e2db953dca2dce8abbe0bbe79d"
+    },
+    {
+      "title": "Restaurant Tycoon",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "94%",
+      "playingCount": "1.3K",
+      "originalThumbUrl": "https://t0.rbxcdn.com/2a7902ed849ec75d0526fd9ea9add301"
+    },
+    {
+      "title": "Mining Simulator",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "93%",
+      "playingCount": "2.4K",
+      "originalThumbUrl": "https://t4.rbxcdn.com/616adbfd5ac4c1320dc5e11fcaa11e22"
+    },
+    {
+      "title": "Flee the Facility [Beta]",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "92%",
+      "playingCount": "1.4K",
+      "originalThumbUrl": "https://t1.rbxcdn.com/ce4b56999258630fbf96129992c951e8"
+    },
+    {
+      "title": "Pokemon Brick Bronze (Trade and battle)",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "83%",
+      "playingCount": "2.2K",
+      "originalThumbUrl": "https://t0.rbxcdn.com/ab86070fe5deb24d9aee624e53121b45"
+    },
+    {
+      "title": "🍕Work at a Pizza Place",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "94%",
+      "playingCount": "2.8K",
+      "originalThumbUrl": "https://t7.rbxcdn.com/acdd1c4b98ee89a86929b25be9acf1e8"
+    },
+    {
+      "title": "Pizza Factory Tycoon",
+      "sections": [
+        "Recommended"
+      ],
+      "votePercentage": "89%",
+      "playingCount": "1.5K",
+      "originalThumbUrl": "https://t4.rbxcdn.com/86cd27ef1a54659df63734cdd3a24236"
+    }
+  ],
+  "hiddenPlaceIds": [
+    {
+      "placeId": "2512643572",
+      "source": "chat-vip-server-link",
+      "url": "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "privateServerLinkCode": "VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "occurrences": 1
+    },
+    {
+      "placeId": "2805203007",
+      "source": "chat-broadcast-link",
+      "url": "https://www.roblox.com/games/2805203007",
+      "privateServerLinkCode": null,
+      "occurrences": 25
+    },
+    {
+      "placeId": "707652019",
+      "source": "VideoPreRollDFP.includedPlaceIds",
+      "url": "https://www.roblox.com/games/707652019",
+      "privateServerLinkCode": null,
+      "occurrences": 1
+    },
+    {
+      "placeId": "447452406",
+      "source": "VideoPreRollDFP.includedPlaceIds",
+      "url": "https://www.roblox.com/games/447452406",
+      "privateServerLinkCode": null,
+      "occurrences": 1
+    },
+    {
+      "placeId": "461482416",
+      "source": "VideoPreRollDFP.includedPlaceIds",
+      "url": "https://www.roblox.com/games/461482416",
+      "privateServerLinkCode": null,
+      "occurrences": 1
+    },
+    {
+      "placeId": "2563455047",
+      "source": "VideoPreRollDFP.includedPlaceIds",
+      "url": "https://www.roblox.com/games/2563455047",
+      "privateServerLinkCode": null,
+      "occurrences": 1
+    },
+    {
+      "placeId": "2056459358",
+      "source": "VideoPreRollDFP.includedPlaceIds",
+      "url": "https://www.roblox.com/games/2056459358",
+      "privateServerLinkCode": null,
+      "occurrences": 1
+    }
+  ],
+  "chats": [
+    {
+      "index": 1,
+      "conversationId": "1700267680",
+      "type": "direct",
+      "title": "BaconWarrior201",
+      "members": [
+        "BaconWarrior201"
+      ],
+      "unread": true,
+      "timestamp": "Mar 26",
+      "preview": "would u give robux to mah sissy?",
+      "visibleMessages": [
+        "would u give robux to mah sissy?"
+      ],
+      "hiddenMessages": [],
+      "extractedUrls": [],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/af8b041bc5358195ab0e77d1452d7c6d"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "conversationId": "1903318376",
+      "type": "group",
+      "title": "133EnchantedRedPro, 1evilzombie1, 25aavila16576, infinituscafe, kio00087",
+      "members": [
+        "133EnchantedRedPro",
+        "1evilzombie1",
+        "25aavila16576",
+        "infinituscafe",
+        "kio00087"
+      ],
+      "unread": true,
+      "timestamp": "Mar 24",
+      "preview": ".",
+      "visibleMessages": [
+        "."
+      ],
+      "hiddenMessages": [],
+      "extractedUrls": [],
+      "avatars": [
+        {
+          "userId": "549039236",
+          "resolvedUsername": "133EnchantedRedPro",
+          "originalAvatarUrl": "https://t4.rbxcdn.com/3c250d3f6de0818247c9a7a619bede2e"
+        },
+        {
+          "userId": "298439189",
+          "resolvedUsername": "infinituscafe",
+          "originalAvatarUrl": "https://t2.rbxcdn.com/0b0ba60e6141d53bf4ce6311c13c91b4"
+        },
+        {
+          "userId": "275379412",
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t1.rbxcdn.com/0e77357fd77807b4c82db409126ba8cf"
+        },
+        {
+          "userId": "14301129",
+          "resolvedUsername": "1evilzombie1",
+          "originalAvatarUrl": "https://t6.rbxcdn.com/2cc42c6720b02bec11ab6916cdc39bec"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "conversationId": "352914933",
+      "type": "direct",
+      "title": "kio00087",
+      "members": [
+        "kio00087"
+      ],
+      "unread": true,
+      "timestamp": "Mar 24",
+      "preview": ".",
+      "visibleMessages": [
+        "."
+      ],
+      "hiddenMessages": [],
+      "extractedUrls": [],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t1.rbxcdn.com/0e77357fd77807b4c82db409126ba8cf"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "conversationId": "2043377235",
+      "type": "direct",
+      "title": "TheDabby_GURL",
+      "members": [
+        "TheDabby_GURL"
+      ],
+      "unread": false,
+      "timestamp": "Mar 12",
+      "preview": "oh I mean elE vEn robux",
+      "visibleMessages": [
+        "oh I mean elE vEn robux"
+      ],
+      "hiddenMessages": [],
+      "extractedUrls": [],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t0.rbxcdn.com/7b999a42d5f7193dd7bc8350aab4b784"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "conversationId": "2070420361",
+      "type": "group",
+      "title": "CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming",
+      "members": [
+        "CreativityGaming0824",
+        "desmond_dost",
+        "iilkyle",
+        "infinituscafe",
+        "themikelgaming"
+      ],
+      "unread": false,
+      "timestamp": "Mar 11",
+      "preview": "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ"
+      ],
+      "avatars": [
+        {
+          "userId": "536685441",
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t0.rbxcdn.com/86305a72ab3a87aa1b35770dda550584"
+        },
+        {
+          "userId": "911371260",
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t1.rbxcdn.com/dba1abc9c2a085e6dc8f0f6e70a088b7"
+        },
+        {
+          "userId": "52090346",
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t4.rbxcdn.com/48e432bbf3632d4f4b160464d11e4203"
+        },
+        {
+          "userId": "298439189",
+          "resolvedUsername": "infinituscafe",
+          "originalAvatarUrl": "https://t2.rbxcdn.com/0b0ba60e6141d53bf4ce6311c13c91b4"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "conversationId": "2052174828",
+      "type": "direct",
+      "title": "ZiNyK",
+      "members": [
+        "ZiNyK"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t5.rbxcdn.com/600471db8b7012e3b9c1d10a45d5549e"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "conversationId": "2052174581",
+      "type": "direct",
+      "title": "zyboneq",
+      "members": [
+        "zyboneq"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t3.rbxcdn.com/5e4e13f86f8f356511d66309e778ed1a"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "conversationId": "2052174580",
+      "type": "direct",
+      "title": "Yautjamurderer",
+      "members": [
+        "Yautjamurderer"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t3.rbxcdn.com/ffcf5a177a1d3977a6701bb27bbfa7f8"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "conversationId": "2052174312",
+      "type": "direct",
+      "title": "ZODAZAZO1234",
+      "members": [
+        "ZODAZAZO1234"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t3.rbxcdn.com/b723d12fbe6c0fde541243f8b2a1da64"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "conversationId": "2052174311",
+      "type": "direct",
+      "title": "WoodierCosine4",
+      "members": [
+        "WoodierCosine4"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t0.rbxcdn.com/9885231e6d037d7ef8c39d4a94879d25"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "conversationId": "318261583",
+      "type": "direct",
+      "title": "XxKillerMachineXxs",
+      "members": [
+        "XxKillerMachineXxs"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/0a97630f7fd46b3e30221b6cf8d715f0"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "conversationId": "2052174112",
+      "type": "direct",
+      "title": "Yancheek",
+      "members": [
+        "Yancheek"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/fb20d202fdae7c2ad5e7014c22b23efc"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "conversationId": "2052173897",
+      "type": "direct",
+      "title": "YaserNiazi16",
+      "members": [
+        "YaserNiazi16"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/62aa8ceecfa399528ca3b51610077cf7"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "conversationId": "2052173893",
+      "type": "direct",
+      "title": "witheredfoxy2099",
+      "members": [
+        "witheredfoxy2099"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t7.rbxcdn.com/b2cd7ad13e37a93d4e243202f1bb28b2"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "conversationId": "2052173731",
+      "type": "direct",
+      "title": "XBUBBLEX12",
+      "members": [
+        "XBUBBLEX12"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t4.rbxcdn.com/6a9ee5185f3c7b272670e3cb7cfef6de"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "conversationId": "1320355335",
+      "type": "direct",
+      "title": "windows2000sp4",
+      "members": [
+        "windows2000sp4"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t0.rbxcdn.com/c54cb272820b475734f52478eea0360c"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "conversationId": "2052173567",
+      "type": "direct",
+      "title": "WuShuang",
+      "members": [
+        "WuShuang"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t7.rbxcdn.com/25405733caffbd193f85fb5d93cb3a2c"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "conversationId": "2052173348",
+      "type": "direct",
+      "title": "willyncabilao123",
+      "members": [
+        "willyncabilao123"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t5.rbxcdn.com/db02dcd8b424fc30d317806f972226aa"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "conversationId": "2052173347",
+      "type": "direct",
+      "title": "voltzrom",
+      "members": [
+        "voltzrom"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t6.rbxcdn.com/6d8b54c700d718b8c8ba5cfac1e43836"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "conversationId": "2052173265",
+      "type": "direct",
+      "title": "windows2000get0wn3d",
+      "members": [
+        "windows2000get0wn3d"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/07d7851a810f754dff46e12af3c70c42"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "conversationId": "576032472",
+      "type": "direct",
+      "title": "warhammer1980",
+      "members": [
+        "warhammer1980"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t3.rbxcdn.com/bdf98fd59dc5160f525f3d29dd806259"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "conversationId": "454815927",
+      "type": "direct",
+      "title": "vitquay",
+      "members": [
+        "vitquay"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t5.rbxcdn.com/e80d08eaff79ad0749f392a664f9a8a2"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "conversationId": "2052173049",
+      "type": "direct",
+      "title": "villarube214",
+      "members": [
+        "villarube214"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t4.rbxcdn.com/356e078e2d62c7e9a82a990641ec15d1"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "conversationId": "2052167071",
+      "type": "direct",
+      "title": "UAPTAiN",
+      "members": [
+        "UAPTAiN"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t5.rbxcdn.com/7c2685635af55c84c852da7c527f0cf1"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "conversationId": "2052166856",
+      "type": "direct",
+      "title": "totolili",
+      "members": [
+        "totolili"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t6.rbxcdn.com/ca4d0a387967bf94b9c1494dec470556"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "conversationId": "2052166855",
+      "type": "direct",
+      "title": "TwixBandits555",
+      "members": [
+        "TwixBandits555"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t1.rbxcdn.com/89751e18f13469694490c9efd49ab200"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "conversationId": "2052166854",
+      "type": "direct",
+      "title": "Tstan20049",
+      "members": [
+        "Tstan20049"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t7.rbxcdn.com/24d1570be5730d396c5e2fb77f15c5db"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "conversationId": "2052166633",
+      "type": "direct",
+      "title": "UnderZone99",
+      "members": [
+        "UnderZone99"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t3.rbxcdn.com/6e715d7d5d5b99e47e18f79f60e8f2b4"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "conversationId": "2052166632",
+      "type": "direct",
+      "title": "Tomaszxx",
+      "members": [
+        "Tomaszxx"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t7.rbxcdn.com/7a0402bf0e8d8fbab60ae0b3826fdd21"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "conversationId": "2052166554",
+      "type": "direct",
+      "title": "Tobyisawesom",
+      "members": [
+        "Tobyisawesom"
+      ],
+      "unread": false,
+      "timestamp": "Mar 5",
+      "preview": "https://www.roblox.com/games/2805203007",
+      "visibleMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "hiddenMessages": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "extractedUrls": [
+        "https://www.roblox.com/games/2805203007"
+      ],
+      "avatars": [
+        {
+          "userId": null,
+          "resolvedUsername": null,
+          "originalAvatarUrl": "https://t2.rbxcdn.com/e231788ecf70077fb93b731e823e66aa"
+        }
+      ]
+    }
+  ],
+  "sponsoredEvents": [
+    {
+      "title": "Giftcards",
+      "href": "https://www.roblox.com/sponsored/Giftcards",
+      "originalImageUrl": "https://images.rbxcdn.com/9efed3e5941099646c48c0ce4f0fae40"
+    },
+    {
+      "title": "Nike",
+      "href": "https://www.roblox.com/sponsored/Nike",
+      "originalImageUrl": "https://images.rbxcdn.com/f4b66c9749827b3e324da862e4511d09"
+    }
+  ],
+  "hiddenOverlays": [
+    {
+      "selector": "#PlaceLauncherStatusPanel",
+      "textPreview": "Starting Roblox... Connecting to Players..."
+    },
+    {
+      "selector": "#ProtocolHandlerClickAlwaysAllowed",
+      "textPreview": "Check Always open links for URL: Roblox Protocol and click Open URL: Roblox Protocol in the dialog box above to join games faster in the future!"
+    },
+    {
+      "selector": "#videoPrerollPanel",
+      "textPreview": "Gameplay sponsored by: Loading 0% - Starting game... Get more with Builders Club! Join Builders Club"
+    },
+    {
+      "selector": "#InstallationInstructions",
+      "textPreview": "Thanks for playing Roblox 1 Click RobloxPlayer.exe to run the Roblox installer, which just downloaded via your web browser. 2 Click Run when prompted by your computer to begin the installation process. 3 Click Ok once yo"
+    },
+    {
+      "selector": "#notification-stream",
+      "textPreview": "Notifications Settings No Notifications All Notifications"
+    },
+    {
+      "selector": "#rplus-quickinfo",
+      "textPreview": "Join Game"
+    }
+  ],
+  "extensionArtifacts": {
+    "extensionName": "Roblox+",
+    "chromeExtensionId": "jfbnmfgkohlfclfnplnlenbalpppohkm",
+    "hiddenThemesExtracted": [
+      "obc-theme-v2",
+      "easter-theme-v2",
+      "darkblox-theme"
+    ],
+    "injectedNodesRemoved": [
+      "#navbar-rplus",
+      "#rplus-quickinfo",
+      "Control Panel sidebar link",
+      "2x ul.rplus-stream-list"
+    ],
+    "hijackedNavRestored": "Top navbar 'Robux' (a.buy-robux) had been overwritten to 'Trade' (/my/money.aspx#/#TradeItems_tab)"
+  },
+  "environmentUrls": {
+    "abuseAppSite": "https://abusesite.roblox.com",
+    "abtestingApiSite": "https://abtesting.roblox.com",
+    "accountSettingsApi": "https://accountsettings.roblox.com",
+    "amazonStoreLink": "http://amzn.com/B00NUF4YOA",
+    "apiProxyUrl": "https://api.roblox.com",
+    "appProtocolUrl": "robloxmobile://",
+    "appStoreLink": "https://itunes.apple.com/us/app/roblox-mobile/id431946152",
+    "authApi": "https://auth.roblox.com",
+    "authAppSite": "https://authsite.roblox.com",
+    "avatarApi": "https://avatar.roblox.com",
+    "avatarAppSite": "https://avatarsite.roblox.com",
+    "badgesApi": "https://badges.roblox.com",
+    "billingApi": "https://billing.roblox.com",
+    "captchaApi": "https://captcha.roblox.com",
+    "catalogApi": "https://catalog.roblox.com",
+    "chatApi": "https://chat.roblox.com",
+    "chatAppSite": "https://chatsite.roblox.com",
+    "contactsApi": "https://contacts.roblox.com",
+    "developApi": "https://develop.roblox.com",
+    "domain": "roblox.com",
+    "economyApi": "https://economy.roblox.com",
+    "followingsApi": "https://followings.roblox.com",
+    "friendsApi": "https://friends.roblox.com",
+    "friendsAppSite": "https://friendsite.roblox.com",
+    "gamesApi": "https://games.roblox.com",
+    "gamesAppSite": "https://gamesite.roblox.com",
+    "gameInternationalizationApi": "https://gameinternationalization.roblox.com",
+    "googlePlayStoreLink": "https://play.google.com/store/apps/details?id=com.roblox.client&amp;hl=en",
+    "groupsApi": "https://groups.roblox.com",
+    "groupsAppSite": "https://groupsite.roblox.com",
+    "iosAppStoreLink": "https://itunes.apple.com/us/app/roblox-mobile/id431946152",
+    "localeApi": "https://locale.roblox.com",
+    "membershipAppSite": "https://membershipsite.roblox.com",
+    "metricsApi": "https://metrics.roblox.com",
+    "midasApi": "https://midas.roblox.com",
+    "notificationApi": "https://notifications.roblox.com",
+    "notificationAppSite": "https://notificationsite.roblox.com",
+    "premiumFeaturesApi": "https://premiumfeatures.roblox.com",
+    "presenceApi": "https://presence.roblox.com",
+    "publishApi": "https://publish.roblox.com",
+    "surveysAppSite": "https://surveyssite.roblox.com",
+    "thumbnailsApi": "https://thumbnails.roblox.com",
+    "translationAppSite": "https://translationsite.roblox.com",
+    "translationRolesApi": "https://translationroles.roblox.com",
+    "websiteUrl": "https://www.roblox.com",
+    "windowsStoreLink": "https://www.microsoft.com/en-us/store/games/roblox/9nblgggzm6wm",
+    "xboxStoreLink": "https://www.microsoft.com/en-us/p/roblox/bq1tn1t79v9k"
+  }
+}

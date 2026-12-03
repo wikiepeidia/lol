@@ -1,0 +1,15 @@
+{
+  "name": "roblox-2019-dom-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline 2019 Roblox Home DOM restoration & hidden Roblox+ theme extractor",
+  "scripts": {
+    "build": "node scripts/restore.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

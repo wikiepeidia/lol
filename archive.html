@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox 2019 Archive Inspector — Full Forensic Data Dump</title>
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* UI/UX Pro Max Verified Design System Tokens (Density 8/10, Glassmorphism Dark Tech) */
+    :root {
+      --color-bg: #0F172A;
+      --color-primary: #1E293B;
+      --color-secondary: #334155;
+      --color-card: rgba(27, 35, 54, 0.82);
+      --color-card-solid: #1B2336;
+      --color-muted: #272F42;
+      --color-fg: #F8FAFC;
+      --color-muted-fg: #94A3B8;
+      --color-border: rgba(148, 163, 184, 0.22);
+      --color-border-strong: #475569;
+      --color-accent: #22C55E;
+      --color-on-accent: #0F172A;
+      --color-danger: #EF4444;
+      --color-info: #38BDF8;
+      --color-warn: #F59E0B;
+      --font-sans: "Fira Sans", "Segoe UI", system-ui, sans-serif;
+      --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --radius: 10px;
+      --radius-sm: 6px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      color: var(--color-fg);
+      background-color: var(--color-bg);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(34, 197, 94, 0.12), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.12), transparent 40%),
+        linear-gradient(180deg, #0B1220 0%, #0F172A 100%);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--color-info); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    button, a, input, select {
+      font-family: inherit;
+    }
+
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 2px solid #FFFFFF;
+      outline-offset: 2px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.84);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: var(--color-accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--color-muted-fg);
+      font-family: var(--font-mono);
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-primary);
+      color: var(--color-fg);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 150ms ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: var(--color-secondary);
+      text-decoration: none;
+    }
+
+    .btn-accent {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+      color: var(--color-on-accent);
+    }
+
+    .btn-accent:hover {
+      background: #16A34A;
+      border-color: #16A34A;
+      color: #052E16;
+    }
+
+    .shell {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 18px 20px 48px;
+    }
+
+    /* Dense KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 1120px) {
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .kpi-card {
+      background: var(--color-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+
+    .kpi-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-muted-fg);
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--color-fg);
+      line-height: 1.2;
+    }
+
+    .kpi-sub {
+      font-size: 11.5px;
+      color: var(--color-muted-fg);
+      margin-top: 2px;
+    }
+
+    /* Tabs & Search Bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      background: var(--color-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 8px 10px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--color-muted-fg);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+    }
+
+    .tab-btn:hover {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--color-fg);
+    }
+
+    .tab-btn.active {
+      background: rgba(34, 197, 94, 0.15);
+      border-color: rgba(34, 197, 94, 0.45);
+      color: #86EFAC;
+    }
+
+    .tab-count {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.65);
+      color: var(--color-fg);
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 360px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--color-muted-fg);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 7px 10px 7px 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-border-strong);
+      background: #0F172A;
+      color: var(--color-fg);
+      font-size: 13px;
+    }
+
+    .search-input::placeholder { color: #64748B; }
+
+    /* Sub-filter pills */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .chip {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-primary);
+      color: var(--color-muted-fg);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 150ms ease;
+    }
+
+    .chip:hover { color: var(--color-fg); border-color: #94A3B8; }
+    .chip.active {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+      color: var(--color-on-accent);
+    }
+
+    /* Panels & Tables */
+    .panel {
+      background: var(--color-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(15, 23, 42, 0.72);
+      color: var(--color-muted-fg);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:hover td {
+      background: rgba(51, 65, 85, 0.35);
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-unread { background: rgba(239, 68, 68, 0.2); color: #FCA5A5; border: 1px solid rgba(239, 68, 68, 0.45); }
+    .badge-group  { background: rgba(56, 189, 248, 0.16); color: #7DD3FC; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .badge-dm     { background: rgba(148, 163, 184, 0.16); color: #CBD5E1; border: 1px solid rgba(148, 163, 184, 0.3); }
+    .badge-vip    { background: rgba(245, 158, 11, 0.2); color: #FCD34D; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .badge-green  { background: rgba(34, 197, 94, 0.18); color: #86EFAC; border: 1px solid rgba(34, 197, 94, 0.45); }
+
+    .kv-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .kv-list { grid-template-columns: 1fr; }
+    }
+
+    .kv-item {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+    }
+
+    .kv-k {
+      font-size: 11px;
+      color: var(--color-muted-fg);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .kv-v {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--color-fg);
+      word-break: break-word;
+      margin-top: 2px;
+    }
+
+    .callout {
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      background: rgba(245, 158, 11, 0.1);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #FDE68A;
+      margin-bottom: 12px;
+    }
+
+    .copy-btn {
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-primary);
+      color: var(--color-fg);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: var(--color-secondary); }
+
+    .hidden { display: none !important; }
+
+    .empty-state {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--color-muted-fg);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+        </div>
+        <div>
+          <h1>Roblox 2019 Archive Inspector</h1>
+          <p id="subtitle-meta">Loading archive-dump.json...</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="btn" href="restored-2019.html">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          Back to 2019 Home
+        </a>
+        <a class="btn" href="ARCHIVE-DUMP.md" target="_blank">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Markdown Report
+        </a>
+        <button type="button" class="btn btn-accent" id="btn-download-json">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download JSON
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <div class="controls-bar">
+      <nav class="tabs" role="tablist" aria-label="Archive data categories" id="tab-list">
+        <button type="button" class="tab-btn active" data-tab="overview">Overview</button>
+        <button type="button" class="tab-btn" data-tab="chats">Chats <span class="tab-count" id="cnt-chats">0</span></button>
+        <button type="button" class="tab-btn" data-tab="users">Users &amp; Friends <span class="tab-count" id="cnt-users">0</span></button>
+        <button type="button" class="tab-btn" data-tab="games">Games &amp; Hidden Place IDs <span class="tab-count" id="cnt-games">0</span></button>
+        <button type="button" class="tab-btn" data-tab="internals">Hidden DOM &amp; 2019 APIs <span class="tab-count" id="cnt-apis">0</span></button>
+      </nav>
+      <div class="search-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="global-search" class="search-input" type="search" placeholder="Filter chats, usernames, Place IDs, URLs...">
+      </div>
+    </div>
+
+    <div id="tab-overview" class="tab-panel"></div>
+    <div id="tab-chats" class="tab-panel hidden"></div>
+    <div id="tab-users" class="tab-panel hidden"></div>
+    <div id="tab-games" class="tab-panel hidden"></div>
+    <div id="tab-internals" class="tab-panel hidden"></div>
+  </main>
+
+  <script>
+    (async function () {
+      "use strict";
+
+      function esc(str) {
+        return String(str ?? "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;");
+      }
+
+      let dump;
+      try {
+        const res = await fetch("archive-dump.json");
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        dump = await res.json();
+      } catch (err) {
+        document.getElementById("tab-overview").innerHTML =
+          '<div class="panel"><div class="callout">Could not load <code>archive-dump.json</code> (' + esc(err.message) +
+          '). Run <code>npm run dev</code> and open <code>http://localhost:2019/archive</code>, or view <code>ARCHIVE-DUMP.md</code> directly.</div></div>';
+        return;
+      }
+
+      let activeTab = "overview";
+      let chatFilter = "all";
+      let query = "";
+
+      document.getElementById("subtitle-meta").textContent =
+        `${dump.account.username} (#${dump.account.userId}) • ${dump.snapshotMeta.serverMachineId} • ${dump.snapshotMeta.bytes.toLocaleString()} bytes`;
+
+      document.getElementById("cnt-chats").textContent = dump.stats.totalChatConversations;
+      document.getElementById("cnt-users").textContent = dump.stats.totalUniqueDiscoveredUsers;
+      document.getElementById("cnt-games").textContent = dump.stats.totalGameCards + dump.stats.hiddenPlaceIdsFound;
+      document.getElementById("cnt-apis").textContent = dump.stats.environmentUrlsCount;
+
+      const kpis = [
+        { label: "Chats Excavated", val: dump.stats.totalChatConversations, sub: `${dump.stats.unreadChats} unread · ${dump.stats.groupChats} groups` },
+        { label: "Unique Users", val: dump.stats.totalUniqueDiscoveredUsers, sub: `${dump.stats.visibleHomeFriends} Home row + chat DMs` },
+        { label: "Home Game Cards", val: dump.stats.totalGameCards, sub: `${dump.stats.uniqueHomeGames} unique experiences` },
+        { label: "Hidden Place IDs", val: dump.stats.hiddenPlaceIdsFound, sub: `VIP server + Mar 5 + DFP` },
+        { label: "Mar 5 Blast", val: dump.stats.march5BroadcastChats, sub: `friends sent Place 2805203007` },
+        { label: "2019 Microservices", val: dump.stats.environmentUrlsCount, sub: `Roblox.EnvironmentUrls` },
+      ];
+
+      document.getElementById("kpi-grid").innerHTML = kpis
+        .map(
+          (k) =>
+            `<div class="kpi-card">
+              <div class="kpi-label">${esc(k.label)}</div>
+              <div class="kpi-value">${esc(k.val)}</div>
+              <div class="kpi-sub">${esc(k.sub)}</div>
+            </div>`
+        )
+        .join("");
+
+      function renderOverview() {
+        const vip = dump.hiddenPlaceIds.find((p) => p.privateServerLinkCode);
+        document.getElementById("tab-overview").innerHTML = `
+          ${
+            vip
+              ? `<div class="callout"><strong>Hidden Forensic Find:</strong> Group chat #5 (<code>Mar 11</code>) contains a full 2019 <strong>Bubble Gum Simulator — SHELL EVENT</strong> VIP Private Server link (Place ID <code>${esc(vip.placeId)}</code>, code <code>${esc(vip.privateServerLinkCode)}</code>), and <strong>${dump.stats.march5BroadcastChats}</strong> March 5 DMs (alphabetically Z&rarr;T) all contain <code>https://www.roblox.com/games/2805203007</code> in both visible and hidden <code>ng-hide</code> spans.</div>`
+              : ""
+          }
+          <div class="two-col">
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Account Snapshot (2019)</h2></div>
+              <div class="kv-list">
+                <div class="kv-item"><div class="kv-k">Username / User ID</div><div class="kv-v">${esc(dump.account.username)} (#${esc(dump.account.userId)})</div></div>
+                <div class="kv-item"><div class="kv-k">Age &amp; DFP Targeting</div><div class="kv-v">${esc(dump.account.ageBracketLabel)} · Age ${esc(dump.account.adTargetingAge)} · ${esc(dump.account.adTargetingGender)}</div></div>
+                <div class="kv-item"><div class="kv-k">Membership &amp; Robux</div><div class="kv-v">${esc(dump.account.membershipClass)} · ${esc(dump.account.robuxBalance)} Robux</div></div>
+                <div class="kv-item"><div class="kv-k">Social Counters</div><div class="kv-v">${esc(dump.account.totalFriendsShown)} Friends · ${esc(dump.account.friendRequestsCount)} Req · ${esc(dump.account.unreadMessagesCount)} Msgs</div></div>
+                <div class="kv-item"><div class="kv-k">Estimated Date</div><div class="kv-v">${esc(dump.snapshotMeta.estimatedSnapshotDate)}</div></div>
+                <div class="kv-item"><div class="kv-k">Server &amp; Region Clue</div><div class="kv-v">${esc(dump.snapshotMeta.serverMachineId)} · ${esc(dump.snapshotMeta.regionHint)}</div></div>
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Roblox+ Extension Forensics</h2></div>
+              <div class="kv-list">
+                <div class="kv-item"><div class="kv-k">Extension ID</div><div class="kv-v">${esc(dump.extensionArtifacts.chromeExtensionId)}</div></div>
+                <div class="kv-item"><div class="kv-k">Hidden Themes Extracted</div><div class="kv-v">${esc(dump.extensionArtifacts.hiddenThemesExtracted.join(", "))}</div></div>
+                <div class="kv-item"><div class="kv-k">Injected DOM Removed</div><div class="kv-v">${esc(dump.extensionArtifacts.injectedNodesRemoved.join(" · "))}</div></div>
+                <div class="kv-item"><div class="kv-k">Hijacked Nav Restored</div><div class="kv-v">${esc(dump.extensionArtifacts.hijackedNavRestored)}</div></div>
+              </div>
+            </section>
+          </div>
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">2019 Left-Nav Sponsored Events (${dump.sponsoredEvents.length})</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Event</th><th>Target URL</th><th>Original CDN Image</th></tr></thead>
+                <tbody>
+                  ${dump.sponsoredEvents
+                    .map(
+                      (ev) =>
+                        `<tr><td><strong>${esc(ev.title)}</strong></td><td class="mono">${esc(ev.href)}</td><td class="mono">${esc(ev.originalImageUrl)}</td></tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderChats() {
+        const q = query.toLowerCase();
+        const filtered = dump.chats.filter((c) => {
+          if (chatFilter === "unread" && !c.unread) return false;
+          if (chatFilter === "group" && c.type !== "group") return false;
+          if (chatFilter === "links" && c.extractedUrls.length === 0) return false;
+          if (chatFilter === "nonblast" && c.extractedUrls.some((u) => u.includes("2805203007"))) return false;
+          if (!q) return true;
+          return (
+            c.title.toLowerCase().includes(q) ||
+            c.preview.toLowerCase().includes(q) ||
+            c.conversationId.includes(q) ||
+            c.timestamp.toLowerCase().includes(q) ||
+            c.hiddenMessages.some((m) => m.toLowerCase().includes(q))
+          );
+        });
+
+        const filtersHtml = [
+          ["all", `All (${dump.chats.length})`],
+          ["nonblast", `Personal & Group (${dump.chats.length - dump.stats.march5BroadcastChats})`],
+          ["unread", `Unread (${dump.stats.unreadChats})`],
+          ["group", `Group Chats (${dump.stats.groupChats})`],
+          ["links", `Contains Game/VIP Links (${dump.chats.filter((c) => c.extractedUrls.length).length})`],
+        ]
+          .map(
+            ([id, label]) =>
+              `<button type="button" class="chip ${chatFilter === id ? "active" : ""}" data-cfilter="${id}">${esc(label)}</button>`
+          )
+          .join("");
+
+        document.getElementById("tab-chats").innerHTML = `
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">All Chat Conversations &amp; Hidden Spans</h2></div>
+            <div class="filter-row">${filtersHtml}</div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>#</th><th>Date</th><th>Status</th><th>Conversation / Members</th><th>Visible &amp; Hidden Message</th><th>Conv ID &amp; Avatar UIDs</th></tr>
+                </thead>
+                <tbody>
+                  ${
+                    filtered.length
+                      ? filtered
+                          .map((c) => {
+                            const badges = [
+                              c.unread ? '<span class="badge badge-unread">UNREAD</span>' : "",
+                              c.type === "group" ? '<span class="badge badge-group">GROUP</span>' : '<span class="badge badge-dm">DM</span>',
+                              c.extractedUrls.some((u) => u.includes("privateServerLinkCode"))
+                                ? '<span class="badge badge-vip">VIP LINK</span>'
+                                : "",
+                            ]
+                              .filter(Boolean)
+                              .join(" ");
+                            const uidNotes = c.avatars
+                              .filter((a) => a.userId)
+                              .map((a) => `${a.userId}${a.resolvedUsername ? " (" + a.resolvedUsername + ")" : ""}`)
+                              .join(", ");
+                            const hiddenTag = c.hiddenMessages.length
+                              ? `<div class="mono" style="color:#94A3B8;margin-top:4px;">ng-hide span: ${esc(c.hiddenMessages.join(" | "))}</div>`
+                              : "";
+                            return `<tr>
+                              <td class="mono">${c.index}</td>
+                              <td class="mono" style="white-space:nowrap;">${esc(c.timestamp)}</td>
+                              <td style="white-space:nowrap;">${badges}</td>
+                              <td><strong>${esc(c.title)}</strong></td>
+                              <td style="word-break:break-word;">${esc(c.preview)}${hiddenTag}</td>
+                              <td class="mono"><div>${esc(c.conversationId)}</div>${uidNotes ? `<div style="color:#7DD3FC;margin-top:2px;">UIDs: ${esc(uidNotes)}</div>` : ""}</td>
+                            </tr>`;
+                          })
+                          .join("")
+                      : '<tr><td colspan="6" class="empty-state">No chats match your filter.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+
+        document.querySelectorAll("#tab-chats .chip").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            chatFilter = btn.getAttribute("data-cfilter");
+            renderChats();
+          });
+        });
+      }
+
+      function renderUsers() {
+        const q = query.toLowerCase();
+        const users = dump.allDiscoveredUsers.filter(
+          (u) =>
+            !q ||
+            u.username.toLowerCase().includes(q) ||
+            (u.userId && u.userId.includes(q)) ||
+            u.sources.some((s) => s.includes(q))
+        );
+
+        document.getElementById("tab-users").innerHTML = `
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">Master Directory — All ${dump.allDiscoveredUsers.length} Discovered Users</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Username</th><th>User ID</th><th>Found In</th><th>Last Chat</th><th>Original 2019 Avatar Hash</th></tr></thead>
+                <tbody>
+                  ${
+                    users.length
+                      ? users
+                          .map(
+                            (u) => `<tr>
+                              <td><strong>${esc(u.username)}</strong></td>
+                              <td class="mono">${u.userId ? esc(u.userId) : '<span style="color:#64748B;">—</span>'}</td>
+                              <td>${u.sources.map((s) => `<span class="badge badge-dm">${esc(s)}</span>`).join(" ")}</td>
+                              <td class="mono">${esc(u.lastChatTimestamp || "—")}</td>
+                              <td class="mono" style="color:#94A3B8;word-break:break-all;">${esc(u.originalAvatarUrl || "—")}</td>
+                            </tr>`
+                          )
+                          .join("")
+                      : '<tr><td colspan="5" class="empty-state">No users match your search.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+          ${
+            dump.unresolvedGroupUids.length
+              ? `<div class="panel">
+                  <div class="panel-header"><h2 class="panel-title">Unresolved Hidden Group-Avatar User IDs (${dump.unresolvedGroupUids.length})</h2></div>
+                  <div class="table-wrap">
+                    <table>
+                      <thead><tr><th>Hidden User ID (from img title)</th><th>Group Chat</th><th>Candidate Members</th></tr></thead>
+                      <tbody>
+                        ${dump.unresolvedGroupUids
+                          .map(
+                            (g) =>
+                              `<tr><td class="mono"><span class="badge badge-green">${esc(g.userId)}</span></td><td>${esc(g.foundInGroup)}</td><td class="mono">${esc(g.possibleUsernames.join(", "))}</td></tr>`
+                          )
+                          .join("")}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>`
+              : ""
+          }
+        `;
+      }
+
+      function renderGames() {
+        const q = query.toLowerCase();
+        const hiddenPids = dump.hiddenPlaceIds.filter(
+          (p) => !q || p.placeId.includes(q) || p.url.toLowerCase().includes(q) || p.source.toLowerCase().includes(q)
+        );
+        const allCards = dump.gameSections.flatMap((s) => s.games).filter(
+          (g) => !q || g.title.toLowerCase().includes(q) || g.section.toLowerCase().includes(q)
+        );
+
+        document.getElementById("tab-games").innerHTML = `
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">Hidden Place IDs &amp; VIP Server Links (${hiddenPids.length})</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Place ID</th><th>Source</th><th>Count</th><th>Full URL / Private Server Code</th><th></th></tr></thead>
+                <tbody>
+                  ${
+                    hiddenPids.length
+                      ? hiddenPids
+                          .map(
+                            (p) => `<tr>
+                              <td class="mono"><span class="badge ${p.privateServerLinkCode ? "badge-vip" : "badge-green"}">${esc(p.placeId)}</span></td>
+                              <td class="mono">${esc(p.source)}</td>
+                              <td class="mono">${p.occurrences}</td>
+                              <td class="mono" style="word-break:break-all;">${esc(p.url)}</td>
+                              <td><button type="button" class="copy-btn" data-copy="${esc(p.url)}">Copy</button></td>
+                            </tr>`
+                          )
+                          .join("")
+                      : '<tr><td colspan="5" class="empty-state">No hidden Place IDs match your search.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">Home Page Game Cards (${allCards.length} shown / ${dump.stats.totalGameCards} total)</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Section</th><th>Title</th><th>Rating</th><th>Playing (2019)</th><th>Original 2019 Thumbnail URL</th></tr></thead>
+                <tbody>
+                  ${
+                    allCards.length
+                      ? allCards
+                          .map(
+                            (g) => `<tr>
+                              <td><span class="badge badge-group">${esc(g.section)}</span></td>
+                              <td><strong>${esc(g.title)}</strong></td>
+                              <td class="mono">${esc(g.votePercentage)}</td>
+                              <td class="mono">${esc(g.playingCount)}</td>
+                              <td class="mono" style="color:#94A3B8;word-break:break-all;">${esc(g.originalThumbUrl)}</td>
+                            </tr>`
+                          )
+                          .join("")
+                      : '<tr><td colspan="5" class="empty-state">No games match your search.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderInternals() {
+        const q = query.toLowerCase();
+        const envEntries = Object.entries(dump.environmentUrls).filter(
+          ([k, v]) => !q || k.toLowerCase().includes(q) || v.toLowerCase().includes(q)
+        );
+        document.getElementById("tab-internals").innerHTML = `
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">Hidden 2019 Modals &amp; Overlays in ORIGINAL.html (${dump.hiddenOverlays.length})</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>DOM Selector</th><th>Hidden Text Snapshot</th></tr></thead>
+                <tbody>
+                  ${dump.hiddenOverlays
+                    .map((o) => `<tr><td class="mono">${esc(o.selector)}</td><td>${esc(o.textPreview)}</td></tr>`)
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><h2 class="panel-title">2019 Roblox.EnvironmentUrls (${envEntries.length} endpoints)</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Service Key</th><th>2019 Endpoint URL</th></tr></thead>
+                <tbody>
+                  ${envEntries
+                    .map(([k, v]) => `<tr><td class="mono">${esc(k)}</td><td class="mono">${esc(v)}</td></tr>`)
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAll() {
+        renderOverview();
+        renderChats();
+        renderUsers();
+        renderGames();
+        renderInternals();
+      }
+
+      document.getElementById("tab-list").addEventListener("click", (e) => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        activeTab = btn.getAttribute("data-tab");
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("hidden", p.id !== "tab-" + activeTab));
+      });
+
+      document.getElementById("global-search").addEventListener("input", (e) => {
+        query = e.target.value.trim();
+        renderAll();
+      });
+
+      document.body.addEventListener("click", (e) => {
+        const btn = e.target.closest(".copy-btn");
+        if (!btn) return;
+        const val = btn.getAttribute("data-copy");
+        navigator.clipboard?.writeText(val).then(() => {
+          btn.textContent = "Copied";
+          setTimeout(() => { btn.textContent = "Copy"; }, 1400);
+        });
+      });
+
+      document.getElementById("btn-download-json").addEventListener("click", () => {
+        const blob = new Blob([JSON.stringify(dump, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "roblox-2019-archive-dump.json";
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

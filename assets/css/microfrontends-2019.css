@@ -1,0 +1,831 @@
+/* ==========================================================================
+   2019 Roblox Home — Restored Micro-Frontend Styles & Offline Polish
+   Reconstructs the retired 2019 micro-frontend CSS bundles:
+     - friendsite.roblox.com/people-list
+     - gamesite.roblox.com/places-list
+     - notificationsite.roblox.com/notification-stream
+     - chatsite.roblox.com/chat
+   Plus offline fallback styling and the 2019 Time-Machine theme switcher.
+   ========================================================================== */
+
+/* AngularJS ng-hide compatibility (since live Angular runtime is stripped) */
+.ng-hide,
+[ng-cloak],
+.ng-cloak {
+    display: none !important;
+}
+
+/* Clean geometric sans-serif fallback for HCo Gotham SSm */
+@font-face {
+    font-family: "HCo Gotham SSm";
+    src: local("Montserrat"), local("Proxima Nova"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+    font-weight: 300 900;
+    font-style: normal;
+}
+
+/* Hide dead empty ad containers cleanly */
+.abp,
+.abp-container,
+#Skyscraper-Abp-Left,
+#Skyscraper-Abp-Right {
+    display: none !important;
+}
+
+/* Fix body/wrap/header polish */
+html, body {
+    min-height: 100%;
+}
+
+/* Ensure header popovers can be opened cleanly by restored-2019.js */
+.rbx-header .rbx-navbar-icon-group > li {
+    position: relative;
+}
+
+.rbx-header .rbx-popover-content.r2019-popover-open {
+    display: block !important;
+    position: absolute;
+    top: 44px;
+    right: 0;
+    z-index: 1060;
+    min-width: 150px;
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.rbx-header .rbx-popover-content.r2019-popover-open .dropdown-menu {
+    display: block;
+    position: static;
+    float: none;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.darkblox-theme .rbx-header .rbx-popover-content.r2019-popover-open,
+.darkblox-theme .rbx-header .rbx-popover-content.r2019-popover-open .dropdown-menu {
+    background: #303030;
+    color: #fff;
+}
+
+/* Search dropdown open state */
+#navbar-universal-search.r2019-search-open > .dropdown-menu {
+    display: block;
+}
+
+/* Left sidebar responsive toggle */
+#navigation.nav-show {
+    left: 0 !important;
+    display: block !important;
+}
+
+/* ---- People List (friendsite.roblox.com/people-list) ---- */
+.people-list-container .people-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.people-list-container .people-list-header h3 {
+    margin: 0;
+    float: none;
+}
+
+.people-list-container .people-list-header .friends-count {
+    margin-left: 4px;
+    font-weight: 400;
+}
+
+.people-list .hlist {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 12px;
+    padding: 4px 0 8px;
+}
+
+.people-list .friend {
+    flex: 0 0 96px;
+    width: 96px;
+    text-align: center;
+    position: relative;
+}
+
+.people-list .friend-link {
+    display: block;
+    text-decoration: none;
+}
+
+.people-list .friend-avatar {
+    display: block;
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 6px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #d8d8d8;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+}
+
+.people-list .friend-avatar img.avatar-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.people-list .friend-name {
+    display: block;
+    font-size: 13px;
+    line-height: 1.3;
+    max-width: 96px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.people-list .avatar-container {
+    position: relative;
+}
+
+.people-list .friend-status {
+    position: absolute;
+    right: 6px;
+    top: 62px;
+}
+
+/* Home header avatar polish */
+.home-header .avatar-headshot-lg {
+    display: inline-block;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e3e3e3;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+    vertical-align: middle;
+}
+
+.home-header .avatar-headshot-lg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---- Places List (gamesite.roblox.com/places-list) ---- */
+.places-list .game-cards {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (max-width: 1100px) {
+    .places-list .game-cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .places-list .game-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.places-list .game-cards .list-item.game-card.game-tile {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+}
+
+.places-list .game-card-container {
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px 0 rgba(25, 25, 25, 0.2);
+    overflow: hidden;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+    height: 100%;
+}
+
+.places-list .game-card-container:hover {
+    box-shadow: 0 3px 10px 0 rgba(25, 25, 25, 0.28);
+    transform: translateY(-1px);
+}
+
+.places-list .game-card-thumb-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #e8e8e8;
+}
+
+.places-list .game-card-thumb-container img.game-card-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.places-list .game-card-name {
+    padding: 6px 8px 2px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.places-list .game-card-info {
+    padding: 2px 8px 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #757575;
+}
+
+.places-list .game-card-info .info-label {
+    margin-right: 4px;
+}
+
+/* ---- Notification Stream (notificationsite.roblox.com/notification-stream) ---- */
+#notification-stream.notification-stream-base {
+    position: fixed;
+    top: 44px;
+    right: 92px;
+    width: 380px;
+    max-width: calc(100vw - 24px);
+    z-index: 1055;
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    color: #393b3d;
+}
+
+#notification-stream.invisible {
+    display: none !important;
+}
+
+#notification-stream .notification-stream-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid #e3e3e3;
+    background: #f2f4f5;
+    border-radius: 3px 3px 0 0;
+    font-weight: 600;
+}
+
+#notification-stream .notification-stream-body {
+    min-height: 200px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding: 14px;
+}
+
+#notification-stream .notification-stream-loading {
+    display: none;
+}
+
+#notification-stream .container-empty {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 16px;
+    color: #757575;
+}
+
+.darkblox-theme #notification-stream.notification-stream-base {
+    background: #212121;
+    color: #fff;
+    border: 1px solid #424242;
+}
+
+.darkblox-theme #notification-stream .notification-stream-header {
+    background: #303030;
+    border-bottom-color: #424242;
+}
+
+/* ---- 2019 Roblox Chat Dock (chatsite.roblox.com/chat) ---- */
+#chat-container.chat-container {
+    position: fixed;
+    right: 16px;
+    bottom: 0;
+    z-index: 1050;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    font-family: "HCo Gotham SSm", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+#chat-main.chat-main {
+    width: 276px;
+    background: #fff;
+    border-radius: 4px 4px 0 0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+#chat-container.collapsed #chat-body {
+    display: none;
+}
+
+#chat-header.chat-windows-header {
+    height: 36px;
+    background-color: #00a2ff;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+#chat-header .chat-header-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+}
+
+#chat-header .chat-header-action {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#chat-header .notification-red {
+    background: #d86868;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 6px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#chat-body.chat-body {
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+#chat-body .chat-search {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e3e3e3;
+    position: relative;
+}
+
+#chat-body .chat-search-input {
+    width: 100%;
+    height: 30px;
+    padding: 4px 10px;
+    border: 1px solid #b8b8b8;
+    border-radius: 3px;
+    font-size: 12px;
+    box-sizing: border-box;
+}
+
+#chat-friend-list.chat-friend-list {
+    flex: 1;
+    overflow-y: auto;
+    max-height: 312px;
+}
+
+#chat-friends.chat-friends {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#chat-friends .chat-friend-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.12s ease;
+}
+
+#chat-friends .chat-friend-container:hover {
+    background-color: #f2f4f5;
+}
+
+#chat-friends .chat-friend-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #e3e3e3;
+    position: relative;
+}
+
+#chat-friends .chat-friend-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Group chat 2x2 / 2-up / 3-up quadrant avatars inside the 36x36 circle */
+#chat-friends .chat-friend-avatar ul.avatar-group {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1px;
+    background: #fff;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+#chat-friends .chat-friend-avatar ul.avatar-group.avatar-double {
+    grid-template-rows: 1fr;
+}
+
+#chat-friends .chat-friend-avatar ul.avatar-group li.avatar-item {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#chat-friends .chat-friend-avatar ul.avatar-group li.avatar-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#chat-friends .chat-friend-info {
+    flex: 1;
+    min-width: 0;
+    border-bottom: 0 !important;
+}
+
+#chat-friends .chat-friend-info-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+#chat-friends .chat-friend-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #393b3d;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#chat-friends .chat-brief-timestamp {
+    font-size: 11px;
+    color: #888;
+    flex-shrink: 0;
+}
+
+#chat-friends .chat-friend-message {
+    font-size: 12px;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 2px;
+}
+
+#chat-friends .chat-friend-message.unread {
+    color: #191919;
+    font-weight: 600;
+}
+
+/* Mock popout chat dialog */
+.r2019-chat-dialog {
+    width: 268px;
+    background: #fff;
+    border-radius: 4px 4px 0 0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.r2019-chat-dialog .dialog-header {
+    height: 36px;
+    background: #00a2ff;
+    color: #fff;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.r2019-chat-dialog .dialog-close {
+    background: none;
+    border: 0;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.r2019-chat-dialog .dialog-body {
+    height: 220px;
+    overflow-y: auto;
+    padding: 10px;
+    background: #f2f4f5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.r2019-chat-dialog .dialog-msg {
+    max-width: 85%;
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.r2019-chat-dialog .dialog-msg.inbound {
+    align-self: flex-start;
+    background: #fff;
+    color: #191919;
+    border: 1px solid #e0e0e0;
+}
+
+.r2019-chat-dialog .dialog-msg.outbound {
+    align-self: flex-end;
+    background: #00a2ff;
+    color: #fff;
+}
+
+.r2019-chat-dialog .dialog-input-row {
+    display: flex;
+    border-top: 1px solid #e0e0e0;
+    background: #fff;
+}
+
+.r2019-chat-dialog .dialog-input-row input {
+    flex: 1;
+    border: 0;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    outline: none;
+    background: transparent;
+}
+
+.r2019-chat-dialog .dialog-input-row button {
+    border: 0;
+    background: #00a2ff;
+    color: #fff;
+    padding: 0 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Theme overrides for our chat dialog */
+.obc-theme-v2 .r2019-chat-dialog .dialog-header,
+.obc-theme-v2 .r2019-chat-dialog .dialog-msg.outbound,
+.obc-theme-v2 .r2019-chat-dialog .dialog-input-row button {
+    background: rgb(49, 49, 49);
+}
+
+.easter-theme-v2 .r2019-chat-dialog .dialog-header,
+.easter-theme-v2 .r2019-chat-dialog .dialog-input-row button {
+    background: rgb(220, 126, 207);
+}
+
+.easter-theme-v2 .r2019-chat-dialog .dialog-msg.outbound {
+    background: rgb(233, 185, 227);
+    color: rgb(91, 56, 109);
+}
+
+.darkblox-theme #chat-body,
+.darkblox-theme .r2019-chat-dialog,
+.darkblox-theme .r2019-chat-dialog .dialog-body,
+.darkblox-theme .r2019-chat-dialog .dialog-input-row {
+    background: #212121;
+    color: #fff;
+    border-color: #424242;
+}
+
+.darkblox-theme #chat-friends .chat-friend-container {
+    border-bottom-color: #303030;
+}
+
+.darkblox-theme #chat-friends .chat-friend-name,
+.darkblox-theme #chat-friends .chat-friend-message.unread {
+    color: #fff;
+}
+
+.darkblox-theme #chat-friends .chat-friend-message,
+.darkblox-theme #chat-friends .chat-brief-timestamp {
+    color: #b8b8b8;
+}
+
+.darkblox-theme .r2019-chat-dialog .dialog-msg.inbound {
+    background: #303030;
+    color: #fff;
+    border-color: #424242;
+}
+
+.darkblox-theme .r2019-chat-dialog .dialog-input-row input {
+    color: #fff;
+}
+
+/* ---- Easter Theme V2 background polish on restored Home ---- */
+.easter-theme-v2 .container-main > .content {
+    background-color: rgba(242, 244, 245, 0.94);
+}
+
+.obc-theme-v2 .container-main > .content {
+    background-color: #e3e3e3;
+}
+
+/* ---- 2019 Time-Machine / Theme Switcher Floating Bar ---- */
+#r2019-toolbar {
+    position: fixed;
+    left: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    font-family: "HCo Gotham SSm", "Segoe UI", system-ui, sans-serif;
+    background: rgba(25, 27, 29, 0.94);
+    color: #f2f4f5;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(8px);
+    padding: 10px 12px;
+    max-width: calc(100vw - 320px);
+    transition: all 0.18s ease;
+}
+
+#r2019-toolbar.minimized {
+    padding: 6px 10px;
+}
+
+#r2019-toolbar.minimized .r2019-toolbar-body {
+    display: none;
+}
+
+.r2019-toolbar-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.r2019-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.r2019-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #00b06f;
+    box-shadow: 0 0 8px #00b06f;
+}
+
+.r2019-min-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.r2019-min-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.r2019-toolbar-body {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.r2019-theme-btn {
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e6e8ea;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.14s ease;
+}
+
+.r2019-theme-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-1px);
+}
+
+.r2019-theme-btn.active {
+    background: #00a2ff;
+    border-color: #00a2ff;
+    color: #fff;
+    box-shadow: 0 0 12px rgba(0, 162, 255, 0.45);
+}
+
+.r2019-theme-btn[data-theme="obc-theme-v2"].active {
+    background: #313131;
+    border-color: #f5b942;
+    color: #ffd573;
+    box-shadow: 0 0 12px rgba(245, 185, 66, 0.35);
+}
+
+.r2019-theme-btn[data-theme="easter-theme-v2"].active {
+    background: rgb(220, 126, 207);
+    border-color: rgb(254, 212, 252);
+    color: #fff;
+    box-shadow: 0 0 12px rgba(220, 126, 207, 0.55);
+}
+
+.r2019-theme-btn[data-theme="darkblox-theme"].active {
+    background: #135630;
+    border-color: #3fc679;
+    color: #fff;
+    box-shadow: 0 0 12px rgba(63, 198, 121, 0.4);
+}
+
+.r2019-theme-btn[data-egg="rainbow"].active {
+    background: linear-gradient(124deg, #99027f, #009bbd, #6aab1f, #005c9f, #b4200e);
+    background-size: 400% 400%;
+    animation: r2019-rainbow 3s ease infinite;
+    border-color: #fff;
+    color: #fff;
+}
+
+@keyframes r2019-rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Rockefeller Street Easter Egg mode (inspired by Roblox+ 2019 rockefellerStreet.css) */
+.r2019-rockefeller #header,
+.r2019-rockefeller #upgrade-now-button,
+.r2019-rockefeller #chat-header {
+    background: linear-gradient(124deg, #99027f, #009bbd, #6aab1f, #005c9f, #b4200e) !important;
+    background-size: 600% 600% !important;
+    animation: r2019-rainbow 4s ease infinite !important;
+}
+
+/* Toast notification for offline links */
+#r2019-toast {
+    position: fixed;
+    top: 56px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+    z-index: 10000;
+    background: rgba(25, 27, 29, 0.94);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#r2019-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
