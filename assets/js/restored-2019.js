@@ -7,6 +7,7 @@
     var THEME_CLASSES = ["obc-theme-v2", "easter-theme-v2", "darkblox-theme"];
     var STORAGE_KEY = "r2019_active_theme";
     var EGG_KEY = "r2019_rockefeller";
+    var RPLUS_KEY = "r2019_rplus_ui";
 
     function showToast(message) {
         var toast = document.getElementById("r2019-toast");
@@ -69,6 +70,18 @@
         }
     }
 
+    function applyRplusUi(enabled, silent) {
+        document.documentElement.classList.toggle("r2019-rplus-ui", !!enabled);
+        var btn = document.querySelector('#r2019-toolbar .r2019-theme-btn[data-egg="rplus"]');
+        if (btn) btn.classList.toggle("active", !!enabled);
+        try {
+            localStorage.setItem(RPLUS_KEY, enabled ? "1" : "0");
+        } catch (e) {}
+        if (!silent) {
+            showToast(enabled ? "Roblox+ 2019 UI icons ON (official GitHub icon_32x32 & navicon)" : "Roblox+ UI icons OFF (pure Vanilla 2019)");
+        }
+    }
+
     function mountToolbar() {
         if (document.getElementById("r2019-toolbar")) return;
         var bar = document.createElement("div");
@@ -83,6 +96,7 @@
             '  <button type="button" class="r2019-theme-btn" data-theme="obc-theme-v2">OBC V2</button>' +
             '  <button type="button" class="r2019-theme-btn" data-theme="easter-theme-v2">Easter V2</button>' +
             '  <button type="button" class="r2019-theme-btn" data-theme="darkblox-theme">Darkblox</button>' +
+            '  <button type="button" class="r2019-theme-btn" data-egg="rplus" title="Toggle official 2019 Roblox+ navbar & sidebar icons">Roblox+ UI</button>' +
             '  <button type="button" class="r2019-theme-btn" data-egg="rainbow" title="Roblox+ 2019 rockefellerStreet.css Easter Egg">1273 Rainbow</button>' +
             '  <a class="r2019-theme-btn" href="archive.html" style="text-decoration:none;border-color:rgba(34,197,94,0.55);color:#86efac;" title="Open full forensic dump of all 30 chats, users, games & hidden Place IDs">Full Data Dump</a>' +
             '</div>';
@@ -102,17 +116,25 @@
             if (target.getAttribute("data-egg") === "rainbow") {
                 var isOn = document.documentElement.classList.contains("r2019-rockefeller");
                 applyRockefeller(!isOn, false);
+                return;
+            }
+            if (target.getAttribute("data-egg") === "rplus") {
+                var rOn = document.documentElement.classList.contains("r2019-rplus-ui");
+                applyRplusUi(!rOn, false);
             }
         });
 
         var saved = "";
         var savedEgg = false;
+        var savedRplus = false;
         try {
             saved = localStorage.getItem(STORAGE_KEY) || "";
             savedEgg = localStorage.getItem(EGG_KEY) === "1";
+            savedRplus = localStorage.getItem(RPLUS_KEY) === "1";
         } catch (e) {}
         applyTheme(saved, true);
         if (savedEgg) applyRockefeller(true, true);
+        if (savedRplus) applyRplusUi(true, true);
     }
 
     /* ----------------------------------------------------------------------

@@ -6,6 +6,7 @@
   "description": "Offline 2019 Roblox Home DOM restoration & hidden Roblox+ theme extractor",
   "scripts": {
     "build": "node scripts/restore.mjs",
+    "recover": "node scripts/recover-deep.mjs",
     "dev": "node scripts/serve.mjs",
     "start": "node scripts/serve.mjs"
   },

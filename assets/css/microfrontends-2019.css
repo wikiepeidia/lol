@@ -15,13 +15,8 @@
     display: none !important;
 }
 
-/* Clean geometric sans-serif fallback for HCo Gotham SSm */
-@font-face {
-    font-family: "HCo Gotham SSm";
-    src: local("Montserrat"), local("Proxima Nova"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
-    font-weight: 300 900;
-    font-style: normal;
-}
+/* Authentic 2019 HCo Gotham SSm fonts are now served locally from assets/fonts/
+   via base-gotham.css (recovered from Wayback Machine). */
 
 /* Hide dead empty ad containers cleanly */
 .abp,
@@ -790,6 +785,13 @@ html, body {
     animation: r2019-rainbow 3s ease infinite;
     border-color: #fff;
     color: #fff;
+}
+
+.r2019-theme-btn[data-egg="rplus"].active {
+    background: #e63d3b;
+    border-color: #ff8a88;
+    color: #fff;
+    box-shadow: 0 0 12px rgba(230, 61, 59, 0.5);
 }
 
 @keyframes r2019-rainbow {

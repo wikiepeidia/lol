@@ -26,6 +26,15 @@ const ORIGINAL_HTML = path.join(ROOT, "ORIGINAL.html");
 const OUTPUT_HTML = path.join(ROOT, "restored-2019.html");
 const OUTPUT_DUMP_JSON = path.join(ROOT, "archive-dump.json");
 const OUTPUT_DUMP_MD = path.join(ROOT, "ARCHIVE-DUMP.md");
+const RECOVERY_MANIFEST = path.join(ROOT, "assets", "recovery-manifest.json");
+
+async function loadRecoveryManifest() {
+  try {
+    return JSON.parse(await fs.readFile(RECOVERY_MANIFEST, "utf8"));
+  } catch {
+    return { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [] };
+  }
+}
 
 const ASSETS_CSS_DIR = path.join(ROOT, "assets", "css");
 const ASSETS_IMG_DIR = path.join(ROOT, "assets", "img");
@@ -175,7 +184,7 @@ async function downloadAssetPool(urls) {
   return map;
 }
 
-async function fetchAndLocalizeCss() {
+async function fetchAndLocalizeCss(manifest) {
   console.log("[1/6] Preparing 2019 CSS bundles...");
   const rawCssMap = new Map();
   const assetUrls = [];
@@ -204,7 +213,7 @@ async function fetchAndLocalizeCss() {
   for (const cssText of rawCssMap.values()) {
     for (const m of cssText.matchAll(urlRegex)) {
       const ref = m[2].trim();
-      if (ref.startsWith("data:") || ref.startsWith("#") || ref.startsWith("/fonts/") || ref.startsWith("../img/")) {
+      if (ref.startsWith("data:") || ref.startsWith("#") || ref.startsWith("/fonts/") || ref.startsWith("../img/") || ref.startsWith("../fonts/")) {
         continue;
       }
       if (ref.startsWith("https://images.rbxcdn.com/") || ref.startsWith("http://images.rbxcdn.com/")) {
@@ -219,23 +228,39 @@ async function fetchAndLocalizeCss() {
     }
   }
 
+  let downloaded = new Map();
   if (assetUrls.length > 0) {
     console.log(`[2/6] Caching ${new Set(assetUrls).size} 2019 sprite/image assets locally...`);
-    const downloaded = await downloadAssetPool(assetUrls);
+    downloaded = await downloadAssetPool(assetUrls);
     console.log(`  [OK] Cached ${downloaded.size}/${new Set(assetUrls).size} CSS assets into assets/img/`);
-    for (const [filename, cssText] of rawCssMap.entries()) {
-      const localized = cssText.replace(urlRegex, (fullMatch, _q, rawRef) => {
-        const ref = rawRef.trim();
-        const full = refMap.get(ref);
-        if (full && downloaded.has(full)) {
-          return `url('../img/${downloaded.get(full)}')`;
-        }
-        return fullMatch;
-      });
-      await fs.writeFile(path.join(ASSETS_CSS_DIR, filename), localized, "utf8");
-    }
   } else {
     console.log("[2/6] All CSS sprite/image assets already localized in assets/img/");
+  }
+
+  // Rewrite CSS image & recovered GothamSSm font URLs to local relative paths
+  let fontRewrites = 0;
+  for (const [filename, cssText] of rawCssMap.entries()) {
+    const localized = cssText.replace(urlRegex, (fullMatch, _q, rawRef) => {
+      const ref = rawRef.trim();
+      if (ref.startsWith("/fonts/gotham/")) {
+        const fontFile = ref.replace("/fonts/gotham/", "");
+        if (manifest.fonts?.[fontFile]) {
+          fontRewrites++;
+          return `url('../fonts/${fontFile}')`;
+        }
+      }
+      const full = refMap.get(ref);
+      if (full && downloaded.has(full)) {
+        return `url('../img/${downloaded.get(full)}')`;
+      }
+      return fullMatch;
+    });
+    if (localized !== cssText) {
+      await fs.writeFile(path.join(ASSETS_CSS_DIR, filename), localized, "utf8");
+    }
+  }
+  if (fontRewrites > 0) {
+    console.log(`  [OK] Wired ${fontRewrites} authentic 2019 GothamSSm @font-face URLs in CSS`);
   }
 }
 
@@ -342,7 +367,7 @@ function makeGameTileSvg(title) {
  * Forensically excavate EVERY visible & hidden piece of data from raw ORIGINAL.html
  * before any DOM cleanup happens.
  */
-function buildForensicDump(rawHtml, $) {
+function buildForensicDump(rawHtml, $, manifest) {
   const lineCount = rawHtml.split(/\r?\n/).length;
   const userMeta = $('meta[name="user-data"]');
   const localeMeta = $('meta[name="locale-data"]');
@@ -386,6 +411,11 @@ function buildForensicDump(rawHtml, $) {
   const friendsList = [];
   const uidToName = new Map();
   const nameToUid = new Map();
+
+  // Seed with any User IDs resolved during deep recovery
+  for (const [unameLower, uid] of Object.entries(manifest.usernameToUserId || {})) {
+    nameToUid.set(unameLower, String(uid));
+  }
 
   $("#people-list-container li.friend").each((_, el) => {
     const $li = $(el);
@@ -595,6 +625,20 @@ function buildForensicDump(rawHtml, $) {
           source: "chat-group",
           lastChatTimestamp: ch.timestamp,
         });
+      }
+    }
+  }
+
+  // Resolve any UID -> username from nameToUid for all discovered users
+  for (const u of usersMap.values()) {
+    if (u.userId && !uidToName.has(u.userId)) {
+      uidToName.set(u.userId, u.username);
+    }
+  }
+  for (const ch of chats) {
+    for (const av of ch.avatars) {
+      if (av.userId && !av.resolvedUsername && uidToName.has(av.userId)) {
+        av.resolvedUsername = uidToName.get(av.userId);
       }
     }
   }
@@ -815,12 +859,12 @@ function renderMarkdownDump(dump) {
   return lines.join("\n");
 }
 
-async function extractThemesAndRestoreDom() {
+async function extractThemesAndRestoreDom(manifest) {
   console.log("[4/6] Excavating forensic archive dump from ORIGINAL.html...");
   const rawHtml = await fs.readFile(ORIGINAL_HTML, "utf8");
   const $ = cheerio.load(rawHtml, { decodeEntities: false });
 
-  const { dump, uidToName } = buildForensicDump(rawHtml, $);
+  const { dump, uidToName } = buildForensicDump(rawHtml, $, manifest);
   await fs.writeFile(OUTPUT_DUMP_JSON, JSON.stringify(dump, null, 2) + "\n", "utf8");
   await fs.writeFile(OUTPUT_DUMP_MD, renderMarkdownDump(dump), "utf8");
   console.log(
@@ -915,11 +959,22 @@ async function extractThemesAndRestoreDom() {
     "themes/obc-theme-v2.css",
     "themes/easter-theme-v2.css",
     "themes/darkblox-theme.css",
+    "themes/rplus/rplus-ui.css",
   ]) {
     $head.append(`\n    <link rel="stylesheet" href="${cssPath}">`);
   }
 
-  // 5. Localize live images.rbxcdn.com imgs & replace expired t0..t7.rbxcdn.com thumbnails
+  // Add opt-in Roblox+ 2019 UI icons (hidden by default; revealed via the 'Roblox+ UI' toggle)
+  const $navIcons = $(".rbx-navbar-icon-group").first();
+  if ($navIcons.length) {
+    $navIcons.prepend('<li id="r2019-navbar-rplus" class="navbar-icon-item"><a class="r2019-rplus-icon-32x32" title="Roblox+ 2019 (Official GitHub icon_32x32.png)"></a></li>');
+  }
+  const $upgradeLi = $("#navigation li.rbx-upgrade-now").first();
+  if ($upgradeLi.length) {
+    $upgradeLi.before('<li id="r2019-nav-rplus"><a href="#rplus-panel" data-rplus-panel="1" class="dynamic-overflow-container text-nav"><div><span class="r2019-rplus-navicon"></span></div><span class="font-header-2 dynamic-ellipsis-item">Control Panel</span></a></li>');
+  }
+
+  // 5. Localize live images.rbxcdn.com imgs & wire recovered Wayback 2019 thumbnails / real avatars
   const htmlRbxImgs = [];
   $("img").each((_, el) => {
     const src = $(el).attr("src") || "";
@@ -928,8 +983,13 @@ async function extractThemesAndRestoreDom() {
   const downloadedHtmlImgs = await downloadAssetPool(htmlRbxImgs);
 
   let localizedImgs = 0;
+  let waybackThumbsUsed = 0;
+  let placeIconsUsed = 0;
+  let realAvatarsUsed = 0;
   let fallbackAvatars = 0;
   let fallbackGames = 0;
+
+  const unameToUid = manifest.usernameToUserId || {};
 
   $("img").each((_, el) => {
     const $img = $(el);
@@ -940,33 +1000,62 @@ async function extractThemesAndRestoreDom() {
       localizedImgs++;
     } else if (/^https?:\/\/t\d\.rbxcdn\.com\//.test(src)) {
       $img.attr("data-original-src", src);
+      $img.removeAttr("ng-src");
+
+      // Priority 1: Authentic 2019 Wayback Machine exact thumbnail hash
+      if (manifest.waybackThumbs?.[src]) {
+        $img.attr("src", manifest.waybackThumbs[src]);
+        $img.attr("data-recovery-source", "wayback-2019");
+        waybackThumbsUsed++;
+        return;
+      }
+
       if ($img.hasClass("game-card-thumb")) {
         const title = cleanSpaces($img.attr("alt") || $img.attr("title") || "Roblox Game");
-        $img.attr("src", makeGameTileSvg(title));
-        fallbackGames++;
+        // Priority 2: Verified Place ID from ORIGINAL.html (Bubble Gum Simulator = 2512643572)
+        if (title.toLowerCase() === "bubble gum simulator" && manifest.placeIcons?.["2512643572"]) {
+          $img.attr("src", manifest.placeIcons["2512643572"]);
+          $img.attr("data-recovery-source", "roblox-place-icon");
+          placeIconsUsed++;
+        } else {
+          $img.attr("src", makeGameTileSvg(title));
+          fallbackGames++;
+        }
       } else {
         let label = "";
+        let uid = "";
         const titleUid = ($img.attr("title") || "").trim();
         if ($img.attr("id") === "home-avatar-thumb") {
           label = "wikiepeidia";
+          uid = "186311650";
         } else if ($img.closest(".avatar-group").length && titleUid) {
-          // Give each group quadrant avatar its own resolved username or distinct ID color
+          uid = titleUid;
           label = uidToName.get(titleUid) || `U${titleUid.slice(-2)}`;
         } else {
           const $li = $img.closest("li");
           if ($li.length) {
+            const liId = $li.attr("id") || "";
+            if (liId.startsWith("people-")) uid = liId.replace("people-", "");
             label = cleanSpaces($li.find(".friend-name, .chat-friend-name").first().text());
+            if (!uid && label) uid = unameToUid[label.toLowerCase()] || "";
           }
         }
-        $img.attr("src", makeAvatarSvg(label || "Robloxian"));
-        fallbackAvatars++;
+        if (uid && manifest.userAvatars?.[uid]) {
+          $img.attr("src", manifest.userAvatars[uid]);
+          $img.attr("data-recovery-source", "roblox-avatar-headshot");
+          realAvatarsUsed++;
+        } else {
+          $img.attr("src", makeAvatarSvg(label || "Robloxian"));
+          fallbackAvatars++;
+        }
       }
-      $img.removeAttr("ng-src");
     }
   });
 
   console.log(
-    `  [OK] Localized ${localizedImgs} live images.rbxcdn.com imgs; generated fallbacks for ${fallbackAvatars} avatars & ${fallbackGames} game tiles`
+    `  [OK] Localized ${localizedImgs} images.rbxcdn.com | ` +
+      `${waybackThumbsUsed} authentic 2019 Wayback thumbs | ${placeIconsUsed} verified Place icons | ` +
+      `${realAvatarsUsed} real Roblox avatars | ${fallbackAvatars} avatar SVGs & ${fallbackGames} game SVGs`
   );
 
   // 6. Set html lang, attach interactive offline script, and write output with <!DOCTYPE html>
@@ -984,9 +1073,10 @@ async function extractThemesAndRestoreDom() {
 
 async function main() {
   await ensureDirs();
-  await fetchAndLocalizeCss();
+  const manifest = await loadRecoveryManifest();
+  await fetchAndLocalizeCss(manifest);
   await fetchThemeAssets();
-  await extractThemesAndRestoreDom();
+  await extractThemesAndRestoreDom(manifest);
 }
 
 main().catch((err) => {

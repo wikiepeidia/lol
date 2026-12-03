@@ -1,0 +1,45 @@
+/* Authentic 2019 Roblox+ UI Icons (restored from official roblox-plus/extension @ 46d2704f1f)
+   Hidden by default to keep Vanilla 2019 DOM pure; toggled via .r2019-rplus-ui on <html>. */
+
+#r2019-navbar-rplus,
+#r2019-nav-rplus {
+    display: none;
+}
+
+.r2019-rplus-ui #r2019-navbar-rplus,
+.r2019-rplus-ui #r2019-nav-rplus {
+    display: list-item;
+}
+
+.r2019-rplus-icon-32x32 {
+    display: inline-block;
+    padding: 0 !important;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url('icon_32x32.png');
+    width: 28px;
+    height: 28px;
+    vertical-align: middle;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+#navigation .r2019-rplus-navicon {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background-size: 24px 24px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url('navicon.png');
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+#navigation li:hover .r2019-rplus-navicon {
+    background-image: url('icon_32x32.png');
+}
+
+#navigation li > a[data-rplus-panel]:hover {
+    color: rgb(230, 61, 59);
+}

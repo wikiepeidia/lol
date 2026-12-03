@@ -120,48 +120,39 @@
 | alantasdf | `783892117` | home-friends-row | — |
 | alexromorio | `148087082` | home-friends-row | — |
 | andemar122 | `547045920` | home-friends-row | — |
-| BaconWarrior201 | — | chat-dm | Mar 26 |
-| CreativityGaming0824 | — | chat-group | Mar 11 |
-| desmond_dost | — | chat-group | Mar 11 |
-| iilkyle | — | chat-group | Mar 11 |
+| BaconWarrior201 | `708007476` | chat-dm | Mar 26 |
+| CreativityGaming0824 | `536685441` | chat-group | Mar 11 |
+| desmond_dost | `911371260` | chat-group | Mar 11 |
+| iilkyle | `52090346` | chat-group | Mar 11 |
 | infinituscafe | `298439189` | chat-group | Mar 24 |
-| kio00087 | — | chat-group, chat-dm | Mar 24 |
-| TheDabby_GURL | — | chat-dm | Mar 12 |
-| themikelgaming | — | chat-group | Mar 11 |
-| Tobyisawesom | — | chat-dm | Mar 5 |
-| Tomaszxx | — | chat-dm | Mar 5 |
-| totolili | — | chat-dm | Mar 5 |
-| Tstan20049 | — | chat-dm | Mar 5 |
-| TwixBandits555 | — | chat-dm | Mar 5 |
-| UAPTAiN | — | chat-dm | Mar 5 |
-| UnderZone99 | — | chat-dm | Mar 5 |
-| villarube214 | — | chat-dm | Mar 5 |
-| vitquay | — | chat-dm | Mar 5 |
-| voltzrom | — | chat-dm | Mar 5 |
-| warhammer1980 | — | chat-dm | Mar 5 |
-| willyncabilao123 | — | chat-dm | Mar 5 |
-| windows2000get0wn3d | — | chat-dm | Mar 5 |
-| windows2000sp4 | — | chat-dm | Mar 5 |
-| witheredfoxy2099 | — | chat-dm | Mar 5 |
-| WoodierCosine4 | — | chat-dm | Mar 5 |
-| WuShuang | — | chat-dm | Mar 5 |
-| XBUBBLEX12 | — | chat-dm | Mar 5 |
-| XxKillerMachineXxs | — | chat-dm | Mar 5 |
-| Yancheek | — | chat-dm | Mar 5 |
-| YaserNiazi16 | — | chat-dm | Mar 5 |
-| Yautjamurderer | — | chat-dm | Mar 5 |
-| ZiNyK | — | chat-dm | Mar 5 |
-| ZODAZAZO1234 | — | chat-dm | Mar 5 |
-| zyboneq | — | chat-dm | Mar 5 |
-
-### Extra Hidden User IDs from Group Chat Avatar `title` Attributes
-
-| Hidden User ID | Group Chat | Candidate Members |
-|---|---|---|
-| `275379412` | 133EnchantedRedPro, 1evilzombie1, 25aavila16576, infinituscafe, kio00087 | kio00087 |
-| `536685441` | CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming | CreativityGaming0824, desmond_dost, iilkyle, themikelgaming |
-| `911371260` | CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming | CreativityGaming0824, desmond_dost, iilkyle, themikelgaming |
-| `52090346` | CreativityGaming0824, desmond_dost, iilkyle, infinituscafe, themikelgaming | CreativityGaming0824, desmond_dost, iilkyle, themikelgaming |
+| kio00087 | `275379412` | chat-group, chat-dm | Mar 24 |
+| TheDabby_GURL | `982444044` | chat-dm | Mar 12 |
+| themikelgaming | `232907175` | chat-group | Mar 11 |
+| Tobyisawesom | `97958675` | chat-dm | Mar 5 |
+| Tomaszxx | `208193759` | chat-dm | Mar 5 |
+| totolili | `187583928` | chat-dm | Mar 5 |
+| Tstan20049 | `110280782` | chat-dm | Mar 5 |
+| TwixBandits555 | `93847697` | chat-dm | Mar 5 |
+| UAPTAiN | `302378424` | chat-dm | Mar 5 |
+| UnderZone99 | `189490805` | chat-dm | Mar 5 |
+| villarube214 | `425992173` | chat-dm | Mar 5 |
+| vitquay | `483354220` | chat-dm | Mar 5 |
+| voltzrom | `197728722` | chat-dm | Mar 5 |
+| warhammer1980 | `400697356` | chat-dm | Mar 5 |
+| willyncabilao123 | `365117750` | chat-dm | Mar 5 |
+| windows2000get0wn3d | `348332979` | chat-dm | Mar 5 |
+| windows2000sp4 | `342087995` | chat-dm | Mar 5 |
+| witheredfoxy2099 | `309709107` | chat-dm | Mar 5 |
+| WoodierCosine4 | `358838873` | chat-dm | Mar 5 |
+| WuShuang | `218144897` | chat-dm | Mar 5 |
+| XBUBBLEX12 | `219942427` | chat-dm | Mar 5 |
+| XxKillerMachineXxs | `303121298` | chat-dm | Mar 5 |
+| Yancheek | `106374810` | chat-dm | Mar 5 |
+| YaserNiazi16 | `170288727` | chat-dm | Mar 5 |
+| Yautjamurderer | `308480143` | chat-dm | Mar 5 |
+| ZiNyK | `240834691` | chat-dm | Mar 5 |
+| ZODAZAZO1234 | `309407848` | chat-dm | Mar 5 |
+| zyboneq | `294885860` | chat-dm | Mar 5 |
 
 ## 6. 2019 Roblox Microservice Environment URLs (47)
 
