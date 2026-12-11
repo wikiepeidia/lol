@@ -373,9 +373,9 @@
 | 24 | roblox.com/user/3359213 | 2 |
 | 25 | roghoul roblox | 2 |
 
-## 12. Roblox Audio Archive Inventory (`webarchive/arcive music/ROblox` — 49 files, 90.4 MB)
+## 12. Roblox Audio Archive Inventory (49 files, 90.4 MB)
 
-> **Asset ID Breakdown (from `Description.html` + 7 Roblox library / `robloxsong.com` screenshots):** `10` verified public Roblox Audio IDs · `29` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · `2` pre-2022 archives with unrecorded IDs · `7` reference screenshots · `1` upload draft HTML.
+> **Asset ID Breakdown (cross-verified via Roblox public API, `@wikiepeidia` Favorites, CSV/Twitch archives & 7 screenshots):** `11` verified public Roblox Audio IDs · `29` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · `1` pre-2022 archive with unrecorded ID · `7` reference screenshots · `1` upload draft HTML. **Live Internet Archive Mirror:** https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia (full cross-source catalog in `ROBLOX-AUDIO-ARCHIVE.md`).
 
 | File | Roblox Asset ID / Status | Track / Notes | Type | Size (KB) |
 |---|---|---|---|---|
@@ -383,34 +383,34 @@
 | 2.PNG | 8698295959 | Roblox library screenshot: nhạc tết v2 by @edwqaqwd (Feb 01, 2022) | `.png` | 165.7 |
 | 3.PNG | 8763230124 | Roblox library screenshot: Rick Roll (low remix loud) by @jynz_l (Mar 11, 2022) | `.png` | 157.9 |
 | 4.PNG | 2292735418 | Roblox library screenshot: (Invalid audio) by @Danciing98 — removed Mar 16, 2022 | `.png` | 241.9 |
-| 643113923967597520.mp3 | `7799861393` | Super Idol 的笑容 (with demonstration, archived ~Mar 2022) | `.mp3` | 2410.3 |
+| 643113923967597520.mp3 | `7799861393` | 【熱愛105度的你】Super Idol 的笑容 by @JerryJon998 (created 2021-10-22; archived ~Mar 2022; YT ref: 3yp5ekCHDbw) | `.mp3` | 2410.3 |
 | Angu The Album 3 - Creator Store.ogg | Bypassed audio (ID redacted) | Cupid (Bypassed, archived Sep 12, 2025) | `.ogg` | 1060.0 |
-| B-i-Ca-H-Ch-Minh-Ballad-of-Ho-Chi-Minh.mp3 | Pre-2022 archive (ID unrecorded) | Bài ca Hồ Chí Minh / Ballad of Ho Chi Minh (archived ~Mar 2022) | `.mp3` | 4947.7 |
+| B-i-Ca-H-Ch-Minh-Ballad-of-Ho-Chi-Minh.mp3 | `5401700046` | Bài Ca Hồ Chí Minh (Ballad of Ho Chi Minh) by @[VT] Socialist Republic of Vietnam (created 2020-07-21; archived ~Mar 2022; recovered from @wikiepeidia Favorites) | `.mp3` | 4947.7 |
 | Beautiful - Creator Store.ogg | Bypassed audio (ID redacted) | Avicii mashup: The Nights, Wake Me Up, etc. (Bypassed, archived Dec 12, 2025) | `.ogg` | 1607.9 |
 | boom2 - Creator Store.ogg | Bypassed audio (ID redacted) | Boom, Boom, Boom, Boom!! (Bypassed, archived Dec 8, 2025) | `.ogg` | 1007.9 |
 | Candy Bear - Creator Store.ogg | Bypassed audio (ID redacted) | Gummy Bear (Bypassed, archived Nov 25, 2025) | `.ogg` | 883.3 |
 | Caoting - Creator Store.ogg | Bypassed audio (ID redacted) | Counting Stars (Bypassed, archived Aug 6, 2026) | `.ogg` | 1347.0 |
 | cat - Creator Store.ogg | Bypassed audio (ID redacted) | Caramelldansen (Bypassed, archived Dec 10, 2025) | `.ogg` | 1227.9 |
-| dang-remix.mp3 | `2292735418` | Đảng remix / Như có Bác trong ngày vui đại thắng (archived Feb 1, 2022; removed Mar 16, 2022) | `.mp3` | 4571.4 |
+| dang-remix.mp3 | `2292735418` | Đảng remix / Như Có Bác Trong Ngày Vui Đại Thắng by @Danciing98 (created 2018-08-31; archived Feb 1, 2022; removed Mar 16, 2022; YT ref: J3ik94hV5A8) | `.mp3` | 4571.4 |
 | Dekalog (Erika) - Creator Store.ogg | Bypassed audio (ID redacted) | Erika (Bypassed, archived Jul 21, 2025) | `.ogg` | 758.9 |
 | Description.html | Metadata HTML | Internet Archive upload description draft (failed upload due to pasted Google/Word/YouTube HTML tags) | `.html` | 15.0 |
 | eldest person alive - Creator Store.ogg | Bypassed audio (ID redacted) | All I Want for Christmas Is You (Bypassed, archived Nov 18, 2025) | `.ogg` | 1468.9 |
-| Goscat - Creator Store.ogg | `93600104116531` | Proud of You remix (Creator Store, archived Jun 2, 2026) | `.ogg` | 1926.7 |
+| Goscat - Creator Store.ogg | `93600104116531` | Goscat (Proud of You remix) by @DistrokidOfficial (created 2026-04-18; archived Jun 2, 2026) | `.ogg` | 1926.7 |
 | i lose sleep - Creator Store.ogg | Bypassed audio (ID redacted) | Counting Stars (Bypassed, archived Jul 30, 2025) | `.ogg` | 1902.0 |
 | i-V-Nh-en-V-u-JustaTee.ogg | Pre-2022 archive (ID unrecorded) | Đi Về Nhà — Đen Vâu × JustaTee (archived ~Mar 2022) | `.ogg` | 3895.3 |
 | InYourEyes - Creator Store.ogg | Bypassed audio (ID redacted) | Super Idol / 热爱105°C的你 (Bypassed, archived Dec 25, 2025) | `.ogg` | 1264.3 |
 | kaxvnb - Creator Store.ogg | Bypassed audio (ID redacted) | Erika (Bypassed, archived Jul 16, 2025) | `.ogg` | 1255.6 |
 | LandInMiami - Creator Store.ogg | Bypassed audio (ID redacted) | Señorita (Bypassed, archived Dec 25, 2025) | `.ogg` | 1353.8 |
-| long - Creator Store.ogg | Bypassed audio (orig 2022 ID: 6913550990) | FNAF It's Been So Long — 2025 bypass (archived Dec 8, 2025; original 2022 ID: 6913550990) | `.ogg` | 1082.0 |
-| My Video.mp3 | `4977761107` | Động Thăng Thiên — Quỳnh Búp Bê Parody - LEG (archived Mar 11, 2022) | `.mp3` | 9910.4 |
-| My Video1.mp3 | `1251855028` | Đại Ca Lớp 12A — Túy Âm + Save Me Parody - LEG (archived Mar 11, 2022) | `.mp3` | 7881.7 |
-| nh-c-t-t-v2.ogg | `8698295959` | Nhạc Tết v2 / Đón Xuân (LOUD, created Feb 1, 2022, archived <Mar 2022) | `.ogg` | 1803.5 |
-| nh-c-t-t.ogg | `8661559522` | Nhạc Tết / Ngày Xuân Long Phụng Sum Vầy (LOUD, created Jan 16, 2022, archived <Mar 2022) | `.ogg` | 2095.5 |
+| long - Creator Store.ogg | Bypassed audio (orig 2022 ID: 6913550990) | FNAF It's Been So Long — 2025 Creator Store bypass (archived Dec 8, 2025; original pre-2022 ID 6913550990 'FNAF 2 Song' by @YourBFFGretchen, created 2021-06-05) | `.ogg` | 1082.0 |
+| My Video.mp3 | `4977761107` | Động Thăng Thiên - (Quỳnh Búp Bê Parody) - LEG by @PhanAnhSheriff (created 2020-05-03; archived Mar 11, 2022) | `.mp3` | 9910.4 |
+| My Video1.mp3 | `1251855028` | Đại Ca Lớp 12A (Túy Âm + Save Me Parody) - LEG by @duong09072005 (created 2017-12-18; first visited in Search CSV 2018-01-06; archived Mar 11, 2022) | `.mp3` | 7881.7 |
+| nh-c-t-t-v2.ogg | `8698295959` | nhạc tết v2 / Đón Xuân (LOUD) by @edwqaqwd (created 2022-02-01; archived <Mar 2022; YT ref: PbgPSmVDQ2A) | `.ogg` | 1803.5 |
+| nh-c-t-t.ogg | `8661559522` | nhạc tết / Ngày Xuân Long Phụng Sum Vầy (LOUD) by @edwqaqwd (created 2022-01-28; archived <Mar 2022; YT ref: gXaSjdQMg3A) | `.ogg` | 2095.5 |
 | NLO - Creator Store.ogg | Bypassed audio (ID redacted) | Faded NCS (Bypassed, archived Jul 3, 2026) | `.ogg` | 2713.5 |
 | NotAlone - Creator Store.ogg | Bypassed audio (ID redacted) | Alan Walker — Alone (Bypassed, archived Dec 25, 2025) | `.ogg` | 1222.9 |
 | On and On - Creator Store.ogg | Bypassed audio (ID redacted) | NCS On & On (Bypassed, archived Dec 2, 2025) | `.ogg` | 1352.4 |
 | piggy - Creator Store.ogg | Bypassed audio (ID redacted) | Bad Piggies Theme (LOUD Bypassed, archived Feb 15, 2026) | `.ogg` | 1037.9 |
-| Rick-Roll-Even-more-Louder.ogg | `8763230124` | Never Gonna Give You Up / Rick Roll low remix loud (created Mar 11, 2022, archived <Mar 22, 2022) | `.ogg` | 1658.6 |
+| Rick-Roll-Even-more-Louder.ogg | `8763230124` | Rick Roll (low remix loud) by @jynz_l (created 2022-02-07; updated Mar 11, 2022; archived <Mar 22, 2022; YT ref: gXaSjdQMg3A) | `.ogg` | 1658.6 |
 | screenshot_1705025462.png | 1251855028, 1449516092 (+8) | robloxsong.com LEG catalog capture (1251855028, 1449516092, 2097323768, 1188942091, 1610926121, 1449519415) | `.png` | 77.2 |
 | screenshot_1705025481.png | 4977761107, 1073996353 | robloxsong.com LEG catalog capture (Động Thăng Thiên 4977761107, Đời Anh Xe Ôm 1073996353) | `.png` | 17.3 |
 | screenshot_1705029604.png | 4942442431, 3034714316, 4721344123 | robloxsong.com Vietnam audio IDs capture | `.png` | 18.7 |
@@ -419,12 +419,12 @@
 | snakegod_110 Er1ka - Creator Store.ogg | Bypassed audio (ID redacted) | Erika (Loud distorted bypass, archived Aug 21, 2026) | `.ogg` | 1406.1 |
 | SpongeDance - Creator Store.ogg | Bypassed audio (ID redacted) | Gangnam Style (Bypassed, archived Nov 11, 2025) | `.ogg` | 1524.9 |
 | Sunshine, Rainbow, White Pony - Creator Store.ogg | Bypassed audio (ID redacted) | Sunshine, Rainbow, White Pony / 阳光彩虹小白马 (Bypassed, archived Dec 16, 2025) | `.ogg` | 1633.0 |
-| T-t-Nh-B-Hoan-Parody-H-i-T-t-2018-LEG.mp3 | `1449516092` | Tết Nhà Bà Hoan — Parody Hài Tết 2018 - LEG (archived Mar 11, 2022) | `.mp3` | 9434.7 |
+| T-t-Nh-B-Hoan-Parody-H-i-T-t-2018-LEG.mp3 | `1449516092` | Tết Nhà Bà Hoan (Parody) - Hài Tết 2018 - LEG by @IcyBoy1202 (created 2018-02-23; played in Twitch chat 2022-02-18; archived Mar 11, 2022) | `.mp3` | 9434.7 |
 | time - Creator Store.ogg | Bypassed audio (ID redacted) | The Muffin Song (Bypassed, archived Jun 10, 2026) | `.ogg` | 1425.2 |
 | Tlwmf - Creator Store.ogg | Bypassed audio (ID redacted) | L'Amour Toujours (Bypassed, archived Jun 10, 2026) | `.ogg` | 1293.7 |
 | Trappers - Creator Store.ogg | Bypassed audio (ID redacted) | Erika (Bypassed, archived Nov 11, 2025) | `.ogg` | 1418.5 |
 | TridentMagic - Creator Store.ogg | Bypassed audio (ID redacted) | Undertale tracks — Megalovania, Bergentrückung, etc. (Bypassed) | `.ogg` | 2024.3 |
 | WorldOpportunity - Creator Store.ogg | Bypassed audio (ID redacted) | C418 Minecraft (Bypassed, archived Jun 3, 2026) | `.ogg` | 1656.7 |
-| y2mate.com - ĐẮP MỘ IDOL.mp3 | `9107020660` | Đắp Mộ Idol / Đập Vỡ Cây Đàn — Super Idol remix (created Mar 15, 2022) | `.mp3` | 2029.5 |
+| y2mate.com - ĐẮP MỘ IDOL.mp3 | `9107020660` | SUPER IDOL making tombs (Đắp Mộ Idol / Đập Vỡ Cây Đàn) uploaded by @wikiepeidia (created 2022-03-15; IA filename: DAP-MO-IDOL-9107020660.mp3) | `.mp3` | 2029.5 |
 | 江大海 - Creator Store.ogg | Bypassed audio (ID redacted) | Đả Ca Muội / 打歌妹 Chinese meme (Bypassed, archived Dec 8, 2025) | `.ogg` | 592.7 |
 | 還願意嗎 - Creator Store.ogg | Bypassed audio (ID redacted) | 起风了 (DJ旋律) / cover: 怎么不算喜欢呢 (Bypassed, archived Dec 8, 2025) | `.ogg` | 921.7 |
