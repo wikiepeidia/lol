@@ -1274,7 +1274,7 @@
             (v.date || "").includes(q)
           );
         });
-        const ytShown = ytFiltered.slice(0, 250);
+        const ytShown = ytFiltered.slice(0, 500);
         const twFiltered = mediaExtras.twitchHighlights.filter(
           (t) => !q || t.message.toLowerCase().includes(q) || t.game.toLowerCase().includes(q) || t.date.includes(q)
         );
@@ -1381,6 +1381,33 @@
               </table>
             </div>
           </section>
+
+          ${
+            mediaExtras.expiredPrivateServerLinks?.length
+              ? `<section class="panel">
+                  <div class="panel-header"><h2 class="panel-title">Expired Historical VIP Private Server Links (${mediaExtras.expiredPrivateServerLinks.length})</h2></div>
+                  <div class="table-wrap">
+                    <table>
+                      <thead><tr><th>Date</th><th>Game</th><th>Place ID</th><th>Source</th><th>Status</th><th>Link / Code</th></tr></thead>
+                      <tbody>
+                        ${mediaExtras.expiredPrivateServerLinks
+                          .map(
+                            (v) => `<tr>
+                              <td class="mono" style="white-space:nowrap;">${esc(v.date)}</td>
+                              <td><strong>${esc(v.game)}</strong></td>
+                              <td class="mono"><span class="badge badge-green">${esc(v.placeId)}</span></td>
+                              <td>${esc(v.source)}</td>
+                              <td><span class="badge badge-dm">${esc(v.status)}</span></td>
+                              <td class="mono" style="word-break:break-all;">${esc(v.url)} <button type="button" class="copy-btn" data-copy="${esc(v.code)}">Copy Code</button></td>
+                            </tr>`
+                          )
+                          .join("")}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>`
+              : ""
+          }
         `;
 
         el.querySelectorAll("[data-mfilter]").forEach((btn) => {

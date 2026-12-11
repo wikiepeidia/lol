@@ -110,9 +110,9 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   );
 
   const tl = JSON.parse(fs.readFileSync(path.join(ROOT, "assets", "roblox-timeline-full.json"), "utf8"));
-  assert.equal(tl.totalEntries, 1443);
+  assert.equal(tl.totalEntries, 1451);
   assert.equal(tl.redactedCount, 366);
-  assert.equal(tl.implicitEntriesAdded, 24);
+  assert.equal(tl.implicitEntriesAdded, 32);
   assert.ok(tl.firstEntry.date.startsWith("2015-10-20"), "first Roblox activity must be 2015-10-20 Sinking Ship Simulator");
   assert.equal(tl.entries.filter((e) => !e.year).length, 0, "all timeline entries must have valid parsed timestamps");
 
@@ -141,13 +141,15 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   assert.deepEqual(leakedTl, [], "no uncensored free robux, exploit, shop, email, or local path may remain in timeline");
 
   const mx = JSON.parse(fs.readFileSync(path.join(ROOT, "assets", "roblox-media-extras.json"), "utf8"));
-  assert.equal(mx.summary.youtubeVideosTotal, 361);
+  assert.equal(mx.summary.youtubeVideosTotal, 371);
   assert.equal(mx.summary.youtubeWithAnyArchiveMirror, 39);
-  assert.equal(mx.summary.twitchHighlightsTotal, 45);
+  assert.equal(mx.summary.twitchHighlightsTotal, 46);
   assert.equal(mx.summary.internetArchiveItemsTotal, 11);
+  assert.equal(mx.expiredPrivateServerLinks.length, 2);
   const mxRaw = JSON.stringify(mx);
   assert.ok(!emailOrPathRe.test(mxRaw), "roblox-media-extras.json must not contain emails or local paths");
-  assert.ok(!/privateServerLinkCode/i.test(mxRaw), "roblox-media-extras.json must not leak active VIP server link codes");
+  assert.ok(mxRaw.includes("16782112033716623803554946989799"), "expected re-added expired Bee Swarm VIP private server link");
+  assert.ok(mxRaw.includes("ytBKQdFfak0"), "expected rescued RBLX04 vs Super Nostalgia Zone vs RETROBLOX video");
   assert.ok(!bannedRe.test(mxRaw), "roblox-media-extras.json must not contain uncensored free robux / exploit / shop links");
 
   const md = fs.readFileSync(path.join(ROOT, "ARCHIVE-DUMP.md"), "utf8");

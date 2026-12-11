@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-11",
   "span": "2015-10-20 to 2026-05-05",
-  "totalEntries": 1443,
+  "totalEntries": 1451,
   "firstEntry": {
     "date": "2015-10-20 20:16:12",
     "year": 2015,
@@ -21,13 +21,13 @@
     "url": "https://play.google.com/store/apps/details?id=com.roblox.client.vnggames"
   },
   "byYear": {
-    "2015": 8,
+    "2015": 10,
     "2016": 12,
     "2017": 228,
-    "2018": 321,
+    "2018": 322,
     "2019": 111,
     "2020": 235,
-    "2021": 73,
+    "2021": 78,
     "2022": 8,
     "2023": 13,
     "2025": 393,
@@ -44,6 +44,16 @@
       "url": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1"
     },
     {
+      "date": "2015-10-20 20:54:17",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "how to download sinking ship simulator",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2015-10-21 07:11:35",
       "year": 2015,
       "account": "Account #1",
@@ -51,6 +61,16 @@
       "action": "visit",
       "text": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1",
       "url": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1"
+    },
+    {
+      "date": "2015-10-21 20:54:31",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Sinking Ship Simulator",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2015-10-23 16:59:54",
@@ -5452,6 +5472,16 @@
       "redactedCategory": "roblox-exploit"
     },
     {
+      "date": "2018-10-11 17:15:15",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "roblocanime tycoon",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2018-10-11 17:15:57",
       "year": 2018,
       "account": "Account #2",
@@ -9017,6 +9047,16 @@
       "url": "https://levvvel.com/roblox-promo-codes-list/"
     },
     {
+      "date": "2021-01-01 14:45:50",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2021-01-03 16:54:15",
       "year": 2021,
       "account": "Account #2",
@@ -9391,6 +9431,16 @@
       "url": "https://en.help.roblox.com/hc/en-us/articles/360026092011-Roblox-Video-Stars-Program"
     },
     {
+      "date": "2021-04-15 08:33:18",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2021-04-15 08:33:20",
       "year": 2021,
       "account": "Account #2",
@@ -9407,6 +9457,16 @@
       "action": "visit",
       "text": "Roblox Ore Magnet Simulator Codes | Pro Game Guides",
       "url": "https://progameguides.com/roblox/roblox-ore-magnet-simulator-codes/"
+    },
+    {
+      "date": "2021-04-22 07:49:04",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2021-04-22 07:49:10",
@@ -9452,6 +9512,16 @@
       "action": "watch",
       "text": "How To Change Your Display Name on Roblox! (FOR FREE ...",
       "url": "https://www.youtube.com/watch?v=dz49umh6PLQ"
+    },
+    {
+      "date": "2021-04-24 21:48:44",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2021-04-24 22:43:21",
@@ -9587,6 +9657,16 @@
       "action": "search",
       "text": "roblox system requirements",
       "url": ""
+    },
+    {
+      "date": "2021-05-18 08:55:38",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "noob army tycoon code",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2021-08-09 10:50:52",
@@ -13784,5 +13864,5 @@
     "roblox-exploit": 238,
     "third-party-robux-shop": 28
   },
-  "implicitEntriesAdded": 24
+  "implicitEntriesAdded": 32
 }

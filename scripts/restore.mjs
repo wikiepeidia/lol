@@ -1043,6 +1043,16 @@ function renderMarkdownDump(dump, manifest) {
       lines.push(`| ${t.date} | ${t.game} | ${t.message.replaceAll("|", "\\|")} |`);
     }
     lines.push("");
+    if (mx.expiredPrivateServerLinks?.length) {
+      lines.push(`### Expired Historical VIP Private Server Links (${mx.expiredPrivateServerLinks.length})`);
+      lines.push("");
+      lines.push("| Date | Game | Place ID | Source | Status | URL |");
+      lines.push("|---|---|---|---|---|---|");
+      for (const v of mx.expiredPrivateServerLinks) {
+        lines.push(`| ${v.date} | ${v.game} | \`${v.placeId}\` | ${v.source} | ${v.status} | ${v.url} |`);
+      }
+      lines.push("");
+    }
   }
 
   return lines.join("\n");

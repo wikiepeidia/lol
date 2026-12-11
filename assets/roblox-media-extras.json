@@ -1,24 +1,25 @@
 {
   "generatedFrom": "YouTube watch-history & Wayback/IA CSVs, anonymized Google Search/Image/Video CSVs, Twitch chat logs, and public Internet Archive Roblox items",
   "summary": {
-    "youtubeVideosTotal": 361,
+    "youtubeVideosTotal": 371,
     "youtubeWithWaybackMirror": 23,
     "youtubeWithIaMirror": 21,
     "youtubeWithAnyArchiveMirror": 39,
-    "youtubeImplicitGameOnly": 193,
+    "youtubeImplicitGameOnly": 202,
     "youtubeByGame": {
-      "Bee Swarm Simulator": 240,
-      "General Roblox": 87,
-      "Classic & Popular Games": 15,
+      "Bee Swarm Simulator": 247,
+      "General Roblox": 88,
+      "Classic & Popular Games": 16,
       "Simulators": 5,
       "Bubble Gum Simulator": 5,
-      "Mining Simulator": 4,
+      "Mining Simulator": 5,
       "Phantom Forces": 3,
       "Jailbreak": 2
     },
-    "twitchHighlightsTotal": 45,
-    "implicitGoogleQueriesMerged": 24,
-    "internetArchiveItemsTotal": 11
+    "twitchHighlightsTotal": 46,
+    "implicitGoogleQueriesMerged": 32,
+    "internetArchiveItemsTotal": 11,
+    "expiredPrivateServerLinksTotal": 2
   },
   "internetArchiveItems": [
     {
@@ -542,6 +543,16 @@
       "explicitRoblox": true
     },
     {
+      "videoId": "QxwAV7lvNz8",
+      "title": "MINING SIMULATOR [BLOXY 2018 WINNER]",
+      "date": "2018-06-17",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QxwAV7lvNz8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
       "videoId": "vTt__GSk-l0",
       "title": "MOST OVERPOWERED MINING SIMULATOR CODES! | *LEGENDARY ITEMS* | JUNE 2018 CODES | ROBLOX",
       "date": "2018-06-17",
@@ -1002,6 +1013,16 @@
       "explicitRoblox": true
     },
     {
+      "videoId": "8NVF3IDnfQ0",
+      "title": "10 Weirdest ROBLOX Hacking Incidents",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8NVF3IDnfQ0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
       "videoId": "lp0gfJnjRSw",
       "title": "100 Billion Honey! - SDMittens - Bee Swarm Simulator",
       "date": "",
@@ -1047,6 +1068,16 @@
       "date": "",
       "game": "Bee Swarm Simulator",
       "youtubeUrl": "https://www.youtube.com/watch?v=opue48n9rKc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_ooExpZ7oOE",
+      "title": "3x Tunnel Bear Loot",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_ooExpZ7oOE",
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": false
@@ -1117,6 +1148,16 @@
       "date": "",
       "game": "Bee Swarm Simulator",
       "youtubeUrl": "https://www.youtube.com/watch?v=w2O_-CfydOo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "kDsbY7g05vU",
+      "title": "A pro glitch when fighting stick bug at mountain top.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kDsbY7g05vU",
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": false
@@ -1407,6 +1448,16 @@
       "date": "",
       "game": "Bee Swarm Simulator",
       "youtubeUrl": "https://www.youtube.com/watch?v=ZZ68CHB9iiQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "qQl0YTZ-ZJ0",
+      "title": "BEE SWARM SIMULATOR BEESMAS TUNNEL BEAR HACK - HOW TO CRUSH THE TUNNEL BEAR DURING BESMAS",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qQl0YTZ-ZJ0",
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": false
@@ -2622,6 +2673,16 @@
       "explicitRoblox": true
     },
     {
+      "videoId": "NBYi5BlVQKs",
+      "title": "LUCKIEST EVER TUNNEL BEAR DROP ( 2 EGGS)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NBYi5BlVQKs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
       "videoId": "mNiT-o6bnl4",
       "title": "LVL 14 STICKBUG!! | Bee Swarm Simulator",
       "date": "",
@@ -2790,6 +2851,16 @@
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": true
+    },
+    {
+      "videoId": "SJC_5M1PXaA",
+      "title": "Nymph Call Music (Stick Bug Amulet Custom Passive)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SJC_5M1PXaA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
     },
     {
       "videoId": "HsaEoZbX4g4",
@@ -3007,6 +3078,16 @@
       "date": "",
       "game": "Bee Swarm Simulator",
       "youtubeUrl": "https://www.youtube.com/watch?v=GUv00eifCN8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "ytBKQdFfak0",
+      "title": "RBLX04 vs Super Nostalgia Zone vs RETROBLOX",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ytBKQdFfak0",
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": false
@@ -3252,6 +3333,16 @@
       "explicitRoblox": false
     },
     {
+      "videoId": "o9n-0-LcFRU",
+      "title": "Sticky Situation Music (Stick Bug Amulet Custom Passive)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=o9n-0-LcFRU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
       "videoId": "h1UkYPA2emM",
       "title": "Strange Mother Bear Text? Bee Swarm Simulator",
       "date": "",
@@ -3407,6 +3498,16 @@
       "date": "",
       "game": "Bee Swarm Simulator",
       "youtubeUrl": "https://www.youtube.com/watch?v=vt9t2DjqgpI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "dG0bRcT1WL8",
+      "title": "Tunnel Bear after he kills you",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dG0bRcT1WL8",
       "waybackUrl": "",
       "iaUrl": "",
       "explicitRoblox": false
@@ -3988,6 +4089,12 @@
       "game": "General Roblox"
     },
     {
+      "date": "2026-03-18 20:58:33",
+      "year": 2026,
+      "message": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799",
+      "game": "Bee Swarm Simulator"
+    },
+    {
       "date": "2026-03-18 21:25:21",
       "year": 2026,
       "message": "whether roblox do something we dont know",
@@ -3995,6 +4102,26 @@
     }
   ],
   "implicitGoogleQueries": [
+    {
+      "date": "2015-10-20 20:54:17",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "how to download sinking ship simulator",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2015-10-21 20:54:31",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Sinking Ship Simulator",
+      "url": "",
+      "implicitMatch": true
+    },
     {
       "date": "2017-07-20 13:26:36",
       "year": 2017,
@@ -4106,6 +4233,16 @@
       "implicitMatch": true
     },
     {
+      "date": "2018-10-11 17:15:15",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "roblocanime tycoon",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2019-09-13 15:36:56",
       "year": 2019,
       "account": "Account #2",
@@ -4186,12 +4323,62 @@
       "implicitMatch": true
     },
     {
+      "date": "2021-01-01 14:45:50",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2021-03-06 10:59:58",
       "year": 2021,
       "account": "Account #2",
       "category": "Tìm kiếm",
       "action": "search",
       "text": "bss leak",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-15 08:33:18",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-22 07:49:04",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-24 21:48:44",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-05-18 08:55:38",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "noob army tycoon code",
       "url": "",
       "implicitMatch": true
     },
@@ -4234,6 +4421,26 @@
       "text": "bit ly/NatroMacro",
       "url": "",
       "implicitMatch": true
+    }
+  ],
+  "expiredPrivateServerLinks": [
+    {
+      "date": "2019-03-11",
+      "placeId": "2512643572",
+      "game": "Bubble Gum Simulator (SHELL EVENT)",
+      "code": "VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "source": "ORIGINAL.html group chat #5",
+      "url": "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "status": "Expired (2019)"
+    },
+    {
+      "date": "2026-03-18 20:58:33",
+      "placeId": "1537690962",
+      "game": "Bee Swarm Simulator",
+      "code": "16782112033716623803554946989799",
+      "source": "Twitch chat CSV",
+      "url": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799",
+      "status": "Expired"
     }
   ]
 }

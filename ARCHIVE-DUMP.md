@@ -329,17 +329,17 @@
 
 ## 11. Yearly Roblox Activity Distribution (2015–2026) & Top 25 Clean Searches
 
-> Full exact-to-the-second chronological log of all **1443** Roblox entries (`2015-10-20 to 2026-05-05`) is archived in `assets/roblox-timeline-full.json` and browsable interactively in `archive.html` (**Full History Log** tab). **366** free Robux, Roblox exploit/hack, and third-party Robux shop entries have been redacted for moderation & anti-spam compliance.
+> Full exact-to-the-second chronological log of all **1451** Roblox entries (`2015-10-20 to 2026-05-05`) is archived in `assets/roblox-timeline-full.json` and browsable interactively in `archive.html` (**Full History Log** tab). **366** free Robux, Roblox exploit/hack, and third-party Robux shop entries have been redacted for moderation & anti-spam compliance.
 
 | Year | Roblox Activity Entries |
 |---|---|
-| 2015 | 8 |
+| 2015 | 10 |
 | 2016 | 12 |
 | 2017 | 228 |
-| 2018 | 321 |
+| 2018 | 322 |
 | 2019 | 111 |
 | 2020 | 235 |
-| 2021 | 73 |
+| 2021 | 78 |
 | 2022 | 8 |
 | 2023 | 13 |
 | 2025 | 393 |
@@ -431,7 +431,7 @@
 
 ## 13. YouTube Watch History (Wayback & IA Mirrors), Twitch Highlights & Internet Archive Shelf
 
-> Full dataset archived in `assets/roblox-media-extras.json` and browsable interactively in `archive.html` (**YouTube, Twitch & Web Archive** tab): **361** clean Roblox YouTube videos (**39** with Wayback Machine / Internet Archive mirrors; **193** implicit game-only titles), **45** clean Twitch Roblox chat highlights (`2018–2026`), **24** implicit Roblox Google queries merged into `assets/roblox-timeline-full.json`, and **11** live Internet Archive items.
+> Full dataset archived in `assets/roblox-media-extras.json` and browsable interactively in `archive.html` (**YouTube, Twitch & Web Archive** tab): **371** clean Roblox YouTube videos (**39** with Wayback Machine / Internet Archive mirrors; **202** implicit game-only titles), **46** clean Twitch Roblox chat highlights (`2018–2026`), **32** implicit Roblox Google queries merged into `assets/roblox-timeline-full.json`, and **11** live Internet Archive items.
 
 ### Internet Archive Roblox Preservation Shelf (11 Live Items)
 
@@ -453,12 +453,12 @@
 
 | Game / Topic | Unique Videos |
 |---|---|
-| Bee Swarm Simulator | 240 |
-| General Roblox | 87 |
-| Classic & Popular Games | 15 |
+| Bee Swarm Simulator | 247 |
+| General Roblox | 88 |
+| Classic & Popular Games | 16 |
 | Simulators | 5 |
 | Bubble Gum Simulator | 5 |
-| Mining Simulator | 4 |
+| Mining Simulator | 5 |
 | Phantom Forces | 3 |
 | Jailbreak | 2 |
 
@@ -506,7 +506,7 @@
 | — | Classic & Popular Games | `xgF2IjkumYs` | WORK AT A PIZZA PLACE COMMENTARY (GOne Wrong) | [Archive.org](https://archive.org/details/youtube-xgF2IjkumYs) |
 | — | Classic & Popular Games | `NxplI8pKgA0` | Zero Survivors (Roblox Natural Disaster Survival) | [Archive.org](https://archive.org/details/youtube-NxplI8pKgA0) |
 
-### Clean Twitch Roblox Chat Highlights (45 Entries, 2018–2026)
+### Clean Twitch Roblox Chat Highlights (46 Entries, 2018–2026)
 
 | Timestamp | Game | Message |
 |---|---|---|
@@ -554,4 +554,12 @@
 | 2022-02-18 22:26:54 | General Roblox | ;music 1449516092 ;pitch 0.8 |
 | 2022-02-18 22:33:13 | General Roblox | ;music 1449516092 ;pitch 0.83 |
 | 2025-05-15 06:25:04 | General Roblox | CAUSAL ROBLOX gameplay part 1 |
+| 2026-03-18 20:58:33 | Bee Swarm Simulator | https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799 |
 | 2026-03-18 21:25:21 | General Roblox | whether roblox do something we dont know |
+
+### Expired Historical VIP Private Server Links (2)
+
+| Date | Game | Place ID | Source | Status | URL |
+|---|---|---|---|---|---|
+| 2019-03-11 | Bubble Gum Simulator (SHELL EVENT) | `2512643572` | ORIGINAL.html group chat #5 | Expired (2019) | https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ |
+| 2026-03-18 20:58:33 | Bee Swarm Simulator | `1537690962` | Twitch chat CSV | Expired | https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799 |
