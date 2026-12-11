@@ -3,8 +3,8 @@
  * 2017-2018 Roblox Ctrl+A Page Reconstructor
  * Builds authentic, theme-compatible offline HTML pages inside restored-pages/
  * from the verbatim Ctrl+A Google Activity search pastes excavated from:
- *   - phamtheminh2409/Tìm kiếm/MyActivity.html
- *   - dtichoai/Search/MyActivity.html
+ *   - Account #2/Tìm kiếm/MyActivity.html
+ *   - Account #1/Search/MyActivity.html
  * Uses our locally cached 2019 Roblox CSS, GothamSSm fonts, SVG sprites,
  * extracted Roblox+ themes (OBC V2, Easter V2, Darkblox), and recovered thumbnails/avatars.
  */
@@ -374,7 +374,7 @@ async function main() {
   // =========================================================================
   // PAGE 1: Bee Swarm Simulator (May 16, 2018 13:55:44)
   // =========================================================================
-  const beeRaw = `2018-05-16 13:55:44 (phamtheminh2409/Tìm kiếm & google_image_queries.csv row 381, 2,213 chars)
+  const beeRaw = `2018-05-16 13:55:44 (Account #2/Tìm kiếm & google_image_queries.csv row 381, 2,213 chars)
 0 wikiepeidia: <13 129 113 By Onett Play 656K+ 175K+ 15K+ About Store Leaderboards Servers Description Update 5/12: - New Bee: Tabby Bee! This limited edition bee was raised by cats. It becomes a better worker as it warms up to you. Available now in the Ticket Tent, goes off sale in 2 weeks! - Badges: Earn badges to obtain tickets and passive bonuses to help you become a more efficient honeymaker! - Bug fixes - Hold the mouse down to auto-click - A new 500 Ticket pack and a double ticket chance pass in the shop Notice: You can purchase the double ticket chance pass in new servers or on the website. Older servers have a bug which doesn't allow you to purchase it in game. Bug notice: Tabby Love's max stacks was accidentally set to 500 instead of 1000. This will be fixed in the upcoming update. --- Follow @OnettDev on Twitter for updates Report bugs to BeeSwarmBugReport For problems with save files & purchases, contact BeeSwarmSupport --- Join "Bee Swarm Simulator Club" to use the Honey Dispenser! https://www.roblox.com/My/Groups.aspx?gid=3982592 Playing 9,986 Visits 70M+ Created 3/23/2018 Updated 5/13/2018 Max Players 5 Genre All Genres Allowed Gear Report Abuse VIP Servers Refresh Create VIP Server Play this game with friends and other people you invite. See all your VIP servers in the Servers tab. Game Badges 1 Million Honey You've achieved the rank of Honey Cadet! Rarity 5.6% (Extreme) Won Yesterday 13988 Won Ever 235470 10 Million Honey You've achieved the rank of Honey Hotshot! Rarity 0.9% (Impossible) Won Yesterday 2218 Won Ever 41408 100 Million Honey You've achieved the rank of Honey Ace! Rarity 0.1% (Impossible) Won Yesterday 133 Won Ever 1311 See More Recommended Games Survive The Disasters 614 Playing Super Hero Life II 274 Playing ROBLOX Library 2018 4 Playing 💕Adopt Me! 💕 3,602 Playing [🎉100k FAVORITES!] Military Warfare Tyc 93 Playing [CODE] Pokemon Fighters EX 708 Playing Attack On Titan: Downfall [PUBLIC TEST B 400 Playing About Us Jobs Blog Parents Help Terms Privacy English ©2018 Roblox Corporation... Chat & Party`;
 
   const beeRecGames = [
@@ -399,7 +399,7 @@ async function main() {
     hasForum: false,
     navLabels: ["Games", "Catalog", "Create", "Robux"],
     bannerTitle: "Bee Swarm Simulator — Tabby Bee Release Week",
-    bannerMeta: "2018-05-16 13:55:44 • phamtheminh2409 • 2,213 chars",
+    bannerMeta: "2018-05-16 13:55:44 • Account #2 • 2,213 chars",
     rawSourceText: beeRaw,
     mainHtml: `
       <div class="game-detail-card">
@@ -568,7 +568,7 @@ https://www.roblox.com/My/Groups.aspx?gid=3982592</pre>
   // =========================================================================
   // PAGE 2: Mining Simulator (July 3, 2018 15:45:54 — Bilingual EN / VI)
   // =========================================================================
-  const miningRaw = `2018-07-03 15:45:54 (phamtheminh2409/Tìm kiếm & google_image_queries.csv row 391, 2,862 chars)
+  const miningRaw = `2018-07-03 15:45:54 (Account #2/Tìm kiếm & google_image_queries.csv row 391, 2,862 chars)
 Games Trò chơi Catalog Mục lục Create Tạo nên Robux Robux Search Sign Up Đăng ký Log In Đăng nhập Previous Trước Next Kế tiếp Mining Simulator Trình mô phỏng khai phá By Runway Rumble Bởi Runway Rumble Play Chơi 1M+Hơn 1 triệu About Trong khoảng Store Cửa hàng Servers Máy chủ Description Sự miêu tả Welcome to Mining Simulator. Chào mừng bạn đến với Trình mô phỏng khai thác mỏ. Team up with your friends, or go on a solo mining expedition to discover rare gems and become rich! ... Developed by @IsaacRBLX and @mommaBom Programmers: @IsaacRBLX @sircfennerRBX Builders: @KrixYaz @NosniyRBLX Graphics: @PumpedRobloxian Music: @BSlickComposer Playing 22,151 Visits 179M+ Created 2/13/2018 Updated 6/28/2018 Max Players 10 Genre All Genres Allowed Gear Report Abuse ... Recommended Games: Doomspire Brickbattle 5,320 | [059] Beyond 1,281 | Animatronics Awakened 32 | The Elevator - Remade 259 | 📚 Miner's Haven 📚 1,267 | Action! (Beta) 318 | Tifany Mayumi's Revenge 3 14`;
 
   const miningRecGames = [
@@ -587,7 +587,7 @@ Games Trò chơi Catalog Mục lục Create Tạo nên Robux Robux Search Sign U
     loggedIn: false,
     navLabels: ["Games", "Catalog", "Create", "Robux"],
     bannerTitle: "Mining Simulator — Logged-Out 2018 Snapshot",
-    bannerMeta: "2018-07-03 15:45:54 • phamtheminh2409 • 2,862 chars (EN/VI Chrome Translate)",
+    bannerMeta: "2018-07-03 15:45:54 • Account #2 • 2,862 chars (EN/VI Chrome Translate)",
     extraBannerButtons: '<button type="button" class="r2018-mini-btn" id="btn-toggle-vi">Switch to Chrome-Translate VI</button>',
     rawSourceText: miningRaw,
     mainHtml: `
@@ -711,7 +711,7 @@ Nhà xây dựng: @KrixYaz, @NosniyRBLX
   // =========================================================================
   // PAGE 3: July 9, 2017 Roblox Promo Codes + Full Chat & Party (~185 Friends!)
   // =========================================================================
-  const promoRaw = `2017-07-09 17:36:22 (phamtheminh2409/Tìm kiếm & google_search_queries.csv row 1674, 4,231 chars)
+  const promoRaw = `2017-07-09 17:36:22 (Account #2/Tìm kiếm & google_search_queries.csv row 1674, 4,231 chars)
 Trò chơi mục lục phát triển ROBUX Search 0 wikiepeidia: <13 wikiepeidia nhà hồ sơ Tin nhắn 119 bạn bè 2 Avatar hàng tồn kho buôn bán nhóm Diễn đàn Blog cửa hàng nâng cấp ngay sự kiện Đổi ROBLOX Khuyến mãi Làm thế nào để sử dụng Bạn nhận được một Có ROBLOX mã khuyến mại từ một trong nhiều sự kiện của chúng tôi hoặc cung cấp cho-aways? Đây là nơi để khẳng định hàng hóa của bạn. Nhập mã khuyến mại trong phần bên phải. mã khuyến mại có thể hết hạn, hoặc chỉ hoạt động trong một khoảng thời gian ngắn. Nhập mã của bạn: 66555667676 chuộc lại ... 2017 © ROBLOX Corporation ... Trò chuyện & Đảng1 ...`;
 
   const jul2017Recent = [
@@ -823,7 +823,7 @@ Trò chơi mục lục phát triển ROBUX Search 0 wikiepeidia: <13 wikiepeidia
     hasForum: true,
     navLabels: ["Games", "Catalog", "Develop", "ROBUX"],
     bannerTitle: "2017 Promo Codes + Full July 9, 2017 Chat & Party (190+ Friends!)",
-    bannerMeta: "2017-07-09 17:36:22 • phamtheminh2409 • 4,231 chars",
+    bannerMeta: "2017-07-09 17:36:22 • Account #2 • 4,231 chars",
     extraBannerButtons: '<button type="button" class="r2018-mini-btn" id="btn-promo-vi">Original VI Translate</button>',
     rawSourceText: promoRaw,
     footerCopyright: "2017 © ROBLOX Corporation. ROBLOX, the ROBLOX logo, Robux, Bloxy, and Powering Imagination are among our registered and unregistered trademarks in the U.S. and other countries.",
@@ -906,7 +906,7 @@ Trò chơi mục lục phát triển ROBUX Search 0 wikiepeidia: <13 wikiepeidia
   // =========================================================================
   // PAGE 4: Dec 5, 2017 Friends / Following Page (Haitian Creole + English!)
   // =========================================================================
-  const haitianRaw = `2017-12-05 17:56:31 (dtichoai/Search & google_search_queries.csv row 18661, 1,600 chars)
+  const haitianRaw = `2017-12-05 17:56:31 (Account #1/Search & google_search_queries.csv row 18661, 1,600 chars)
 JwètKatalògDevlopeRobux Search 0 wikiepeidia: <13 123 67 zanmi kache la Zanmi Apre sa Disip yo Patnè () 0XproGamer0 Offline Ayeitsjosh10 Offline bozz1265 Offline CrazyRafy Offline Cringley Offline Danny1288 Offline DylanTheHyper Offline Jordy240797 Offline JustKiddingMC Offline MonkeyVsRoblocks Offline NBZ16 Offline OfficialDfield Offline PipSquink Offline Pokediger1 Offline SeeDank Offline TwistedPandora Offline zacrichey Offline Zyleak Offline Sou nou Travay Blog Paran Èd Regleman Privacy © 2017 Roblox Corporation... Chat & Pati1 maxzilla5 Nov 11 s | AlucardUnicorn007, kcjoshuamarie, maxzilla5, thaikg350 Jan 10 hi | luuk123123123123 Nov 10 sd | COLLECTSTARLING1987, HankTheSkeleton, kio00087, maxzilla5, TimeForTimeMaster | XxKillerMachineXxs Oct 14 SISISI | ekip la Oct 22 sa ki sa mwen vle di | jailbreak Oct 8 bye | Ki jan yo fè Oct 8 uhhh | dòmi | ale builderman Aug 10 xd | kizipoke | ale roblox 5 septanm DARN | ZOMBIE_Piller | 25aavila16576 Apr 4 ... | MrD00MSllayer Jun 5 U playin somethin?`;
 
   const decFollowing = [
@@ -962,7 +962,7 @@ JwètKatalògDevlopeRobux Search 0 wikiepeidia: <13 123 67 zanmi kache la Zanmi 
     hasForum: true,
     navLabels: ["Jwèt", "Katalòg", "Devlope", "Robux"],
     bannerTitle: "Dec 5, 2017 Following Page — Accidental Haitian Creole Translate!",
-    bannerMeta: "2017-12-05 17:56:31 • dtichoai • 1,600 chars • 18 Following + 14 Chats",
+    bannerMeta: "2017-12-05 17:56:31 • Account #1 • 1,600 chars • 18 Following + 14 Chats",
     extraBannerButtons: '<button type="button" class="r2018-mini-btn" id="btn-ht-en">Translate Haitian Creole &rarr; English</button>',
     rawSourceText: haitianRaw,
     footerCopyright: "© 2017 Roblox Corporation. Roblox, logo Roblox, Robux, Bloxy, ak imajinasyon Imajinasyon se pami nou anrejistre ak anrejistre mak nan peyi Etazini ak lòt peyi yo.",
@@ -1024,7 +1024,7 @@ JwètKatalògDevlopeRobux Search 0 wikiepeidia: <13 123 67 zanmi kache la Zanmi 
   // =========================================================================
   // PAGE 5: SFS Flight Simulator v2.7.9 (July 10, 2017 09:15:23)
   // =========================================================================
-  const sfsRaw = `2017-07-10 09:15:23 (phamtheminh2409/Tìm kiếm & google_search_queries.csv row 1684, 1,202 chars)
+  const sfsRaw = `2017-07-10 09:15:23 (Account #2/Tìm kiếm & google_search_queries.csv row 1684, 1,202 chars)
 charset="UTF-8"> name="viewport" content="width=device-width, initial-scale=1"> name="author" content="Roblox Corporation"> name="description" content="Check out SFS Flight Simulator. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. Welcome to SFS Flight Simulator! Update Log: - Steering bug fixed. - The Learjet 45 spawn has been fixed. Please check your Game Version is 2.7.9 - The Boeing 787 Dreamliner has been added to the game! - The Airbus A321neo has been added to the game! Discord Server Invite: sshedhX Our fan group is here: https://www.roblox.com/My/Groups.aspx?gid=3083863 If there is an unruly player in your server, use "kick [player's name]" to vote to kick them! Thanks for playing! In-Game Administrators: MadAboutPlanes, james8tg In-Game Moderators: Hypetastical, zac2524, Jokexruthless1, ollie737800 Credits: Scallbob22: Aircraft - Airports - Menu GUIs - Scripts james8tg: Anti-Exploit System - AI Traffic MadAboutPlanes: Easter Egg Islands - Admin Aircraft yrrebRBLX: Original Basic Aircraft Models All trademarks and copyrights in this game are owned by their respective owners."> Games Catalog Develop ROBUX Search 0 0 wikiepeidia: <13 119 2`;
 
   const sfsHtml = renderShell({
@@ -1039,7 +1039,7 @@ charset="UTF-8"> name="viewport" content="width=device-width, initial-scale=1"> 
     hasForum: true,
     navLabels: ["Games", "Catalog", "Develop", "ROBUX"],
     bannerTitle: "SFS Flight Simulator v2.7.9 — Raw HTML / Inspect Element Paste",
-    bannerMeta: "2017-07-10 09:15:23 • phamtheminh2409 • 1,202 chars",
+    bannerMeta: "2017-07-10 09:15:23 • Account #2 • 1,202 chars",
     rawSourceText: sfsRaw,
     footerCopyright: "©2017 Roblox Corporation. Roblox, the Roblox logo, Robux, Bloxy, and Powering Imagination are among our registered and unregistered trademarks in the U.S. and other countries.",
     mainHtml: `
@@ -1103,13 +1103,13 @@ All trademarks and copyrights in this game are owned by their respective owners.
   // =========================================================================
   // PAGE 6: Aug 29, 2017 OBC Redeem Credit ($129.95) + Lifetime + DOSarrest 502
   // =========================================================================
-  const obcRaw = `1) 2017-08-29 16:45:53 (phamtheminh2409/google_search_queries.csv row 1931):
+  const obcRaw = `1) 2017-08-29 16:45:53 (Account #2/google_search_queries.csv row 1931):
 Trade Groups Forum Blog Shop Control Panel Upgrade Now Redeem Credit Outrageous Builders Club Annually Renews On: 8/29/2018 $129.95 You are buying a recurring Builders Club product with ROBLOX credit. Your credit balance will be charged every renewal period.
 
-2) 2017-07-10 10:55:53 (phamtheminh2409/google_image_queries.csv row 301):
+2) 2017-07-10 10:55:53 (Account #2/google_image_queries.csv row 301):
 Outrageous Builders Club Lifetime Renews On: Never! Add Extra ROBUX!
 
-3) 2017 DOSarrest Outage Paste (phamtheminh2409/Tìm kiếm):
+3) 2017 DOSarrest Outage Paste (Account #2/Tìm kiếm):
 502 You DOSarrest Protection Host roblox.com 502 Bad Gateway: Your request has been received, but there is no valid response from the server. DOSarrest Internet Security is a cloud based fully managed DDoS protection service. This request is unable to complete due to the above error and has not been filtered by DOSarrest. Please contact the administrator of roblox.com to resolve this issue.`;
 
   const obcHtml = renderShell({
@@ -1124,7 +1124,7 @@ Outrageous Builders Club Lifetime Renews On: Never! Add Extra ROBUX!
     hasForum: true,
     navLabels: ["Games", "Catalog", "Develop", "ROBUX"],
     bannerTitle: "2017 Outrageous Builders Club Checkout + DOSarrest 502 Outage Relic",
-    bannerMeta: "2017-08-29 16:45:53 • phamtheminh2409 • Forum + Roblox+ Control Panel era",
+    bannerMeta: "2017-08-29 16:45:53 • Account #2 • Forum + Roblox+ Control Panel era",
     extraBannerButtons:
       '<button type="button" class="r2018-mini-btn" id="btn-obc-life">Lifetime OBC Variant</button>' +
       '<button type="button" class="r2018-mini-btn" id="btn-dosarrest">Trigger 2017 DOSarrest 502</button>',

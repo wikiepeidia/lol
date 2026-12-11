@@ -473,6 +473,11 @@
       color: var(--color-muted-fg);
     }
 
+    .bar-list { display: flex; flex-direction: column; gap: 6px; }
+    .bar-row { display: grid; grid-template-columns: 46px minmax(0, 1fr) 48px; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 12px; }
+    .bar-track { height: 12px; background: rgba(15, 23, 42, 0.7); border-radius: 999px; overflow: hidden; border: 1px solid rgba(148, 163, 184, 0.16); }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #38BDF8, #22C55E); border-radius: 999px; }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; }
     }
@@ -494,6 +499,10 @@
         <a class="btn" href="restored-2019.html">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
           Back to 2019 Home
+        </a>
+        <a class="btn" href="restored-pages/index.html" style="border-color:rgba(56,189,248,0.55);color:#7DD3FC;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Time Machine (7)
         </a>
         <a class="btn" href="ARCHIVE-DUMP.md" target="_blank">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
@@ -517,6 +526,8 @@
         <button type="button" class="tab-btn" data-tab="users">Users &amp; Friends <span class="tab-count" id="cnt-users">0</span></button>
         <button type="button" class="tab-btn" data-tab="games">Games &amp; Hidden Place IDs <span class="tab-count" id="cnt-games">0</span></button>
         <button type="button" class="tab-btn" data-tab="internals">Hidden DOM &amp; 2019 APIs <span class="tab-count" id="cnt-apis">0</span></button>
+        <button type="button" class="tab-btn" data-tab="deep">Deep Forensics (2015–2026) <span class="tab-count" id="cnt-deep">0</span></button>
+        <button type="button" class="tab-btn" data-tab="history">Full History Log <span class="tab-count" id="cnt-history">0</span></button>
       </nav>
       <div class="search-wrap">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -529,6 +540,8 @@
     <div id="tab-users" class="tab-panel hidden"></div>
     <div id="tab-games" class="tab-panel hidden"></div>
     <div id="tab-internals" class="tab-panel hidden"></div>
+    <div id="tab-deep" class="tab-panel hidden"></div>
+    <div id="tab-history" class="tab-panel hidden"></div>
   </main>
 
   <script>
@@ -544,6 +557,7 @@
       }
 
       let dump;
+      let timeline = null;
       try {
         const res = await fetch("archive-dump.json");
         if (!res.ok) throw new Error("HTTP " + res.status);
@@ -554,9 +568,16 @@
           '). Run <code>npm run dev</code> and open <code>http://localhost:2019/archive</code>, or view <code>ARCHIVE-DUMP.md</code> directly.</div></div>';
         return;
       }
+      try {
+        const tres = await fetch("assets/roblox-timeline-full.json");
+        if (tres.ok) timeline = await tres.json();
+      } catch {}
 
       let activeTab = "overview";
       let chatFilter = "all";
+      let histYear = "all";
+      let histAction = "all";
+      let hideRedacted = false;
       let query = "";
 
       document.getElementById("subtitle-meta").textContent =
@@ -566,6 +587,8 @@
       document.getElementById("cnt-users").textContent = dump.stats.totalUniqueDiscoveredUsers;
       document.getElementById("cnt-games").textContent = dump.stats.totalGameCards + dump.stats.hiddenPlaceIdsFound;
       document.getElementById("cnt-apis").textContent = dump.stats.environmentUrlsCount;
+      document.getElementById("cnt-deep").textContent = dump.stats.deepForensicsRobloxEntries || 0;
+      document.getElementById("cnt-history").textContent = timeline ? timeline.totalEntries : 0;
 
       const kpis = [
         { label: "Chats Excavated", val: dump.stats.totalChatConversations, sub: `${dump.stats.unreadChats} unread · ${dump.stats.groupChats} groups` },
@@ -879,12 +902,312 @@
         `;
       }
 
+      function renderDeepForensics() {
+        const df = dump.deepForensics;
+        const el = document.getElementById("tab-deep");
+        if (!df) {
+          el.innerHTML = '<div class="panel"><div class="empty-state">No cross-source deep forensics loaded.</div></div>';
+          return;
+        }
+        const q = query.toLowerCase();
+        const maxYear = Math.max(...Object.values(df.activityByYear || { x: 1 }), 1);
+
+        const places = df.discoveredPlaces.filter((p) => !q || p.placeId.includes(q) || (p.slug || "").toLowerCase().includes(q) || p.url.toLowerCase().includes(q));
+        const assets = [
+          ...df.discoveredLibraryAssets.map((a) => ({ kind: "Library", id: a.assetId, slug: a.slug, date: a.date, url: a.url })),
+          ...df.discoveredCatalogItems.map((c) => ({ kind: "Catalog", id: c.assetId, slug: c.slug, date: c.date, url: c.url })),
+          ...df.discoveredGamePasses.map((g) => ({ kind: "GamePass", id: g.gamePassId, slug: g.slug, date: g.date, url: g.url })),
+        ].filter((a) => !q || a.id.includes(q) || (a.slug || "").toLowerCase().includes(q) || a.kind.toLowerCase().includes(q));
+        const persistent = df.crossEraFriends.persistent2017To2019.filter((u) => !q || u.username.toLowerCase().includes(q));
+        const audio = df.robloxAudioArchive.files.filter(
+          (f) =>
+            !q ||
+            f.name.toLowerCase().includes(q) ||
+            (f.assetId || "").toLowerCase().includes(q) ||
+            (f.notes || "").toLowerCase().includes(q) ||
+            (f.status || "").toLowerCase().includes(q)
+        );
+        const redSum = df.redactionSummary;
+        const audSum = df.robloxAudioArchive.summary;
+
+        el.innerHTML = `
+          <div class="callout">
+            <strong>Cross-Source Excavation (${df.sourcesScanned.myActivityFilesScanned} Google Activity files across 4 accounts):</strong>
+            <strong>${(df.strictTimelineCount || df.sourcesScanned.totalRobloxActivityEntries).toLocaleString()}</strong> strict chronological Roblox entries spanning <strong>${esc(df.timelineSpan || "2015–2026")}</strong>,
+            <strong>${df.discoveredPlaces.length}</strong> clean Place IDs,
+            <strong>${df.discoveredLibraryAssets.length}</strong> Library Assets,
+            <strong>${df.crossEraFriends.persistent2017To2019Count}</strong> persistent 2017&harr;2019 friends, and
+            <strong>${df.robloxAudioArchive.totalFiles}</strong> archived Roblox audio/media files.${redSum ? ` <strong>${redSum.timelineEntriesRedacted}</strong> free Robux, exploit, and third-party Robux shop entries are redacted.` : ""}
+          </div>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">Account Evolution Timeline (2015–2019)</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Source</th><th>Age</th><th>Msgs / Req</th><th>Recovered Milestone</th><th>Page</th></tr></thead>
+                <tbody>
+                  ${df.accountEvolution
+                    .map(
+                      (ev) => `<tr>
+                        <td class="mono" style="white-space:nowrap;">${esc(ev.date)}</td>
+                        <td class="mono">${esc(ev.account)}</td>
+                        <td><span class="badge ${ev.ageBracket === "13+" ? "badge-green" : "badge-vip"}">${esc(ev.ageBracket || "—")}</span></td>
+                        <td class="mono">${ev.messages ?? "—"} / ${ev.friendRequests ?? "—"}</td>
+                        <td>${esc(ev.event)}</td>
+                        <td>${ev.pageLink ? `<a class="copy-btn" href="${esc(ev.pageLink)}">Open</a>` : "—"}</td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="two-col">
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Yearly Roblox Activity (2015–2026)</h2></div>
+              <div class="bar-list">
+                ${Object.entries(df.activityByYear)
+                  .map(
+                    ([yr, cnt]) => `<div class="bar-row">
+                      <span>${esc(yr)}</span>
+                      <div class="bar-track"><div class="bar-fill" style="width:${Math.max(2, Math.round((cnt / maxYear) * 100))}%;"></div></div>
+                      <span style="text-align:right;">${cnt}</span>
+                    </div>`
+                  )
+                  .join("")}
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Persistent Friends: July 2017 &harr; March 2019 (${persistent.length})</h2></div>
+              <div class="table-wrap" style="max-height:330px;overflow-y:auto;">
+                <table>
+                  <thead><tr><th>Username</th><th>July 9, 2017 Status</th><th>2019 Snapshot</th></tr></thead>
+                  <tbody>
+                    ${persistent
+                      .map(
+                        (u) => `<tr><td><strong>${esc(u.username)}</strong></td><td><span class="badge ${u.jul2017Status === "In Game" ? "badge-green" : u.jul2017Status === "Online" ? "badge-group" : "badge-dm"}">${esc(u.jul2017Status)}</span></td><td class="mono">Present</td></tr>`
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">All ${places.length} Discovered Place IDs (Google Activity 2015–2026)</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Place ID</th><th>Slug</th><th>Date</th><th>Account</th><th>URL</th></tr></thead>
+                <tbody>
+                  ${places
+                    .map(
+                      (p) => `<tr>
+                        <td class="mono"><span class="badge badge-green">${esc(p.placeId)}</span></td>
+                        <td><strong>${esc(p.slug || "—")}</strong></td>
+                        <td class="mono">${esc(p.date || "—")}</td>
+                        <td class="mono">${esc(p.account)}</td>
+                        <td class="mono" style="word-break:break-all;">${esc(p.url)}</td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="two-col">
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Library Assets, Catalog &amp; GamePasses (${assets.length})</h2></div>
+              <div class="table-wrap" style="max-height:360px;overflow-y:auto;">
+                <table>
+                  <thead><tr><th>Type</th><th>ID</th><th>Slug</th><th>Date</th></tr></thead>
+                  <tbody>
+                    ${assets
+                      .map(
+                        (a) => `<tr><td><span class="badge ${a.kind === "GamePass" ? "badge-vip" : "badge-group"}">${esc(a.kind)}</span></td><td class="mono">${esc(a.id)}</td><td>${esc(a.slug || "—")}</td><td class="mono">${esc(a.date || "—")}</td></tr>`
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">Visited Profiles (${df.discoveredVisitedUsers.length}), Groups (${df.discoveredGroups.length}) &amp; Extensions (${df.discoveredChromeExtensions.length})</h2></div>
+              <div class="table-wrap" style="max-height:360px;overflow-y:auto;">
+                <table>
+                  <thead><tr><th>Kind</th><th>ID</th><th>Name / Slug</th><th>Date</th></tr></thead>
+                  <tbody>
+                    ${df.discoveredVisitedUsers
+                      .map((u) => `<tr><td><span class="badge badge-green">User</span></td><td class="mono">${esc(u.userId)}</td><td><strong>${esc(u.username || "—")}</strong></td><td class="mono">${esc(u.date || "—")}</td></tr>`)
+                      .join("")}
+                    ${df.discoveredGroups
+                      .map((g) => `<tr><td><span class="badge badge-group">Group</span></td><td class="mono">${esc(g.groupId)}</td><td>${esc(g.slug || "—")}</td><td class="mono">${esc(g.date || "—")}</td></tr>`)
+                      .join("")}
+                    ${df.discoveredChromeExtensions
+                      .map((e) => `<tr><td><span class="badge badge-vip">Chrome Ext</span></td><td class="mono">${esc(e.extensionId)}</td><td>${esc(e.slug)}</td><td class="mono">${esc(e.date || "—")}</td></tr>`)
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">Top 25 Clean Roblox Google Search Queries (Redacted Queries Excluded)</h2></div>
+            <div class="table-wrap" style="max-height:300px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>#</th><th>Query</th><th>Count</th></tr></thead>
+                <tbody>
+                  ${df.topRobloxSearchQueries
+                    .map((item, idx) => `<tr><td class="mono">${idx + 1}</td><td>${esc(item.query)}</td><td class="mono">${item.count}</td></tr>`)
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Roblox Audio Archive Inventory (${audio.length} / ${df.robloxAudioArchive.totalFiles} files${audSum ? ` · ${audSum.publicIds} Public IDs · ${audSum.bypassedAudios} Bypassed` : ""})</h2>
+            </div>
+            <div class="table-wrap" style="max-height:440px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Filename</th><th>Roblox Asset ID / Status</th><th>Track / Notes</th><th>Ext</th><th>Size</th></tr></thead>
+                <tbody>
+                  ${audio
+                    .map((f) => {
+                      const isNumericId = f.status === "public-id";
+                      const badgeCls = isNumericId
+                        ? "badge-green"
+                        : f.status === "bypassed-audio"
+                        ? "badge-vip"
+                        : f.status === "screenshot"
+                        ? "badge-group"
+                        : "badge-dm";
+                      const idHtml = isNumericId
+                        ? `<span class="badge ${badgeCls}">${esc(f.assetId)}</span> <button type="button" class="copy-btn" data-copy="${esc(f.assetId)}">Copy</button>`
+                        : `<span class="badge ${badgeCls}">${esc(f.assetId || "Bypassed audio (ID redacted)")}</span>`;
+                      return `<tr>
+                        <td class="mono">${esc(f.name)}</td>
+                        <td class="mono" style="white-space:nowrap;">${idHtml}</td>
+                        <td>${esc(f.notes || "—")}</td>
+                        <td class="mono">${esc(f.ext)}</td>
+                        <td class="mono">${(f.bytes / 1024).toFixed(1)} KB</td>
+                      </tr>`;
+                    })
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderHistory() {
+        const el = document.getElementById("tab-history");
+        if (!timeline) {
+          el.innerHTML = '<div class="panel"><div class="empty-state">Full chronological timeline not loaded.</div></div>';
+          return;
+        }
+        const q = query.toLowerCase();
+        const filtered = timeline.entries.filter((e) => {
+          if (histYear !== "all" && String(e.year) !== histYear) return false;
+          if (histAction !== "all" && e.action !== histAction) return false;
+          if (hideRedacted && e.redacted) return false;
+          if (!q) return true;
+          return (
+            e.text.toLowerCase().includes(q) ||
+            e.date.includes(q) ||
+            e.account.toLowerCase().includes(q) ||
+            (e.url || "").toLowerCase().includes(q)
+          );
+        });
+        const shown = filtered.slice(0, 300);
+
+        const yearChips = [
+          ["all", `All (${timeline.totalEntries})`],
+          ...Object.entries(timeline.byYear).map(([yr, cnt]) => [yr, `${yr} (${cnt})`]),
+        ]
+          .map(([id, lbl]) => `<button type="button" class="chip ${histYear === id ? "active" : ""}" data-hyear="${id}">${esc(lbl)}</button>`)
+          .join("");
+
+        const actionChips = ["all", "search", "visit", "watch", "app"]
+          .map((a) => `<button type="button" class="chip ${histAction === a ? "active" : ""}" data-hact="${a}">${esc(a === "all" ? "All Actions" : a)}</button>`)
+          .join("") +
+          `<button type="button" class="chip ${hideRedacted ? "active" : ""}" data-hredacted="toggle">${hideRedacted ? `Hiding Redacted (${timeline.redactedCount || 0})` : `Hide Redacted (${timeline.redactedCount || 0})`}</button>`;
+
+        el.innerHTML = `
+          <div class="callout">
+            <strong>Origin Record (${esc(timeline.firstEntry.date)}):</strong> First recorded Roblox activity —
+            <code>${esc(timeline.firstEntry.text)}</code> (${esc(timeline.firstEntry.account)}).
+            Full span: <strong>${esc(timeline.span)}</strong> (${timeline.totalEntries.toLocaleString()} exact-to-the-second entries${timeline.redactedCount ? `; ${timeline.redactedCount} free Robux / exploit / third-party shop entries redacted` : ""}).
+          </div>
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Complete Chronological Roblox History (${filtered.length} matching${filtered.length > shown.length ? `, showing first ${shown.length}` : ""})</h2>
+              <a class="copy-btn" href="assets/roblox-timeline-full.json" download="roblox-timeline-2015-2026.json">Download Full JSON</a>
+            </div>
+            <div class="filter-row">${yearChips}</div>
+            <div class="filter-row">${actionChips}</div>
+            <div class="table-wrap" style="max-height:560px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Timestamp</th><th>Account</th><th>Action</th><th>Query / Activity / URL</th></tr></thead>
+                <tbody>
+                  ${
+                    shown.length
+                      ? shown
+                          .map(
+                            (e) => `<tr>
+                              <td class="mono" style="white-space:nowrap;">${esc(e.date)}</td>
+                              <td class="mono">${esc(e.account)}</td>
+                              <td><span class="badge ${e.redacted ? "badge-dm" : e.action === "search" ? "badge-group" : e.action === "visit" ? "badge-green" : e.action === "watch" ? "badge-vip" : "badge-dm"}">${esc(e.redacted ? "redacted" : e.action)}</span></td>
+                              <td style="word-break:break-word;">${
+                                e.redacted
+                                  ? `<span style="color:#94A3B8;font-style:italic;">${esc(e.text)}</span>`
+                                  : `<strong>${esc(e.text)}</strong>${e.url && e.url !== e.text ? `<div class="mono" style="color:#94A3B8;margin-top:2px;">${esc(e.url)}</div>` : ""}`
+                              }</td>
+                            </tr>`
+                          )
+                          .join("")
+                      : '<tr><td colspan="4" class="empty-state">No timeline entries match your filter.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+
+        el.querySelectorAll("[data-hyear]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            histYear = btn.getAttribute("data-hyear");
+            renderHistory();
+          });
+        });
+        el.querySelectorAll("[data-hact]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            histAction = btn.getAttribute("data-hact");
+            renderHistory();
+          });
+        });
+        const redBtn = el.querySelector("[data-hredacted]");
+        if (redBtn) {
+          redBtn.addEventListener("click", () => {
+            hideRedacted = !hideRedacted;
+            renderHistory();
+          });
+        }
+      }
+
       function renderAll() {
         renderOverview();
         renderChats();
         renderUsers();
         renderGames();
         renderInternals();
+        renderDeepForensics();
+        renderHistory();
       }
 
       document.getElementById("tab-list").addEventListener("click", (e) => {

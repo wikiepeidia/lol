@@ -88,6 +88,66 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   const resolved = dump.allDiscoveredUsers.filter((u) => Boolean(u.userId)).length;
   assert.equal(resolved, 42, "all 42 discovered users should have resolved Roblox User IDs");
   assert.equal(dump.unresolvedGroupUids.length, 0, "no unresolved group UIDs should remain");
+  assert.ok(dump.deepForensics, "deepForensics section must be merged into archive-dump.json");
+  assert.equal(dump.deepForensics.discoveredPlaces.length, 13);
+  assert.equal(dump.deepForensics.discoveredLibraryAssets.length, 19);
+  assert.equal(dump.deepForensics.discoveredGroups.length, 10);
+  assert.equal(dump.deepForensics.discoveredVisitedUsers.length, 10);
+  assert.equal(dump.deepForensics.crossEraFriends.persistent2017To2019Count, 20);
+  assert.equal(dump.deepForensics.robloxAudioArchive.totalFiles, 49);
+  assert.equal(
+    dump.deepForensics.robloxAudioArchive.files.every((f) => Boolean(f.assetId) && Boolean(f.status) && Boolean(f.notes)),
+    true,
+    "all 49 audio archive entries must have Asset ID / Bypassed status and track notes"
+  );
+  assert.ok(
+    dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId === "8661559522"),
+    "expected verified Asset ID 8661559522 for nh-c-t-t.ogg"
+  );
+  assert.ok(
+    dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId.includes("Bypassed audio")),
+    "expected Bypassed audio label for Creator Store audios without public IDs"
+  );
+
+  const tl = JSON.parse(fs.readFileSync(path.join(ROOT, "assets", "roblox-timeline-full.json"), "utf8"));
+  assert.equal(tl.totalEntries, 1419);
+  assert.equal(tl.redactedCount, 366);
+  assert.ok(tl.firstEntry.date.startsWith("2015-10-20"), "first Roblox activity must be 2015-10-20 Sinking Ship Simulator");
+  assert.equal(tl.entries.filter((e) => !e.year).length, 0, "all timeline entries must have valid parsed timestamps");
+
+  const validAcctRe = /^Account #[1-4]$/;
+  assert.equal(
+    tl.entries.every((e) => validAcctRe.test(e.account)),
+    true,
+    "all timeline account labels must be anonymized as Account #1..#4"
+  );
+  assert.equal(
+    dump.deepForensics.sourcesScanned.googleActivityAccounts.every((a) => validAcctRe.test(a)),
+    true,
+    "googleActivityAccounts must be anonymized as Account #1..#4"
+  );
+  assert.equal(
+    dump.deepForensics.accountEvolution.every((e) => validAcctRe.test(e.account) || e.account === "ORIGINAL.html"),
+    true,
+    "accountEvolution source labels must be anonymized"
+  );
+
+  const bannedRe = /free[\s\-_]*robux|free-robuux|robuxhack|wearedevs\.net|dllinjector\.com|muarobux\.com|robuxviet\.com|robloxbot-roblox-free-rob|roblox\s*script\s*executor|roblox\s*exploit/i;
+  const emailOrPathRe = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|[A-Za-z]:\\Users\\|OneDrive/i;
+  const leakedTl = tl.entries.filter(
+    (e) => (!e.redacted && bannedRe.test(`${e.text} ${e.url || ""}`)) || emailOrPathRe.test(`${e.text} ${e.url || ""} ${e.account}`)
+  );
+  assert.deepEqual(leakedTl, [], "no uncensored free robux, exploit, shop, email, or local path may remain in timeline");
+
+  const md = fs.readFileSync(path.join(ROOT, "ARCHIVE-DUMP.md"), "utf8");
+  assert.ok(md.includes("| File | Roblox Asset ID / Status | Track / Notes | Type | Size (KB) |"));
+  assert.ok(md.includes("Bypassed audio (ID redacted)"));
+  assert.ok(!/muarobux\.com|wearedevs\.net|free-robuux|robloxbot-roblox-free-rob|RobuxHack/i.test(md), "ARCHIVE-DUMP.md must not contain uncensored free robux / exploit / shop links");
+  assert.ok(!emailOrPathRe.test(md), "ARCHIVE-DUMP.md must not contain email addresses or local user paths");
+
+  for (const doc of ["AGENTS.md", "CLAUDE.md", "GEMINI.md"]) {
+    assert.ok(fs.existsSync(path.join(ROOT, doc)), `${doc} privacy/safety guide must exist`);
+  }
 });
 
 test("all 6 reconstructed 2017-2018 pages and Time Machine hub exist with zero broken local refs", () => {
