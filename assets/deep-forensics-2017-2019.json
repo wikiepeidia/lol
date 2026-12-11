@@ -33,13 +33,13 @@
   "activityByYear": {
     "2015": 8,
     "2016": 12,
-    "2017": 227,
-    "2018": 311,
-    "2019": 109,
-    "2020": 229,
-    "2021": 71,
-    "2022": 7,
-    "2023": 11,
+    "2017": 228,
+    "2018": 321,
+    "2019": 111,
+    "2020": 235,
+    "2021": 73,
+    "2022": 8,
+    "2023": 13,
     "2025": 393,
     "2026": 41
   },
@@ -1549,7 +1549,7 @@
     }
   ],
   "timelineSpan": "2015-10-20 to 2026-05-05",
-  "strictTimelineCount": 1419,
+  "strictTimelineCount": 1443,
   "firstRobloxActivity": {
     "date": "2015-10-20 20:16:12",
     "year": 2015,
@@ -1585,5 +1585,25 @@
       "classicRelics": 1
     },
     "policy": "Free Robux scams, Roblox exploits/executors/hacks, third-party Robux shops, and unrelated personal/PII entries redacted for moderation & anti-spam compliance."
+  },
+  "mediaExtrasSummary": {
+    "youtubeVideosTotal": 361,
+    "youtubeWithWaybackMirror": 23,
+    "youtubeWithIaMirror": 21,
+    "youtubeWithAnyArchiveMirror": 39,
+    "youtubeImplicitGameOnly": 193,
+    "youtubeByGame": {
+      "Bee Swarm Simulator": 240,
+      "General Roblox": 87,
+      "Classic & Popular Games": 15,
+      "Simulators": 5,
+      "Bubble Gum Simulator": 5,
+      "Mining Simulator": 4,
+      "Phantom Forces": 3,
+      "Jailbreak": 2
+    },
+    "twitchHighlightsTotal": 45,
+    "implicitGoogleQueriesMerged": 24,
+    "internetArchiveItemsTotal": 11
   }
 }

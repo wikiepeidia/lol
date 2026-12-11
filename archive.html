@@ -528,6 +528,7 @@
         <button type="button" class="tab-btn" data-tab="internals">Hidden DOM &amp; 2019 APIs <span class="tab-count" id="cnt-apis">0</span></button>
         <button type="button" class="tab-btn" data-tab="deep">Deep Forensics (2015–2026) <span class="tab-count" id="cnt-deep">0</span></button>
         <button type="button" class="tab-btn" data-tab="history">Full History Log <span class="tab-count" id="cnt-history">0</span></button>
+        <button type="button" class="tab-btn" data-tab="media">YouTube, Twitch &amp; Web Archive <span class="tab-count" id="cnt-media">0</span></button>
       </nav>
       <div class="search-wrap">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -542,6 +543,7 @@
     <div id="tab-internals" class="tab-panel hidden"></div>
     <div id="tab-deep" class="tab-panel hidden"></div>
     <div id="tab-history" class="tab-panel hidden"></div>
+    <div id="tab-media" class="tab-panel hidden"></div>
   </main>
 
   <script>
@@ -558,6 +560,7 @@
 
       let dump;
       let timeline = null;
+      let mediaExtras = null;
       try {
         const res = await fetch("archive-dump.json");
         if (!res.ok) throw new Error("HTTP " + res.status);
@@ -572,12 +575,18 @@
         const tres = await fetch("assets/roblox-timeline-full.json");
         if (tres.ok) timeline = await tres.json();
       } catch {}
+      try {
+        const mres = await fetch("assets/roblox-media-extras.json");
+        if (mres.ok) mediaExtras = await mres.json();
+      } catch {}
 
       let activeTab = "overview";
       let chatFilter = "all";
       let histYear = "all";
       let histAction = "all";
       let hideRedacted = false;
+      let mediaFilter = "all";
+      let mediaGame = "all";
       let query = "";
 
       document.getElementById("subtitle-meta").textContent =
@@ -589,6 +598,9 @@
       document.getElementById("cnt-apis").textContent = dump.stats.environmentUrlsCount;
       document.getElementById("cnt-deep").textContent = dump.stats.deepForensicsRobloxEntries || 0;
       document.getElementById("cnt-history").textContent = timeline ? timeline.totalEntries : 0;
+      document.getElementById("cnt-media").textContent = mediaExtras
+        ? mediaExtras.summary.youtubeVideosTotal + mediaExtras.summary.twitchHighlightsTotal + mediaExtras.summary.internetArchiveItemsTotal
+        : 0;
 
       const kpis = [
         { label: "Chats Excavated", val: dump.stats.totalChatConversations, sub: `${dump.stats.unreadChats} unread · ${dump.stats.groupChats} groups` },
@@ -1071,6 +1083,7 @@
           <section class="panel">
             <div class="panel-header">
               <h2 class="panel-title">Roblox Audio Archive Inventory (${audio.length} / ${df.robloxAudioArchive.totalFiles} files${audSum ? ` · ${audSum.publicIds} Public IDs · ${audSum.bypassedAudios} Bypassed` : ""})</h2>
+              ${df.robloxAudioArchive.internetArchiveUrl ? `<a class="copy-btn" href="${esc(df.robloxAudioArchive.internetArchiveUrl)}" target="_blank" rel="noopener">Open on Archive.org</a>` : ""}
             </div>
             <div class="table-wrap" style="max-height:440px;overflow-y:auto;">
               <table>
@@ -1102,6 +1115,45 @@
               </table>
             </div>
           </section>
+
+          ${
+            df.robloxAudioArchive.historicalCrossSourceAudioIds?.length
+              ? (() => {
+                  const histAud = df.robloxAudioArchive.historicalCrossSourceAudioIds.filter(
+                    (h) =>
+                      !q ||
+                      h.assetId.includes(q) ||
+                      h.title.toLowerCase().includes(q) ||
+                      h.creator.toLowerCase().includes(q) ||
+                      h.source.toLowerCase().includes(q)
+                  );
+                  return `<section class="panel">
+                    <div class="panel-header">
+                      <h2 class="panel-title">Cross-Source Pre-2022 Historical Roblox Audio IDs (${histAud.length} / ${df.robloxAudioArchive.historicalCrossSourceAudioIds.length} verified)</h2>
+                      <a class="copy-btn" href="ROBLOX-AUDIO-ARCHIVE.md" target="_blank">Full Catalog MD</a>
+                    </div>
+                    <div class="table-wrap" style="max-height:360px;overflow-y:auto;">
+                      <table>
+                        <thead><tr><th>Asset ID</th><th>Original Title</th><th>Creator</th><th>Created</th><th>Discovered In</th></tr></thead>
+                        <tbody>
+                          ${histAud
+                            .map(
+                              (h) => `<tr>
+                                <td class="mono" style="white-space:nowrap;"><span class="badge badge-green">${esc(h.assetId)}</span> <button type="button" class="copy-btn" data-copy="${esc(h.assetId)}">Copy</button></td>
+                                <td><strong>${esc(h.title)}</strong></td>
+                                <td class="mono">@${esc(h.creator)}</td>
+                                <td class="mono">${esc(h.created)}</td>
+                                <td>${esc(h.source)}</td>
+                              </tr>`
+                            )
+                            .join("")}
+                        </tbody>
+                      </table>
+                    </div>
+                  </section>`;
+                })()
+              : ""
+          }
         `;
       }
 
@@ -1200,6 +1252,151 @@
         }
       }
 
+      function renderMediaExtras() {
+        const el = document.getElementById("tab-media");
+        if (!mediaExtras) {
+          el.innerHTML = '<div class="panel"><div class="empty-state">YouTube, Twitch &amp; Internet Archive extras not loaded.</div></div>';
+          return;
+        }
+        const q = query.toLowerCase();
+        const iaItems = mediaExtras.internetArchiveItems.filter(
+          (it) => !q || it.title.toLowerCase().includes(q) || it.identifier.toLowerCase().includes(q) || it.category.toLowerCase().includes(q)
+        );
+        const ytFiltered = mediaExtras.youtubeVideos.filter((v) => {
+          if (mediaFilter === "archived" && !v.waybackUrl && !v.iaUrl) return false;
+          if (mediaFilter === "implicit" && v.explicitRoblox) return false;
+          if (mediaGame !== "all" && v.game !== mediaGame) return false;
+          if (!q) return true;
+          return (
+            v.title.toLowerCase().includes(q) ||
+            v.videoId.toLowerCase().includes(q) ||
+            v.game.toLowerCase().includes(q) ||
+            (v.date || "").includes(q)
+          );
+        });
+        const ytShown = ytFiltered.slice(0, 250);
+        const twFiltered = mediaExtras.twitchHighlights.filter(
+          (t) => !q || t.message.toLowerCase().includes(q) || t.game.toLowerCase().includes(q) || t.date.includes(q)
+        );
+
+        const filterChips = [
+          ["all", `All Videos (${mediaExtras.summary.youtubeVideosTotal})`],
+          ["archived", `Wayback / Archive.org Mirrors (${mediaExtras.summary.youtubeWithAnyArchiveMirror})`],
+          ["implicit", `Implicit Game-Only (${mediaExtras.summary.youtubeImplicitGameOnly})`],
+        ]
+          .map(([id, lbl]) => `<button type="button" class="chip ${mediaFilter === id ? "active" : ""}" data-mfilter="${id}">${esc(lbl)}</button>`)
+          .join("");
+
+        const gameChips = [
+          ["all", "All Games"],
+          ...Object.entries(mediaExtras.summary.youtubeByGame).map(([g, c]) => [g, `${g} (${c})`]),
+        ]
+          .map(([id, lbl]) => `<button type="button" class="chip ${mediaGame === id ? "active" : ""}" data-mgame="${esc(id)}">${esc(lbl)}</button>`)
+          .join("");
+
+        el.innerHTML = `
+          <div class="callout">
+            <strong>Cross-Platform Roblox Media &amp; Web Archive:</strong>
+            <strong>${mediaExtras.summary.internetArchiveItemsTotal}</strong> live Internet Archive items,
+            <strong>${mediaExtras.summary.youtubeVideosTotal}</strong> Roblox YouTube videos (<strong>${mediaExtras.summary.youtubeWithAnyArchiveMirror}</strong> preserved on Wayback Machine / Archive.org, <strong>${mediaExtras.summary.youtubeImplicitGameOnly}</strong> implicit game-only matches),
+            <strong>${mediaExtras.summary.twitchHighlightsTotal}</strong> clean Twitch Roblox chat highlights, and
+            <strong>${mediaExtras.summary.implicitGoogleQueriesMerged}</strong> implicit Roblox Google queries merged into the main timeline.
+          </div>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Internet Archive Roblox Preservation Shelf (${iaItems.length} / ${mediaExtras.internetArchiveItems.length} Live Items)</h2>
+              <a class="copy-btn" href="assets/roblox-media-extras.json" download="roblox-media-extras.json">Download Full JSON</a>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Category</th><th>Title</th><th>Type</th><th>Link</th></tr></thead>
+                <tbody>
+                  ${iaItems
+                    .map(
+                      (it) => `<tr>
+                        <td class="mono" style="white-space:nowrap;">${esc(it.date)}</td>
+                        <td><span class="badge ${it.category === "Audio Archive" ? "badge-green" : "badge-vip"}">${esc(it.category)}</span></td>
+                        <td><strong>${esc(it.title)}</strong><div class="mono" style="color:#94A3B8;font-size:11px;">${esc(it.identifier)}</div></td>
+                        <td class="mono">${esc(it.mediatype)}</td>
+                        <td><a class="copy-btn" href="${esc(it.url)}" target="_blank" rel="noopener">Archive.org</a></td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Roblox YouTube Watch History &amp; Web Archive Mirrors (${ytFiltered.length} matching${ytFiltered.length > ytShown.length ? `, showing first ${ytShown.length}` : ""})</h2>
+            </div>
+            <div class="filter-row">${filterChips}</div>
+            <div class="filter-row">${gameChips}</div>
+            <div class="table-wrap" style="max-height:500px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Date</th><th>Game</th><th>Title</th><th>Video ID</th><th>Links / Mirrors</th></tr></thead>
+                <tbody>
+                  ${
+                    ytShown.length
+                      ? ytShown
+                          .map(
+                            (v) => `<tr>
+                              <td class="mono" style="white-space:nowrap;">${esc(v.date || "—")}</td>
+                              <td><span class="badge ${v.game === "Bee Swarm Simulator" ? "badge-vip" : "badge-group"}">${esc(v.game)}</span></td>
+                              <td><strong>${esc(v.title)}</strong>${!v.explicitRoblox ? ' <span class="badge badge-dm">implicit</span>' : ""}</td>
+                              <td class="mono">${esc(v.videoId)}</td>
+                              <td style="white-space:nowrap;">
+                                <a class="copy-btn" href="${esc(v.youtubeUrl)}" target="_blank" rel="noopener">YouTube</a>
+                                ${v.waybackUrl ? ` <a class="copy-btn" style="border-color:#22C55E;color:#86EFAC;" href="${esc(v.waybackUrl)}" target="_blank" rel="noopener">Wayback</a>` : ""}
+                                ${v.iaUrl ? ` <a class="copy-btn" style="border-color:#38BDF8;color:#7DD3FC;" href="${esc(v.iaUrl)}" target="_blank" rel="noopener">Archive.org</a>` : ""}
+                              </td>
+                            </tr>`
+                          )
+                          .join("")
+                      : '<tr><td colspan="5" class="empty-state">No Roblox YouTube videos match your filter.</td></tr>'
+                  }
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">Clean Twitch Roblox Chat Highlights (${twFiltered.length} / ${mediaExtras.twitchHighlights.length}, 2018–2026)</h2></div>
+            <div class="table-wrap" style="max-height:380px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Timestamp</th><th>Game</th><th>Message</th></tr></thead>
+                <tbody>
+                  ${twFiltered
+                    .map(
+                      (t) => `<tr>
+                        <td class="mono" style="white-space:nowrap;">${esc(t.date)}</td>
+                        <td><span class="badge badge-group">${esc(t.game)}</span></td>
+                        <td style="word-break:break-word;">${esc(t.message)}</td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+
+        el.querySelectorAll("[data-mfilter]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mediaFilter = btn.getAttribute("data-mfilter");
+            renderMediaExtras();
+          });
+        });
+        el.querySelectorAll("[data-mgame]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mediaGame = btn.getAttribute("data-mgame");
+            renderMediaExtras();
+          });
+        });
+      }
+
       function renderAll() {
         renderOverview();
         renderChats();
@@ -1208,6 +1405,7 @@
         renderInternals();
         renderDeepForensics();
         renderHistory();
+        renderMediaExtras();
       }
 
       document.getElementById("tab-list").addEventListener("click", (e) => {

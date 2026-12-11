@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-11",
   "span": "2015-10-20 to 2026-05-05",
-  "totalEntries": 1419,
+  "totalEntries": 1443,
   "firstEntry": {
     "date": "2015-10-20 20:16:12",
     "year": 2015,
@@ -23,13 +23,13 @@
   "byYear": {
     "2015": 8,
     "2016": 12,
-    "2017": 227,
-    "2018": 311,
-    "2019": 109,
-    "2020": 229,
-    "2021": 71,
-    "2022": 7,
-    "2023": 11,
+    "2017": 228,
+    "2018": 321,
+    "2019": 111,
+    "2020": 235,
+    "2021": 73,
+    "2022": 8,
+    "2023": 13,
     "2025": 393,
     "2026": 41
   },
@@ -1621,6 +1621,16 @@
       "redactedCategory": "free-robux"
     },
     {
+      "date": "2017-07-20 13:26:36",
+      "year": 2017,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "War Tycoon>",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2017-07-22 11:33:07",
       "year": 2017,
       "account": "Account #1",
@@ -2487,6 +2497,16 @@
       "url": "https://www.roblox.com/users/66895609/profile"
     },
     {
+      "date": "2018-01-09 17:24:43",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "myusernamesthis",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2018-01-09 17:25:05",
       "year": 2018,
       "account": "Account #2",
@@ -2649,6 +2669,26 @@
       "url": "https://www.youtube.com/watch?v=TctjxS2CD7Y"
     },
     {
+      "date": "2018-01-18 16:36:26",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "@asimo3089",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-01-18 17:30:26",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Pokediger1",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2018-01-18 17:30:28",
       "year": 2018,
       "account": "Account #2",
@@ -2674,6 +2714,16 @@
       "action": "visit",
       "text": "https://www.roblox.com/promocodes",
       "url": "https://www.roblox.com/promocodes"
+    },
+    {
+      "date": "2018-03-03 08:57:15",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "@asimo3089",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2018-04-04 15:06:51",
@@ -2800,6 +2850,16 @@
       "action": "search",
       "text": "1 Million Honey You've achieved the rank of Honey Cadet! Rarity 5.6% (Extreme) Won Yesterday 13988 Won Ever 235470 10 Million Honey You've achieved the rank of Honey Hotshot! Rarity 0.9% (Impossible) Won Yesterday 2218 Won Ever 41408 100 Million Honey You've achieved the rank of Honey Ace! Rarity 0.",
       "url": ""
+    },
+    {
+      "date": "2018-05-22 10:12:34",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "join discord.gg/myusernamesthis",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2018-05-22 14:05:33",
@@ -4305,6 +4365,16 @@
       "redactedCategory": "roblox-exploit"
     },
     {
+      "date": "2018-08-29 13:49:33",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Void Script Builder",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2018-08-29 13:49:43",
       "year": 2018,
       "account": "Account #2",
@@ -4462,6 +4532,16 @@
       "url": "",
       "redacted": true,
       "redactedCategory": "roblox-exploit"
+    },
+    {
+      "date": "2018-09-05 11:05:23",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "void script builder command",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2018-09-05 11:27:10",
@@ -5127,6 +5207,16 @@
       "redactedCategory": "roblox-exploit"
     },
     {
+      "date": "2018-09-09 07:36:01",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm video",
+      "action": "search",
+      "text": "How to convert scripts to FE for Void Script Builder! - YouTube",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2018-09-09 08:14:37",
       "year": 2018,
       "account": "Account #2",
@@ -5136,6 +5226,16 @@
       "url": "",
       "redacted": true,
       "redactedCategory": "roblox-exploit"
+    },
+    {
+      "date": "2018-09-09 08:30:09",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "How to make scripts FE for Void Script Builder",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2018-09-09 08:39:21",
@@ -5167,6 +5267,16 @@
       "url": "",
       "redacted": true,
       "redactedCategory": "roblox-exploit"
+    },
+    {
+      "date": "2018-09-09 08:40:09",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm video",
+      "action": "search",
+      "text": "How to convert scripts to FE for Void Script Builder! - YouTube",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2018-09-09 08:54:24",
@@ -6532,6 +6642,26 @@
       "url": "https://unboxing-simulator-roblox-codes.fandom.com/wiki/Unboxing_Simulator_Codes"
     },
     {
+      "date": "2019-09-13 15:36:56",
+      "year": 2019,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2019-09-13 15:37:13",
+      "year": 2019,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "Bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2019-09-13 15:38:57",
       "year": 2019,
       "account": "Account #2",
@@ -7345,6 +7475,16 @@
       "url": ""
     },
     {
+      "date": "2020-06-02 10:54:14",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2020-06-02 12:00:28",
       "year": 2020,
       "account": "Account #2",
@@ -7923,6 +8063,16 @@
       "url": "https://progameguides.com/roblox/roblox-brick-simulator-codes/"
     },
     {
+      "date": "2020-08-15 20:57:12",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "what is STICK BUG",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2020-08-17 09:11:52",
       "year": 2020,
       "account": "Account #2",
@@ -8166,6 +8316,16 @@
       "url": ""
     },
     {
+      "date": "2020-08-30 09:26:12",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Bee Swarm Simulator Wiki",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2020-08-30 09:26:14",
       "year": 2020,
       "account": "Account #2",
@@ -8208,6 +8368,16 @@
       "redactedCategory": "roblox-exploit"
     },
     {
+      "date": "2020-09-01 12:39:11",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Home Tycoon 2.0",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2020-09-01 12:39:13",
       "year": 2020,
       "account": "Account #2",
@@ -8224,6 +8394,16 @@
       "action": "search",
       "text": "Roblox Theme",
       "url": ""
+    },
+    {
+      "date": "2020-09-03 09:36:54",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Tower of Hell",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2020-09-03 09:48:18",
@@ -8740,6 +8920,16 @@
       "url": "https://www.mejoress.com/en/wayfort-codes-roblox/"
     },
     {
+      "date": "2020-12-24 18:32:18",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Ultimate Driving code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2020-12-24 18:32:23",
       "year": 2020,
       "account": "Account #2",
@@ -8982,6 +9172,16 @@
       "action": "search",
       "text": "bss roblox",
       "url": ""
+    },
+    {
+      "date": "2021-03-06 10:59:58",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "bss leak",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2021-03-06 11:01:00",
@@ -9389,6 +9589,16 @@
       "url": ""
     },
     {
+      "date": "2021-08-09 10:50:52",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "pet simulator x wiki code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2021-08-09 10:50:57",
       "year": 2021,
       "account": "Account #2",
@@ -9488,6 +9698,16 @@
       "url": "https://www.roblox.com/"
     },
     {
+      "date": "2022-06-12 22:57:21",
+      "year": 2022,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "code yeet legends",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
       "date": "2022-06-12 22:57:28",
       "year": 2022,
       "account": "Account #2",
@@ -9531,6 +9751,16 @@
       "action": "visit",
       "text": "Roblox - Glitch Này Giúp Mình Mở Trứng Siêu Tốc Trong Mining ...",
       "url": "https://www.youtube.com/watch?v=V1wg_Ajjz-k"
+    },
+    {
+      "date": "2023-01-07 14:03:19",
+      "year": 2023,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "e_lol so pro weary",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2023-01-10 08:04:48",
@@ -9621,6 +9851,16 @@
       "action": "search",
       "text": "wikiepeidia",
       "url": ""
+    },
+    {
+      "date": "2023-01-15 20:18:36",
+      "year": 2023,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "bit ly/NatroMacro",
+      "url": "",
+      "implicitMatch": true
     },
     {
       "date": "2023-12-11 08:05:39",
@@ -13543,5 +13783,6 @@
     "free-robux": 100,
     "roblox-exploit": 238,
     "third-party-robux-shop": 28
-  }
+  },
+  "implicitEntriesAdded": 24
 }
