@@ -1,0 +1,701 @@
+/* ==========================================================================
+   2017-2018 Roblox Reconstructed Pages (from Ctrl+A Google Activity Pastes)
+   Complements base-gotham.css, leanbase.css, and microfrontends-2019.css
+   with Game Details, Promo Codes, Friends Grid, OBC Checkout & DOSarrest 502.
+   ========================================================================== */
+
+.r2018-archive-banner {
+    background: linear-gradient(90deg, #191b1d, #252930);
+    color: #e2e8f0;
+    border-bottom: 2px solid #00a2ff;
+    padding: 8px 16px;
+    font-size: 12.5px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    border-radius: 3px;
+}
+
+.r2018-archive-banner strong {
+    color: #fff;
+}
+
+.r2018-archive-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(0, 162, 255, 0.18);
+    border: 1px solid rgba(0, 162, 255, 0.5);
+    color: #7dd3fc;
+    border-radius: 999px;
+    padding: 2px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.r2018-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.r2018-mini-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 4px;
+    padding: 3px 9px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+}
+
+.r2018-mini-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    color: #fff;
+    text-decoration: none;
+}
+
+.r2018-mini-btn.active {
+    background: #00a2ff;
+    border-color: #00a2ff;
+    color: #fff;
+}
+
+/* Raw Ctrl+A Source Drawer */
+.r2018-raw-drawer {
+    display: none;
+    background: #111827;
+    color: #d1fae5;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 280px;
+    overflow-y: auto;
+}
+
+.r2018-raw-drawer.open {
+    display: block;
+}
+
+/* ---- 2017/2018 Game Details Page ---- */
+.game-detail-card {
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(25, 25, 25, 0.2);
+    border-radius: 3px;
+    padding: 18px;
+    margin-bottom: 18px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(260px, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 860px) {
+    .game-detail-card {
+        grid-template-columns: 1fr;
+    }
+}
+
+.game-hero-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #191b1d;
+    border-radius: 3px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-hero-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.game-hero-badge {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    background: rgba(0, 0, 0, 0.72);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.game-cta-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.game-title-block h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #191919;
+}
+
+.game-creator-line {
+    font-size: 14px;
+    color: #757575;
+    margin-bottom: 16px;
+}
+
+.game-creator-line a {
+    color: #00a2ff;
+    font-weight: 600;
+}
+
+.btn-play-2018 {
+    width: 100%;
+    height: 54px;
+    border: 0;
+    border-radius: 4px;
+    background: #02b757;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(2, 183, 87, 0.32);
+    transition: background-color 0.15s ease, transform 0.12s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-play-2018:hover {
+    background: #02a14c;
+    transform: translateY(-1px);
+}
+
+.game-social-row {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #e3e3e3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.game-fav-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.game-fav-star {
+    font-size: 20px;
+    color: #f6b702;
+    line-height: 1;
+}
+
+.game-fav-count {
+    font-size: 13px;
+    font-weight: 600;
+    color: #393b3d;
+}
+
+.game-vote-box {
+    flex: 1;
+}
+
+.game-vote-bar {
+    height: 6px;
+    border-radius: 3px;
+    background: #d86868;
+    overflow: hidden;
+    margin: 6px 0;
+}
+
+.game-vote-fill {
+    height: 100%;
+    background: #02b757;
+}
+
+.game-vote-counts {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #393b3d;
+}
+
+/* Horizontal Roblox Tabs */
+.rbx-tabs-2018 {
+    display: flex;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(25, 25, 25, 0.16);
+    border-radius: 3px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.rbx-tab-2018 {
+    flex: 1;
+    border: 0;
+    background: transparent;
+    padding: 12px 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #393b3d;
+    cursor: pointer;
+    border-bottom: 4px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.rbx-tab-2018:hover {
+    background: #f2f4f5;
+}
+
+.rbx-tab-2018.active {
+    border-bottom-color: #00a2ff;
+    color: #191919;
+}
+
+.rbx-section-card {
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(25, 25, 25, 0.16);
+    border-radius: 3px;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.rbx-section-card h3 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #191919;
+}
+
+.game-desc-pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #393b3d;
+    margin: 0 0 18px;
+}
+
+.game-stats-strip {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 10px;
+    border-top: 1px solid #e3e3e3;
+    border-bottom: 1px solid #e3e3e3;
+    padding: 14px 0;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    .game-stats-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.game-stat-label {
+    font-size: 12px;
+    color: #757575;
+    margin-bottom: 3px;
+}
+
+.game-stat-val {
+    font-size: 15px;
+    font-weight: 700;
+    color: #191919;
+}
+
+.game-report-row {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12.5px;
+}
+
+.game-report-row a {
+    color: #d86868;
+    font-weight: 600;
+}
+
+/* Badges list */
+.badge-list-2018 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.badge-row-2018 {
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr) 230px;
+    gap: 14px;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+@media (max-width: 720px) {
+    .badge-row-2018 {
+        grid-template-columns: 64px 1fr;
+    }
+}
+
+.badge-medallion {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 13px;
+    color: #fff;
+    text-align: center;
+    box-shadow: inset 0 2px 6px rgba(255, 255, 255, 0.35), 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+
+.badge-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.badge-meta-grid .m-lbl {
+    color: #757575;
+}
+
+.badge-meta-grid .m-val {
+    font-weight: 700;
+    color: #191919;
+}
+
+/* Recommended Games Row */
+.rec-games-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+}
+
+@media (max-width: 1080px) {
+    .rec-games-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .rec-games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.rec-game-card {
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(25, 25, 25, 0.18);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.rec-game-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #e8e8e8;
+}
+
+.rec-game-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rec-game-title {
+    padding: 6px 8px 2px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #191919;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.rec-game-playing {
+    padding: 0 8px 8px;
+    font-size: 11.5px;
+    color: #757575;
+}
+
+/* ---- 2017 Promo Codes Page ---- */
+.promo-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 720px) {
+    .promo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.promo-input-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.promo-input-row input {
+    flex: 1;
+    height: 38px;
+    padding: 6px 12px;
+    border: 1px solid #b8b8b8;
+    border-radius: 3px;
+    font-size: 15px;
+    font-family: ui-monospace, Consolas, monospace;
+}
+
+.promo-input-row button {
+    height: 38px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 3px;
+    background: #02b757;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.promo-status-box {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 3px;
+    font-size: 13px;
+    display: none;
+}
+
+.promo-status-box.show {
+    display: block;
+}
+
+/* ---- 2017 Friends / Following Grid (Haitian Creole / EN) ---- */
+.friends-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 900px) {
+    .friends-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .friends-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.friend-card-2017 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(25, 25, 25, 0.16);
+}
+
+.friend-card-2017 img {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #e3e3e3;
+    flex-shrink: 0;
+}
+
+.friend-card-2017 .f-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #191919;
+}
+
+.friend-card-2017 .f-status {
+    font-size: 12.5px;
+    color: #757575;
+    margin-top: 2px;
+}
+
+/* ---- 2017 OBC Redeem Credit Checkout ---- */
+.obc-card-2017 {
+    max-width: 660px;
+    margin: 0 auto 20px;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+    overflow: hidden;
+}
+
+.obc-card-banner {
+    background: linear-gradient(135deg, #212121 0%, #3a3a3a 55%, #1c1c1c 100%);
+    color: #fff;
+    padding: 20px 24px;
+    border-bottom: 4px solid #f5b942;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.obc-price-tag {
+    font-size: 28px;
+    font-weight: 800;
+    color: #ffd573;
+}
+
+/* ---- 2017 DOSarrest 502 Bad Gateway Outage Panel ---- */
+.dosarrest-502 {
+    background: #fff;
+    border: 2px solid #d9534f;
+    border-radius: 4px;
+    padding: 28px;
+    max-width: 720px;
+    margin: 20px auto;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222;
+}
+
+.dosarrest-502 h2 {
+    color: #c9302c;
+    margin-top: 0;
+}
+
+/* ---- Launcher Modal ("You're moments away...") ---- */
+.r2018-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10050;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.r2018-modal-backdrop.open {
+    display: flex;
+}
+
+.r2018-modal-box {
+    background: #fff;
+    color: #191919;
+    border-radius: 4px;
+    max-width: 440px;
+    width: 100%;
+    padding: 26px 24px;
+    text-align: center;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+/* ---- Darkblox Theme Support for Reconstructed Components ---- */
+.darkblox-theme .game-detail-card,
+.darkblox-theme .rbx-tabs-2018,
+.darkblox-theme .rbx-section-card,
+.darkblox-theme .rec-game-card,
+.darkblox-theme .friend-card-2017,
+.darkblox-theme .obc-card-2017,
+.darkblox-theme .r2018-modal-box {
+    background: #212121 !important;
+    color: #fff !important;
+    border: 1px solid #383838;
+}
+
+.darkblox-theme .game-title-block h1,
+.darkblox-theme .rbx-section-card h3,
+.darkblox-theme .game-stat-val,
+.darkblox-theme .rec-game-title,
+.darkblox-theme .friend-card-2017 .f-name,
+.darkblox-theme .game-fav-count,
+.darkblox-theme .game-vote-counts,
+.darkblox-theme .badge-meta-grid .m-val,
+.darkblox-theme .rbx-tab-2018.active {
+    color: #fff !important;
+}
+
+.darkblox-theme .game-desc-pre,
+.darkblox-theme .rbx-tab-2018 {
+    color: #e0e0e0 !important;
+}
+
+.darkblox-theme .badge-row-2018 {
+    background: #303030 !important;
+    border-color: #424242 !important;
+}
+
+.darkblox-theme .promo-input-row input {
+    background: #303030;
+    color: #fff;
+    border-color: #555;
+}
+
+/* Chat online/in-game status dots for 2017 July 9 Chat & Party dock */
+.r2017-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    border: 2px solid #fff;
+}
+
+.r2017-dot.online { background: #00a2ff; }
+.r2017-dot.ingame { background: #02b757; }
+.r2017-dot.offline { background: #b8b8b8; }
+
+.r2017-chat-section-hdr {
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background: #f2f4f5;
+    color: #606162;
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.darkblox-theme .r2017-chat-section-hdr {
+    background: #303030;
+    color: #b8b8b8;
+    border-bottom-color: #424242;
+}

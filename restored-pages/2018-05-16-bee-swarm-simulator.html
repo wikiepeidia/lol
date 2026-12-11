@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bee Swarm Simulator - Roblox (May 16, 2018)</title>
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="stylesheet" href="../assets/css/base-gotham.css">
+  <link rel="stylesheet" href="../assets/css/leanbase.css">
+  <link rel="stylesheet" href="../assets/css/microfrontends-2019.css">
+  <link rel="stylesheet" href="../assets/css/reconstructed-pages.css">
+  <link rel="stylesheet" href="../themes/obc-theme-v2.css">
+  <link rel="stylesheet" href="../themes/easter-theme-v2.css">
+  <link rel="stylesheet" href="../themes/darkblox-theme.css">
+  <link rel="stylesheet" href="../themes/rplus/rplus-ui.css">
+</head>
+<body id="rbx-body" class="rbx-body gotham-font" data-base-prefix="../">
+  <div id="wrap" class="wrap no-gutter-ads logged-in">
+    <div id="header" class="navbar-fixed-top rbx-header gotham-font" role="navigation">
+      <div class="container-fluid">
+        <div class="rbx-navbar-header">
+          <div data-behavior="nav-notification" class="rbx-nav-collapse"><span class="icon-nav-menu"></span></div>
+          <div class="navbar-header"><a class="navbar-brand" href="../restored-2019.html"><span class="icon-logo"></span><span class="icon-logo-r"></span></a></div>
+        </div>
+        <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-4 col-lg-3">
+          <li class="cursor-pointer"><a class="font-header-2 nav-menu-title text-header" href="/games" data-i18n="nav_games">Games</a></li>
+          <li class="cursor-pointer"><a class="font-header-2 nav-menu-title text-header" href="/catalog" data-i18n="nav_catalog">Catalog</a></li>
+          <li class="cursor-pointer"><a class="font-header-2 nav-menu-title text-header" href="/develop" data-i18n="nav_develop">Create</a></li>
+          <li class="cursor-pointer"><a class="font-header-2 buy-robux nav-menu-title text-header" href="/upgrades/robux" data-i18n="nav_robux">Robux</a></li>
+        </ul>
+        <div id="navbar-universal-search" class="navbar-left rbx-navbar-search col-xs-5 col-sm-6 col-md-3" role="search">
+          <div class="input-group">
+            <input id="navbar-search-input" class="form-control input-field" type="text" placeholder="Search" maxlength="120">
+            <div class="input-group-btn"><button id="navbar-search-btn" class="input-addon-btn" type="button"><span class="icon-nav-search"></span></button></div>
+          </div>
+          <ul data-toggle="dropdown-menu" class="dropdown-menu" role="menu">
+            <li class="rbx-navbar-search-option rbx-clickable-li selected"><a class="rbx-navbar-search-anchor" href="/games"><span class="rbx-navbar-search-text">Search "<span class="rbx-navbar-search-string"></span>" in Games</span></a></li>
+            <li class="rbx-navbar-search-option rbx-clickable-li"><a class="rbx-navbar-search-anchor" href="/users"><span class="rbx-navbar-search-text">Search "<span class="rbx-navbar-search-string"></span>" in Players</span></a></li>
+            <li class="rbx-navbar-search-option rbx-clickable-li"><a class="rbx-navbar-search-anchor" href="/catalog"><span class="rbx-navbar-search-text">Search "<span class="rbx-navbar-search-string"></span>" in Catalog</span></a></li>
+          </ul>
+        </div>
+        <div class="navbar-right rbx-navbar-right">
+        <ul class="nav navbar-right rbx-navbar-icon-group">
+          <li id="r2019-navbar-rplus" class="navbar-icon-item"><a class="r2019-rplus-icon-32x32" title="Roblox+ 2019"></a></li>
+          <li id="navbar-setting" class="navbar-icon-item">
+            <a class="rbx-menu-item roblox-popover-close" data-toggle="popover"><span class="icon-nav-settings" id="nav-settings"></span></a>
+            <div class="rbx-popover-content">
+              <ul class="dropdown-menu" role="menu">
+                <li><a class="rbx-menu-item" href="/my/account">Settings</a></li>
+                <li><a class="rbx-menu-item" href="/info/help">Help</a></li>
+                <li><a class="rbx-menu-item" href="#logout">Logout</a></li>
+              </ul>
+            </div>
+          </li>
+          <li id="navbar-robux" class="navbar-icon-item">
+            <a id="nav-robux-icon" class="nav-robux-icon rbx-menu-item" data-toggle="popover">
+              <span class="icon-nav-robux" id="nav-robux"></span>
+              <span class="rbx-text-navbar-right text-header" id="nav-robux-amount">0</span>
+            </a>
+            <div class="rbx-popover-content">
+              <ul class="dropdown-menu" role="menu">
+                <li><a href="/My/Money.aspx" class="rbx-menu-item">0&nbsp;Robux</a></li>
+                <li><a href="/upgrades/robux" class="rbx-menu-item">Buy Robux</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+        <div class="xsmall age-bracket-label text-header"><span class="age-bracket-label-username font-caption-header">wikiepeidia: </span>&lt;13</div>
+      </div>
+      </div>
+    </div>
+
+    <div id="navigation" class="rbx-left-col gotham-font" data-behavior="left-col">
+        <ul>
+          <li class="text-lead"><a class="text-nav font-header-2 text-overflow" href="/users/186311650/profile">wikiepeidia</a></li>
+          <li class="rbx-divider"></li>
+        </ul>
+        <div class="rbx-scrollbar" style="overflow-y:auto;max-height:calc(100vh - 96px);">
+          <ul class="left-col-list">
+            <li><a href="../restored-2019.html" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-home"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_home">Home</span></a></li>
+            <li><a href="/users/186311650/profile" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-profile"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_profile">Profile</span></a></li>
+            <li><a href="/my/messages" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-message"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_messages">Messages</span><div class="dynamic-width-item align-right"><span class="notification-blue notification">129</span></div></a></li>
+            <li><a href="2017-12-05-friends-haitian.html" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-friends"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_friends">Friends</span><div class="dynamic-width-item align-right"><span class="notification-blue notification">113</span></div></a></li>
+            <li><a href="/my/avatar" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-charactercustomizer"></span></div><span class="font-header-2 dynamic-width-item" data-i18n="sb_avatar">Avatar</span></a></li>
+            <li><a href="/users/186311650/inventory" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-inventory"></span></div><span class="font-header-2 dynamic-width-item" data-i18n="sb_inventory">Inventory</span></a></li>
+            <li><a href="/my/money.aspx" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-trade"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_trade">Trade</span></a></li>
+            <li><a href="/my/groups" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-group"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_groups">Groups</span></a></li>
+            
+            <li><a href="https://blog.roblox.com" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-blog"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_blog">Blog</span></a></li>
+            <li><a href="/shop" class="dynamic-overflow-container text-nav"><div><span class="icon-nav-shop"></span></div><span class="font-header-2 dynamic-ellipsis-item" data-i18n="sb_shop">Shop</span></a></li>
+            <li id="r2019-nav-rplus"><a href="#rplus-panel" data-rplus-panel="1" class="dynamic-overflow-container text-nav"><div><span class="r2019-rplus-navicon"></span></div><span class="font-header-2 dynamic-ellipsis-item">Control Panel</span></a></li>
+            <li class="rbx-upgrade-now"><a href="2017-08-29-obc-redeem.html" class="btn-growth-md btn-secondary-md" id="upgrade-now-button" data-i18n="sb_upgrade">Upgrade Now</a></li>
+          </ul>
+        </div>
+      </div>
+
+    <div class="container-main">
+      <div class="content" style="max-width:1010px;margin:0 auto;padding:14px 14px 36px;">
+        <div class="r2018-archive-banner">
+          <div>
+            <span class="r2018-archive-pill">Reconstructed May 16, 2018</span>
+            <strong style="margin-left:8px;">Bee Swarm Simulator — Tabby Bee Release Week</strong>
+            <span style="color:#94a3b8;margin-left:8px;">2018-05-16 13:55:44 • phamtheminh2409 • 2,213 chars</span>
+          </div>
+          <div class="r2018-banner-actions">
+            
+            <button type="button" class="r2018-mini-btn" id="btn-toggle-raw">View Raw Ctrl+A Source</button>
+            <a class="r2018-mini-btn" href="index.html">All 7 Pages</a>
+            <a class="r2018-mini-btn" href="../restored-2019.html">2019 Home</a>
+          </div>
+        </div>
+        <pre class="r2018-raw-drawer" id="raw-source-drawer">2018-05-16 13:55:44 (phamtheminh2409/Tìm kiếm &amp; google_image_queries.csv row 381, 2,213 chars)
+0 wikiepeidia: &lt;13 129 113 By Onett Play 656K+ 175K+ 15K+ About Store Leaderboards Servers Description Update 5/12: - New Bee: Tabby Bee! This limited edition bee was raised by cats. It becomes a better worker as it warms up to you. Available now in the Ticket Tent, goes off sale in 2 weeks! - Badges: Earn badges to obtain tickets and passive bonuses to help you become a more efficient honeymaker! - Bug fixes - Hold the mouse down to auto-click - A new 500 Ticket pack and a double ticket chance pass in the shop Notice: You can purchase the double ticket chance pass in new servers or on the website. Older servers have a bug which doesn't allow you to purchase it in game. Bug notice: Tabby Love's max stacks was accidentally set to 500 instead of 1000. This will be fixed in the upcoming update. --- Follow @OnettDev on Twitter for updates Report bugs to BeeSwarmBugReport For problems with save files &amp; purchases, contact BeeSwarmSupport --- Join &quot;Bee Swarm Simulator Club&quot; to use the Honey Dispenser! https://www.roblox.com/My/Groups.aspx?gid=3982592 Playing 9,986 Visits 70M+ Created 3/23/2018 Updated 5/13/2018 Max Players 5 Genre All Genres Allowed Gear Report Abuse VIP Servers Refresh Create VIP Server Play this game with friends and other people you invite. See all your VIP servers in the Servers tab. Game Badges 1 Million Honey You've achieved the rank of Honey Cadet! Rarity 5.6% (Extreme) Won Yesterday 13988 Won Ever 235470 10 Million Honey You've achieved the rank of Honey Hotshot! Rarity 0.9% (Impossible) Won Yesterday 2218 Won Ever 41408 100 Million Honey You've achieved the rank of Honey Ace! Rarity 0.1% (Impossible) Won Yesterday 133 Won Ever 1311 See More Recommended Games Survive The Disasters 614 Playing Super Hero Life II 274 Playing ROBLOX Library 2018 4 Playing 💕Adopt Me! 💕 3,602 Playing [🎉100k FAVORITES!] Military Warfare Tyc 93 Playing [CODE] Pokemon Fighters EX 708 Playing Attack On Titan: Downfall [PUBLIC TEST B 400 Playing About Us Jobs Blog Parents Help Terms Privacy English ©2018 Roblox Corporation... Chat &amp; Party</pre>
+
+        
+      <div class="game-detail-card">
+        <div class="game-hero-frame">
+          <img src="../assets/thumbs/reconstructed/hero-bee-swarm.png" alt="Bee Swarm Simulator">
+          <span class="game-hero-badge">May 16, 2018 Snapshot • 70M+ Visits</span>
+        </div>
+        <div class="game-cta-col">
+          <div class="game-title-block">
+            <h1>Bee Swarm Simulator</h1>
+            <div class="game-creator-line">By <a href="/users/onett">Onett</a></div>
+          </div>
+          <div>
+            <button type="button" class="btn-play-2018" data-launch-game>Play</button>
+            <div class="game-social-row">
+              <div class="game-fav-box" title="Favorites">
+                <span class="game-fav-star">&#9733;</span>
+                <span class="game-fav-count">656K+</span>
+              </div>
+              <div class="game-vote-box">
+                <div class="game-vote-counts"><span>&#9650; 175K+</span><span>15K+ &#9660;</span></div>
+                <div class="game-vote-bar"><div class="game-vote-fill" style="width:92.1%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rbx-tabs-2018">
+        <button type="button" class="rbx-tab-2018 active" data-panel="about">About</button>
+        <button type="button" class="rbx-tab-2018" data-panel="store">Store</button>
+        <button type="button" class="rbx-tab-2018" data-panel="leaderboards">Leaderboards</button>
+        <button type="button" class="rbx-tab-2018" data-panel="servers">Servers</button>
+      </div>
+
+      <div data-tab-panel="about">
+        <div class="rbx-section-card">
+          <h3>Description</h3>
+          <pre class="game-desc-pre">Update 5/12:
+- New Bee: Tabby Bee! This limited edition bee was raised by cats. It becomes a better worker as it warms up to you. Available now in the Ticket Tent, goes off sale in 2 weeks!
+- Badges: Earn badges to obtain tickets and passive bonuses to help you become a more efficient honeymaker!
+- Bug fixes
+- Hold the mouse down to auto-click
+- A new 500 Ticket pack and a double ticket chance pass in the shop
+
+Notice: You can purchase the double ticket chance pass in new servers or on the website. Older servers have a bug which doesn't allow you to purchase it in game.
+
+Bug notice: Tabby Love's max stacks was accidentally set to 500 instead of 1000. This will be fixed in the upcoming update.
+
+---
+Follow @OnettDev on Twitter for updates
+Report bugs to BeeSwarmBugReport
+For problems with save files &amp; purchases, contact BeeSwarmSupport
+---
+Join "Bee Swarm Simulator Club" to use the Honey Dispenser!
+https://www.roblox.com/My/Groups.aspx?gid=3982592</pre>
+          <div class="game-stats-strip">
+            <div><div class="game-stat-label">Playing</div><div class="game-stat-val">9,986</div></div>
+            <div><div class="game-stat-label">Visits</div><div class="game-stat-val">70M+</div></div>
+            <div><div class="game-stat-label">Created</div><div class="game-stat-val">3/23/2018</div></div>
+            <div><div class="game-stat-label">Updated</div><div class="game-stat-val">5/13/2018</div></div>
+            <div><div class="game-stat-label">Max Players</div><div class="game-stat-val">5</div></div>
+            <div><div class="game-stat-label">Genre</div><div class="game-stat-val">All Genres</div></div>
+          </div>
+          <div class="game-report-row">
+            <span style="margin-right:auto;color:#757575;">Allowed Gear: None</span>
+            <a href="#report">Report Abuse</a>
+          </div>
+        </div>
+
+        <div class="rbx-section-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <h3 style="margin:0;">VIP Servers</h3>
+            <button type="button" class="btn-secondary-xs" style="padding:5px 12px;" data-launch-game>Create VIP Server</button>
+          </div>
+          <p style="margin:0;color:#757575;font-size:13.5px;">Play this game with friends and other people you invite. See all your VIP servers in the Servers tab.</p>
+        </div>
+
+        <div class="rbx-section-card">
+          <h3>Game Badges</h3>
+          <div class="badge-list-2018">
+            <div class="badge-row-2018">
+              <img src="../assets/thumbs/reconstructed/badge-honey-1m.png" alt="1 Million Honey" style="width:68px;height:68px;border-radius:50%;object-fit:cover;box-shadow:0 2px 6px rgba(0,0,0,0.22);">
+              <div>
+                <div style="font-size:16px;font-weight:700;">1 Million Honey</div>
+                <div style="font-size:13.5px;color:#757575;">You've achieved the rank of Honey Cadet!</div>
+              </div>
+              <div class="badge-meta-grid">
+                <div><div class="m-lbl">Rarity</div><div class="m-val">5.6% (Extreme)</div></div>
+                <div><div class="m-lbl">Won Yesterday</div><div class="m-val">13,988</div></div>
+                <div><div class="m-lbl">Won Ever</div><div class="m-val">235,470</div></div>
+              </div>
+            </div>
+            <div class="badge-row-2018">
+              <img src="../assets/thumbs/reconstructed/badge-honey-10m.png" alt="10 Million Honey" style="width:68px;height:68px;border-radius:50%;object-fit:cover;box-shadow:0 2px 6px rgba(0,0,0,0.22);">
+              <div>
+                <div style="font-size:16px;font-weight:700;">10 Million Honey</div>
+                <div style="font-size:13.5px;color:#757575;">You've achieved the rank of Honey Hotshot!</div>
+              </div>
+              <div class="badge-meta-grid">
+                <div><div class="m-lbl">Rarity</div><div class="m-val">0.9% (Impossible)</div></div>
+                <div><div class="m-lbl">Won Yesterday</div><div class="m-val">2,218</div></div>
+                <div><div class="m-lbl">Won Ever</div><div class="m-val">41,408</div></div>
+              </div>
+            </div>
+            <div class="badge-row-2018">
+              <img src="../assets/thumbs/reconstructed/badge-honey-100m.png" alt="100 Million Honey" style="width:68px;height:68px;border-radius:50%;object-fit:cover;box-shadow:0 2px 6px rgba(0,0,0,0.22);">
+              <div>
+                <div style="font-size:16px;font-weight:700;">100 Million Honey</div>
+                <div style="font-size:13.5px;color:#757575;">You've achieved the rank of Honey Ace!</div>
+              </div>
+              <div class="badge-meta-grid">
+                <div><div class="m-lbl">Rarity</div><div class="m-val">0.1% (Impossible)</div></div>
+                <div><div class="m-lbl">Won Yesterday</div><div class="m-val">133</div></div>
+                <div><div class="m-lbl">Won Ever</div><div class="m-val">1,311</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rbx-section-card">
+          <h3>Recommended Games (May 16, 2018)</h3>
+          <div class="rec-games-grid">
+            
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="../assets/thumbs/reconstructed/icon-survive-disasters.png" alt="Survive The Disasters"></div>
+                <div class="rec-game-title" title="Survive The Disasters">Survive The Disasters</div>
+                <div class="rec-game-playing">614 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="../assets/thumbs/reconstructed/icon-super-hero-life-2.png" alt="Super Hero Life II"></div>
+                <div class="rec-game-title" title="Super Hero Life II">Super Hero Life II</div>
+                <div class="rec-game-playing">274 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMTUwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNlODVhYWQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNiMDMyNzkiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8cGF0dGVybiBpZD0ic3QiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjExIi8+PC9wYXR0ZXJuPgogICAgPC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjE1MCIgaGVpZ2h0PSIxNTAiIGZpbGw9InVybCgjYmcpIi8+CiAgICA8cmVjdCB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgZmlsbD0idXJsKCNzdCkiLz4KICAgIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMzAiIHJ4PSI4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAuMTgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMjIiLz4KICAgIDxyZWN0IHg9IjUzIiB5PSIxOCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjIyIi8+CiAgICA8dGV4dCB4PSI3NSIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+MjAxODwvdGV4dD4KICAgIDx0ZXh0IHg9Ijc1IiB5PSI3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZiI+Uk9CTE9YIExpYnJhcnk8L3RleHQ+PHRleHQgeD0iNzUiIHk9IjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZmZmIj4yMDE4PC90ZXh0PgogIDwvc3ZnPg==" alt="ROBLOX Library 2018"></div>
+                <div class="rec-game-title" title="ROBLOX Library 2018">ROBLOX Library 2018</div>
+                <div class="rec-game-playing">4 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="../assets/thumbs/reconstructed/icon-adopt-me.png" alt="💕Adopt Me! 💕"></div>
+                <div class="rec-game-title" title="💕Adopt Me! 💕">💕Adopt Me! 💕</div>
+                <div class="rec-game-playing">3,602 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="../assets/thumbs/reconstructed/icon-military-warfare.png" alt="[🎉100k FAVORITES!] Military Warfare Tyc"></div>
+                <div class="rec-game-title" title="[🎉100k FAVORITES!] Military Warfare Tyc">[🎉100k FAVORITES!] Military Warfare Tyc</div>
+                <div class="rec-game-playing">93 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMTUwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmNjg4MDIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNjNDYyMDAiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8cGF0dGVybiBpZD0ic3QiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjExIi8+PC9wYXR0ZXJuPgogICAgPC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjE1MCIgaGVpZ2h0PSIxNTAiIGZpbGw9InVybCgjYmcpIi8+CiAgICA8cmVjdCB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgZmlsbD0idXJsKCNzdCkiLz4KICAgIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMzAiIHJ4PSI4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAuMTgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMjIiLz4KICAgIDxyZWN0IHg9IjUzIiB5PSIxOCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjIyIi8+CiAgICA8dGV4dCB4PSI3NSIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+MjAxODwvdGV4dD4KICAgIDx0ZXh0IHg9Ijc1IiB5PSI3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZiI+W0NPREVdIFBva2Vtb248L3RleHQ+PHRleHQgeD0iNzUiIHk9IjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZmZmIj5GaWdodGVycyBFWDwvdGV4dD4KICA8L3N2Zz4=" alt="[CODE] Pokemon Fighters EX"></div>
+                <div class="rec-game-title" title="[CODE] Pokemon Fighters EX">[CODE] Pokemon Fighters EX</div>
+                <div class="rec-game-playing">708 Playing</div>
+              </div>
+              <div class="rec-game-card">
+                <div class="rec-game-thumb"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgMTUwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCI+CiAgICA8ZGVmcz4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNhMzU5ZmYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM2ZTJjYzQiLz48L2xpbmVhckdyYWRpZW50PgogICAgICA8cGF0dGVybiBpZD0ic3QiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjExIi8+PC9wYXR0ZXJuPgogICAgPC9kZWZzPgogICAgPHJlY3Qgd2lkdGg9IjE1MCIgaGVpZ2h0PSIxNTAiIGZpbGw9InVybCgjYmcpIi8+CiAgICA8cmVjdCB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgZmlsbD0idXJsKCNzdCkiLz4KICAgIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMzAiIHJ4PSI4IiBmaWxsPSIjMDAwIiBmaWxsLW9wYWNpdHk9IjAuMTgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMjIiLz4KICAgIDxyZWN0IHg9IjUzIiB5PSIxOCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjE2IiByeD0iOCIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIwLjIyIi8+CiAgICA8dGV4dCB4PSI3NSIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+MjAxODwvdGV4dD4KICAgIDx0ZXh0IHg9Ijc1IiB5PSI2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZiI+QXR0YWNrIE9uPC90ZXh0Pjx0ZXh0IHg9Ijc1IiB5PSI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZiI+VGl0YW46IERvd25mYWxsPC90ZXh0Pjx0ZXh0IHg9Ijc1IiB5PSIxMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmYiPltQVUJMSUMgVEVTVCBCPC90ZXh0PgogIDwvc3ZnPg==" alt="Attack On Titan: Downfall [PUBLIC TEST B"></div>
+                <div class="rec-game-title" title="Attack On Titan: Downfall [PUBLIC TEST B">Attack On Titan: Downfall [PUBLIC TEST B</div>
+                <div class="rec-game-playing">400 Playing</div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <div data-tab-panel="store" style="display:none;" class="rbx-section-card">
+        <h3>Store (Mentioned in May 12, 2018 Update)</h3>
+        <p class="game-desc-pre">- 500 Ticket Pack (added May 12, 2018)
+- Double Ticket Chance Game Pass ("Notice: You can purchase the double ticket chance pass in new servers or on the website.")</p>
+      </div>
+      <div data-tab-panel="leaderboards" style="display:none;" class="rbx-section-card">
+        <h3>Leaderboards</h3>
+        <p style="color:#757575;">Classic 2018 Roblox Leaderboards tab (removed by Roblox later in 2018). Not captured in the Ctrl+A paste.</p>
+      </div>
+      <div data-tab-panel="servers" style="display:none;" class="rbx-section-card">
+        <h3>Servers (9,986 Playing • Max Players: 5)</h3>
+        <p style="color:#757575;">VIP Servers and live server list were collapsed when the May 16, 2018 Ctrl+A snapshot was copied.</p>
+      </div>
+    
+      </div>
+    </div>
+
+    <footer class="container-footer">
+      <div class="footer">
+        <ul class="row footer-links">
+          <li class="col-4 col-xs-1 footer-link"><a href="#about" class="text-footer-nav">About Us</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#jobs" class="text-footer-nav">Jobs</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#blog" class="text-footer-nav">Blog</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#parents" class="text-footer-nav">Parents</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#help" class="text-footer-nav">Help</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#terms" class="text-footer-nav">Terms</a></li>
+          <li class="col-4 col-xs-1 footer-link"><a href="#privacy" class="text-footer-nav">Privacy</a></li>
+        </ul>
+        <p class="text-footer footer-note">©2018 Roblox Corporation. Roblox, the Roblox logo, Robux, Bloxy, and Powering Imagination are among our registered and unregistered trademarks in the U.S. and other countries.</p>
+      </div>
+    </footer>
+  </div>
+
+  
+      <div id="chat-container" class="chat chat-container collapsed">
+        <div id="chat-main" class="chat-main">
+          <div id="chat-header" class="chat-windows-header chat-header">
+            <div class="chat-header-label"><span class="font-caption-header chat-header-title">Chat &amp; Party</span></div>
+          </div>
+          <div id="chat-body" class="chat-body" style="padding:16px;text-align:center;color:#757575;">
+            Chat &amp; Party bar was collapsed in the May 16, 2018 Ctrl+A capture. Check the <strong>July 9, 2017</strong> or <strong>Dec 5, 2017</strong> pages for full open Chat &amp; Party rosters!
+          </div>
+        </div>
+      </div>
+
+  <!-- Classic 2017-2018 Roblox Player Launch Modal -->
+  <div class="r2018-modal-backdrop" id="r2018-launch-modal">
+    <div class="r2018-modal-box">
+      <img src="../assets/img/6304dfebadecbb3b338a79a6a528936c.svg" alt="Roblox" style="width:86px;height:86px;margin-bottom:12px;">
+      <h3 style="margin:0 0 8px;font-weight:700;">Starting Roblox...</h3>
+      <p style="font-size:14px;color:#757575;margin:0 0 18px;">You're moments away from getting into the game! (Offline May 16, 2018 archival snapshot reconstructed from Google Search history.)</p>
+      <button type="button" class="btn-play-2018" style="height:40px;font-size:15px;" id="btn-close-launch">OK</button>
+    </div>
+  </div>
+
+  <script src="../assets/js/restored-2019.js"></script>
+  <script>
+    (function(){
+      var rawBtn = document.getElementById("btn-toggle-raw");
+      var rawBox = document.getElementById("raw-source-drawer");
+      if (rawBtn && rawBox) {
+        rawBtn.addEventListener("click", function(){
+          var open = rawBox.classList.toggle("open");
+          rawBtn.classList.toggle("active", open);
+          rawBtn.textContent = open ? "Hide Raw Ctrl+A Source" : "View Raw Ctrl+A Source";
+        });
+      }
+      var modal = document.getElementById("r2018-launch-modal");
+      document.querySelectorAll("[data-launch-game]").forEach(function(btn){
+        btn.addEventListener("click", function(){ if (modal) modal.classList.add("open"); });
+      });
+      var closeBtn = document.getElementById("btn-close-launch");
+      if (closeBtn && modal) {
+        closeBtn.addEventListener("click", function(){ modal.classList.remove("open"); });
+        modal.addEventListener("click", function(e){ if (e.target === modal) modal.classList.remove("open"); });
+      }
+      document.querySelectorAll(".rbx-tab-2018").forEach(function(tab){
+        tab.addEventListener("click", function(){
+          var target = tab.getAttribute("data-panel");
+          document.querySelectorAll(".rbx-tab-2018").forEach(function(t){ t.classList.toggle("active", t === tab); });
+          document.querySelectorAll("[data-tab-panel]").forEach(function(p){
+            p.style.display = p.getAttribute("data-tab-panel") === target ? "" : "none";
+          });
+        });
+      });
+    })();
+  </script>
+  
+</body>
+</html>
