@@ -28,15 +28,19 @@ const OUTPUT_DUMP_JSON = path.join(ROOT, "archive-dump.json");
 const OUTPUT_DUMP_MD = path.join(ROOT, "ARCHIVE-DUMP.md");
 const RECOVERY_MANIFEST = path.join(ROOT, "assets", "recovery-manifest.json");
 const RECON_MANIFEST = path.join(ROOT, "assets", "thumbs", "reconstructed", "manifest.json");
+const DEEP_FORENSICS = path.join(ROOT, "assets", "deep-forensics-2017-2019.json");
 
 async function loadRecoveryManifest() {
-  let base = { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [], reconGameIcons: {} };
+  let base = { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [], reconGameIcons: {}, deepForensics: null };
   try {
     base = { ...base, ...JSON.parse(await fs.readFile(RECOVERY_MANIFEST, "utf8")) };
   } catch {}
   try {
     const rm = JSON.parse(await fs.readFile(RECON_MANIFEST, "utf8"));
     base.reconGameIcons = rm.gameIcons || {};
+  } catch {}
+  try {
+    base.deepForensics = JSON.parse(await fs.readFile(DEEP_FORENSICS, "utf8"));
   } catch {}
   return base;
 }
@@ -755,6 +759,12 @@ function buildForensicDump(rawHtml, $, manifest) {
       uniqueHomeGames: uniqueGames.size,
       hiddenPlaceIdsFound: hiddenPlaceIds.length,
       environmentUrlsCount: Object.keys(environmentUrls).length,
+      deepForensicsRobloxEntries: manifest.deepForensics?.sourcesScanned?.totalRobloxActivityEntries || 0,
+      deepForensicsPlacesFound: manifest.deepForensics?.discoveredPlaces?.length || 0,
+      deepForensicsLibrariesFound: manifest.deepForensics?.discoveredLibraryAssets?.length || 0,
+      deepForensicsGroupsFound: manifest.deepForensics?.discoveredGroups?.length || 0,
+      deepForensicsPersistentFriends: manifest.deepForensics?.crossEraFriends?.persistent2017To2019Count || 0,
+      deepForensicsAudioFiles: manifest.deepForensics?.robloxAudioArchive?.totalFiles || 0,
     },
     friendsList,
     allDiscoveredUsers: [...usersMap.values()].sort((a, b) => a.username.localeCompare(b.username)),
@@ -773,6 +783,7 @@ function buildForensicDump(rawHtml, $, manifest) {
       hijackedNavRestored: "Top navbar 'Robux' (a.buy-robux) had been overwritten to 'Trade' (/my/money.aspx#/#TradeItems_tab)",
     },
     environmentUrls,
+    deepForensics: manifest.deepForensics || null,
   };
 
   return { dump, uidToName };
@@ -861,6 +872,120 @@ function renderMarkdownDump(dump) {
     lines.push(`| \`${k}\` | ${v} |`);
   }
   lines.push("");
+
+  const df = dump.deepForensics;
+  if (df) {
+    lines.push(`## 7. Account Evolution Timeline (2015–2019 Cross-Source Forensics)`);
+    lines.push("");
+    lines.push(`> Excavated from **${df.sourcesScanned.myActivityFilesScanned}** Google \`MyActivity.html\` files across 4 accounts (${df.sourcesScanned.googleActivityAccounts.join(", ")}) totaling **${df.sourcesScanned.totalRobloxActivityEntries.toLocaleString()}** Roblox activity entries and **${df.sourcesScanned.uniqueRobloxUrlsFound}** unique \`roblox.com\` URLs.`);
+    lines.push("");
+    lines.push("| Timestamp | Source | Age | Msgs | Friend Req | Milestone |");
+    lines.push("|---|---|---|---|---|---|");
+    for (const ev of df.accountEvolution) {
+      lines.push(`| ${ev.date} | \`${ev.account}\` | ${ev.ageBracket || "—"} | ${ev.messages ?? "—"} | ${ev.friendRequests ?? "—"} | ${ev.event.replaceAll("|", "\\|")} |`);
+    }
+    lines.push("");
+
+    lines.push(`## 8. Cross-Era Friends (July 2017 ↔ March 2019)`);
+    lines.push("");
+    lines.push(`- **July 9, 2017 Chat & Party Roster**: \`${df.crossEraFriends.july2017TotalInChatRoster}\` friends (\`${df.crossEraFriends.july2017InGameCount}\` In Game, \`${df.crossEraFriends.july2017OnlineCount}\` Online, \`${df.crossEraFriends.july2017OfflineCount}\` Offline)`);
+    lines.push(`- **Dec 5, 2017 Following List**: \`${df.crossEraFriends.dec2017FollowingCount}\` accounts (${df.crossEraFriends.dec2017Following.join(", ")})`);
+    lines.push(`- **Persistent Friends (present in BOTH July 2017 & March 2019 — ${df.crossEraFriends.persistent2017To2019Count} users)**:`);
+    lines.push("");
+    lines.push("| Username | July 9, 2017 Live Status | Still in March 2019 Snapshot |");
+    lines.push("|---|---|---|");
+    for (const p of df.crossEraFriends.persistent2017To2019) {
+      lines.push(`| ${p.username} | ${p.jul2017Status} | Yes |`);
+    }
+    lines.push("");
+
+    lines.push(`## 9. All ${df.discoveredPlaces.length} Place IDs Found Across Google Activity (2015–2026)`);
+    lines.push("");
+    lines.push("| Place ID | Slug | Date | Account | URL |");
+    lines.push("|---|---|---|---|---|");
+    for (const p of df.discoveredPlaces) {
+      lines.push(`| \`${p.placeId}\` | ${p.slug || "—"} | ${p.date || "—"} | \`${p.account}\` | ${p.url} |`);
+    }
+    lines.push("");
+
+    lines.push(`## 10. All ${df.discoveredLibraryAssets.length} Library Assets, ${df.discoveredGroups.length} Groups, ${df.discoveredVisitedUsers.length} Visited Profiles, GamePasses & Extensions`);
+    lines.push("");
+    lines.push("### Library Assets & Catalog");
+    lines.push("");
+    lines.push("| Asset ID | Type | Slug | Date | URL |");
+    lines.push("|---|---|---|---|---|");
+    for (const a of df.discoveredLibraryAssets) {
+      lines.push(`| \`${a.assetId}\` | Library | ${a.slug || "—"} | ${a.date || "—"} | ${a.url} |`);
+    }
+    for (const c of df.discoveredCatalogItems) {
+      lines.push(`| \`${c.assetId}\` | Catalog | ${c.slug || "—"} | ${c.date || "—"} | ${c.url} |`);
+    }
+    for (const gp of df.discoveredGamePasses) {
+      lines.push(`| \`${gp.gamePassId}\` | GamePass | ${gp.slug || "—"} | ${gp.date || "—"} | ${gp.url} |`);
+    }
+    lines.push("");
+
+    lines.push("### Groups & Visited User Profiles");
+    lines.push("");
+    lines.push("| Type | ID | Name / Slug | Date | URL |");
+    lines.push("|---|---|---|---|---|");
+    for (const g of df.discoveredGroups) {
+      lines.push(`| Group | \`${g.groupId}\` | ${g.slug || "—"} | ${g.date || "—"} | ${g.url} |`);
+    }
+    for (const u of df.discoveredVisitedUsers) {
+      lines.push(`| User | \`${u.userId}\` | ${u.username || "—"} | ${u.date || "—"} | ${u.url} |`);
+    }
+    lines.push("");
+
+    lines.push("### Chrome Web Store Roblox Extensions Found in Search History");
+    lines.push("");
+    for (const ext of df.discoveredChromeExtensions) {
+      lines.push(`- \`${ext.extensionId}\` — **${ext.slug}** (${ext.date || "unknown date"}, \`${ext.account}\`)`);
+    }
+    lines.push("");
+
+    lines.push("## 11. Yearly Roblox Activity Distribution (2015–2026) & Top 25 Clean Searches");
+    lines.push("");
+    const redSum = df.redactionSummary;
+    lines.push(
+      `> Full exact-to-the-second chronological log of all **${df.strictTimelineCount || 0}** Roblox entries (\`${df.timelineSpan || "2015-10-20 to 2026-05-05"}\`) is archived in \`assets/roblox-timeline-full.json\` and browsable interactively in \`archive.html\` (**Full History Log** tab).` +
+        (redSum
+          ? ` **${redSum.timelineEntriesRedacted}** free Robux, Roblox exploit/hack, and third-party Robux shop entries have been redacted for moderation & anti-spam compliance.`
+          : "")
+    );
+    lines.push("");
+    lines.push("| Year | Roblox Activity Entries |");
+    lines.push("|---|---|");
+    for (const [yr, cnt] of Object.entries(df.activityByYear)) {
+      lines.push(`| ${yr} | ${cnt} |`);
+    }
+    lines.push("");
+    lines.push("| # | Query | Count |");
+    lines.push("|---|---|---|");
+    df.topRobloxSearchQueries.forEach((q, i) => {
+      lines.push(`| ${i + 1} | ${q.query.replaceAll("|", "\\|")} | ${q.count} |`);
+    });
+    lines.push("");
+
+    lines.push(`## 12. Roblox Audio Archive Inventory (\`webarchive/arcive music/ROblox\` — ${df.robloxAudioArchive.totalFiles} files, ${(df.robloxAudioArchive.totalBytes / 1024 / 1024).toFixed(1)} MB)`);
+    lines.push("");
+    const audSum = df.robloxAudioArchive.summary;
+    if (audSum) {
+      lines.push(
+        `> **Asset ID Breakdown (from \`Description.html\` + 7 Roblox library / \`robloxsong.com\` screenshots):** \`${audSum.publicIds}\` verified public Roblox Audio IDs · \`${audSum.bypassedAudios}\` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · \`${audSum.pre2022Unrecorded}\` pre-2022 archives with unrecorded IDs · \`${audSum.screenshots}\` reference screenshots · \`${audSum.metadataFiles}\` upload draft HTML.`
+      );
+      lines.push("");
+    }
+    lines.push("| File | Roblox Asset ID / Status | Track / Notes | Type | Size (KB) |");
+    lines.push("|---|---|---|---|---|");
+    for (const f of df.robloxAudioArchive.files) {
+      const idCell = f.status === "public-id" ? `\`${f.assetId}\`` : (f.assetId || "Bypassed audio (ID redacted)").replaceAll("|", "\\|");
+      const notesCell = (f.notes || "—").replaceAll("|", "\\|");
+      lines.push(`| ${f.name.replaceAll("|", "\\|")} | ${idCell} | ${notesCell} | \`${f.ext}\` | ${(f.bytes / 1024).toFixed(1)} |`);
+    }
+    lines.push("");
+  }
+
   return lines.join("\n");
 }
 
@@ -1024,6 +1149,7 @@ async function extractThemesAndRestoreDom(manifest) {
           "ultimate driving: westover islands": manifest.reconGameIcons?.["ultimate-driving"],
           "adonis admin house": manifest.reconGameIcons?.["adonis-admin"],
           "car crash simulator": manifest.reconGameIcons?.["car-crash-sim"],
+          "plane roleplay": manifest.reconGameIcons?.["plane-roleplay"],
         };
         // Priority 2: Verified Place ID from ORIGINAL.html (Bubble Gum Simulator = 2512643572) or verified classic game icon
         if (titleLow === "bubble gum simulator" && manifest.placeIcons?.["2512643572"]) {

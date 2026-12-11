@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:52:34.816Z",
+  "generatedAt": "2026-12-11T02:27:33.285Z",
   "snapshotMeta": {
     "sourceFile": "ORIGINAL.html",
     "bytes": 520916,
@@ -36,7 +36,13 @@
     "totalGameCards": 24,
     "uniqueHomeGames": 21,
     "hiddenPlaceIdsFound": 7,
-    "environmentUrlsCount": 47
+    "environmentUrlsCount": 47,
+    "deepForensicsRobloxEntries": 1724,
+    "deepForensicsPlacesFound": 13,
+    "deepForensicsLibrariesFound": 19,
+    "deepForensicsGroupsFound": 10,
+    "deepForensicsPersistentFriends": 20,
+    "deepForensicsAudioFiles": 49
   },
   "friendsList": [
     {
@@ -1959,5 +1965,1318 @@
     "websiteUrl": "https://www.roblox.com",
     "windowsStoreLink": "https://www.microsoft.com/en-us/store/games/roblox/9nblgggzm6wm",
     "xboxStoreLink": "https://www.microsoft.com/en-us/p/roblox/bq1tn1t79v9k"
+  },
+  "deepForensics": {
+    "excavatedAt": "2026-12-11",
+    "sourcesScanned": {
+      "googleActivityAccounts": [
+        "Account #1",
+        "Account #2",
+        "Account #3",
+        "Account #4"
+      ],
+      "myActivityFilesScanned": 28,
+      "totalRobloxActivityEntries": 1724,
+      "uniqueRobloxUrlsFound": 179,
+      "audioArchiveFolder": "webarchive/arcive music/ROblox"
+    },
+    "activityBySource": {
+      "Account #1/Image Search/MyActivity.html": 3,
+      "Account #1/Search/MyActivity.html": 31,
+      "Account #1/YouTube/MyActivity.html": 16,
+      "Account #3/Cửa hàng Google Play/MyActivity.html": 450,
+      "Account #3/Drive/MyActivity.html": 1,
+      "Account #3/Gmail/MyActivity.html": 2,
+      "Account #3/Google Analytics/MyActivity.html": 46,
+      "Account #3/Quảng cáo/MyActivity.html": 46,
+      "Account #3/Trợ lý/MyActivity.html": 1,
+      "Account #3/Tìm kiếm/MyActivity.html": 27,
+      "Account #3/Tìm kiếm hình ảnh/MyActivity.html": 1,
+      "Account #3/Tìm kiếm video/MyActivity.html": 1,
+      "Account #2/Tìm kiếm/MyActivity.html": 956,
+      "Account #2/Tìm kiếm hình ảnh/MyActivity.html": 112,
+      "Account #2/Tìm kiếm video/MyActivity.html": 30,
+      "Account #2/YouTube/MyActivity.html": 1
+    },
+    "activityByYear": {
+      "2015": 8,
+      "2016": 12,
+      "2017": 227,
+      "2018": 311,
+      "2019": 109,
+      "2020": 229,
+      "2021": 71,
+      "2022": 7,
+      "2023": 11,
+      "2025": 393,
+      "2026": 41
+    },
+    "accountEvolution": [
+      {
+        "date": "2015-10-20 20:16:12",
+        "account": "Account #1",
+        "ageBracket": "Origin",
+        "robux": null,
+        "messages": null,
+        "friendRequests": null,
+        "event": "FIRST ROBLOX ACTIVITY EVER RECORDED: Visited Sinking Ship Simulator v0.7.1 (Place 69118166); installed RobloxPlayerLauncher.exe on 2015-10-23",
+        "pageLink": null
+      },
+      {
+        "date": "2017-06-23 15:40:51",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": null,
+        "friendRequests": null,
+        "event": "Inspect Element on web.roblox.com mixed with Windows 10 CMD (Version 10.0.14393)",
+        "pageLink": null
+      },
+      {
+        "date": "2017-07-09 17:36:22",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": 119,
+        "friendRequests": 2,
+        "event": "Promo Codes ('66555667676') + Forum era + Full open Chat & Party (182 friends: 11 In Game, 6 Online, 165 Offline)",
+        "pageLink": "restored-pages/2017-07-09-promocodes.html"
+      },
+      {
+        "date": "2017-07-10 09:15:23",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": 119,
+        "friendRequests": 2,
+        "event": "SFS Flight Simulator v2.7.9 (<meta> Inspect Element paste) + OBC Lifetime paste (10:55:53)",
+        "pageLink": "restored-pages/2017-07-10-sfs-flight-simulator.html"
+      },
+      {
+        "date": "2017-07-12 05:13:46",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": null,
+        "friendRequests": null,
+        "event": "Referred to PlaceId 896672895 via web.roblox.com GamesSeeAll",
+        "pageLink": null
+      },
+      {
+        "date": "2017-08-29 16:45:53",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": null,
+        "friendRequests": null,
+        "event": "Outrageous Builders Club Annually ($129.95, Renews 8/29/2018) — Roblox+ 'Control Panel' + 'Forum' both active",
+        "pageLink": "restored-pages/2017-08-29-obc-redeem.html"
+      },
+      {
+        "date": "2017-12-05 17:56:31",
+        "account": "Account #1",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": 123,
+        "friendRequests": 67,
+        "event": "Friends / Following page accidentally translated to Haitian Creole (18 Following + 14 Dec 2017 chats)",
+        "pageLink": "restored-pages/2017-12-05-friends-haitian.html"
+      },
+      {
+        "date": "2018-05-16 13:55:44",
+        "account": "Account #2",
+        "ageBracket": "<13",
+        "robux": "0",
+        "messages": 129,
+        "friendRequests": 113,
+        "event": "Bee Swarm Simulator (Tabby Bee release week: 9,986 Playing, 70M+ Visits, 3 Honey Badges, Adopt Me at 3,602 playing)",
+        "pageLink": "restored-pages/2018-05-16-bee-swarm-simulator.html"
+      },
+      {
+        "date": "2018-07-03 15:45:54",
+        "account": "Account #2",
+        "ageBracket": "Logged Out",
+        "robux": null,
+        "messages": null,
+        "friendRequests": null,
+        "event": "Mining Simulator bilingual EN/VI Chrome-Translate capture (22,151 Playing, 179M+ Visits, 1M+ Favorites)",
+        "pageLink": "restored-pages/2018-07-03-mining-simulator.html"
+      },
+      {
+        "date": "2019-03-29 (approx)",
+        "account": "ORIGINAL.html",
+        "ageBracket": "13+",
+        "robux": "0",
+        "messages": 140,
+        "friendRequests": 266,
+        "event": "Full 2019 Roblox Home DOM snapshot (200 Friends, 30 Chats, 24 Game Cards, 3 hidden Roblox+ themes)",
+        "pageLink": "restored-2019.html"
+      }
+    ],
+    "reconstructedPages": [
+      {
+        "slug": "2017-07-09-promocodes",
+        "date": "2017-07-09 17:36:22",
+        "title": "2017 Promo Codes ('66555667676') + 182 July 2017 Friends",
+        "chars": 4231,
+        "path": "restored-pages/2017-07-09-promocodes.html"
+      },
+      {
+        "slug": "2017-07-10-sfs-flight-simulator",
+        "date": "2017-07-10 09:15:23",
+        "title": "SFS Flight Simulator v2.7.9",
+        "chars": 1202,
+        "path": "restored-pages/2017-07-10-sfs-flight-simulator.html"
+      },
+      {
+        "slug": "2017-08-29-obc-redeem",
+        "date": "2017-08-29 16:45:53",
+        "title": "OBC Redeem Credit ($129.95) + Lifetime + DOSarrest 502",
+        "chars": 719,
+        "path": "restored-pages/2017-08-29-obc-redeem.html"
+      },
+      {
+        "slug": "2017-12-05-friends-haitian",
+        "date": "2017-12-05 17:56:31",
+        "title": "Friends / Following Page (Haitian Creole)",
+        "chars": 1600,
+        "path": "restored-pages/2017-12-05-friends-haitian.html"
+      },
+      {
+        "slug": "2018-05-16-bee-swarm-simulator",
+        "date": "2018-05-16 13:55:44",
+        "title": "Bee Swarm Simulator — Tabby Bee Release Week",
+        "chars": 2213,
+        "path": "restored-pages/2018-05-16-bee-swarm-simulator.html"
+      },
+      {
+        "slug": "2018-07-03-mining-simulator",
+        "date": "2018-07-03 15:45:54",
+        "title": "Mining Simulator (Logged-Out Bilingual EN/VI)",
+        "chars": 2862,
+        "path": "restored-pages/2018-07-03-mining-simulator.html"
+      }
+    ],
+    "discoveredPlaces": [
+      {
+        "placeId": "69118166",
+        "slug": "Sinking-Ship-Simulator-v0-7-1",
+        "url": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1",
+        "account": "Account #1",
+        "date": "2015-10-29 5:40:03 PM"
+      },
+      {
+        "placeId": "71943257",
+        "slug": "Windows-XP",
+        "url": "https://www.roblox.com/games/71943257/Windows-XP",
+        "account": "Account #2",
+        "date": "2020-05-13"
+      },
+      {
+        "placeId": "702547111",
+        "slug": "Windows-Error-Simulator-v0-32",
+        "url": "https://web.roblox.com/games/702547111/Windows-Error-Simulator-v0-32",
+        "account": "Account #2",
+        "date": "2017-06-02"
+      },
+      {
+        "placeId": "896672895",
+        "slug": "",
+        "url": "https://web.roblox.com/games/refer?SortFilter=6&TimeFilter=0&GenreFilter=1&PlaceId=896672895&Position=48&PageType=GamesSeeAll&LocalTimestamp=2017-07-12T05",
+        "account": "Account #2",
+        "date": "2017-07-12"
+      },
+      {
+        "placeId": "906853714",
+        "slug": "Noot-Noot-Script-1k-VISITS",
+        "url": "https://www.roblox.com/games/906853714/Noot-Noot-Script-1k-VISITS",
+        "account": "Account #2",
+        "date": "2018-08-10"
+      },
+      {
+        "placeId": "1289600526",
+        "slug": "Plane-Roleplay",
+        "url": "https://www.roblox.com/games/1289600526/Plane-Roleplay",
+        "account": "Account #2",
+        "date": "2019-02-10"
+      },
+      {
+        "placeId": "1417427737",
+        "slug": "NEW-Mining-Simulator",
+        "url": "https://www.roblox.com/games/1417427737/NEW-Mining-Simulator",
+        "account": "Account #2",
+        "date": "2018-05-13"
+      },
+      {
+        "placeId": "1537690962",
+        "slug": "RebootBoost-Bee-Swarm-Simulator",
+        "url": "https://www.roblox.com/games/1537690962/RebootBoost-Bee-Swarm-Simulator",
+        "account": "Account #2",
+        "date": "2019-02-10"
+      },
+      {
+        "placeId": "1599679393",
+        "slug": "Rainbow-Pet-Simulator",
+        "url": "https://web.roblox.com/games/1599679393/Rainbow-Pet-Simulator",
+        "account": "Account #2",
+        "date": "2018-09-20"
+      },
+      {
+        "placeId": "1630161574",
+        "slug": "Script-Tester",
+        "url": "https://www.roblox.com/games/1630161574/Script-Tester",
+        "account": "Account #2",
+        "date": "2019-05-27"
+      },
+      {
+        "placeId": "1962086868",
+        "slug": "Tower-of-Hell",
+        "url": "https://www.roblox.com/games/1962086868/Tower-of-Hell",
+        "account": "Account #2",
+        "date": "2020-09-17"
+      },
+      {
+        "placeId": "2076502090",
+        "slug": "LUFFY-Anime-Tycoon",
+        "url": "https://www.roblox.com/games/2076502090/LUFFY-Anime-Tycoon",
+        "account": "Account #2",
+        "date": "2018-10-11"
+      },
+      {
+        "placeId": "2662100821",
+        "slug": "BOSSES-Jetpack-Simulator",
+        "url": "https://www.roblox.com/games/2662100821/BOSSES-Jetpack-Simulator",
+        "account": "Account #2",
+        "date": "2019-01-10"
+      }
+    ],
+    "discoveredLibraryAssets": [
+      {
+        "assetId": "36264256",
+        "slug": "rbxasset-sounds-Rocket-shot-wav",
+        "url": "https://www.roblox.com/library/36264256/rbxasset-sounds-Rocket-shot-wav",
+        "account": "Account #2",
+        "date": "2018-07-24"
+      },
+      {
+        "assetId": "65236969",
+        "slug": "Rick-Roll-Script",
+        "url": "https://www.roblox.com/library/65236969/Rick-Roll-Script",
+        "account": "Account #2",
+        "date": "2020-08-09"
+      },
+      {
+        "assetId": "76847237",
+        "slug": "http-www-roblox-com-asset-id-4770560",
+        "url": "https://www.roblox.com/library/76847237/http-www-roblox-com-asset-id-4770560",
+        "account": "Account #2",
+        "date": "2018-09-09"
+      },
+      {
+        "assetId": "91805142",
+        "slug": "R0BL0X",
+        "url": "https://www.roblox.com/library/91805142/R0BL0X",
+        "account": "Account #2",
+        "date": "2018-02-01"
+      },
+      {
+        "assetId": "106688334",
+        "slug": "pants-template-4",
+        "url": "https://www.roblox.com/library/106688334/pants-template-4",
+        "account": "Account #2",
+        "date": "2019-02-28"
+      },
+      {
+        "assetId": "142330578",
+        "slug": "v0-4-1-Model-to-Script-M2S",
+        "url": "https://www.roblox.com/library/142330578/v0-4-1-Model-to-Script-M2S",
+        "account": "Account #2",
+        "date": "2020-05-05"
+      },
+      {
+        "assetId": "156577681",
+        "slug": "Script-Converter-Plugin-REVAMPED-90-INSTALLS",
+        "url": "https://www.roblox.com/library/156577681/Script-Converter-Plugin-REVAMPED-90-INSTALLS",
+        "account": "Account #2",
+        "date": "2020-08-17"
+      },
+      {
+        "assetId": "162269836",
+        "slug": "Custom-mouse-icon",
+        "url": "https://www.roblox.com/library/162269836/Custom-mouse-icon",
+        "account": "Account #2",
+        "date": "2018-07-06"
+      },
+      {
+        "assetId": "188954291",
+        "slug": "Model-to-Script-converter-v4-Open-Source",
+        "url": "https://www.roblox.com/library/188954291/Model-to-Script-converter-v4-Open-Source",
+        "account": "Account #2",
+        "date": "2020-08-17"
+      },
+      {
+        "assetId": "258503824",
+        "slug": "Sprint-GamePass",
+        "url": "https://www.roblox.com/library/258503824/Sprint-GamePass",
+        "account": "Account #2",
+        "date": "2019-04-25"
+      },
+      {
+        "assetId": "264018397",
+        "slug": "S-Rank-Survivor",
+        "url": "https://www.roblox.com/library/264018397/S-Rank-Survivor",
+        "account": "Account #2",
+        "date": "2017-06-23"
+      },
+      {
+        "assetId": "442742410",
+        "slug": "Model-To-Script-Converter",
+        "url": "https://www.roblox.com/library/442742410/Model-To-Script-Converter",
+        "account": "Account #2",
+        "date": "2020-05-05"
+      },
+      {
+        "assetId": "880612615",
+        "slug": "Despacito",
+        "url": "https://web.roblox.com/library/880612615/Despacito",
+        "account": "Account #2",
+        "date": "2018-05-13"
+      },
+      {
+        "assetId": "886138900",
+        "slug": "blue-screen-of-death",
+        "url": "https://web.roblox.com/library/886138900/blue-screen-of-death",
+        "account": "Account #2",
+        "date": "2017-08-10"
+      },
+      {
+        "assetId": "896683104",
+        "slug": "FBI",
+        "url": "https://web.roblox.com/library/896683104/FBI",
+        "account": "Account #2",
+        "date": "2017-08-16"
+      },
+      {
+        "assetId": "1013085734",
+        "slug": "wikiepeidia",
+        "url": "https://web.roblox.com/library/1013085734/wikiepeidia",
+        "account": "Account #2",
+        "date": "2017-08-31"
+      },
+      {
+        "assetId": "1181190368",
+        "slug": "wikiepeidia",
+        "url": "https://www.roblox.com/library/1181190368/wikiepeidia",
+        "account": "Account #2",
+        "date": "2020-05-16"
+      },
+      {
+        "assetId": "1251855028",
+        "slug": "i-Ca-L-p-12A-T-y-m-Save-Me-Parody-LEG",
+        "url": "https://web.roblox.com/library/1251855028/i-Ca-L-p-12A-T-y-m-Save-Me-Parody-LEG",
+        "account": "Account #2",
+        "date": "2018-01-06"
+      },
+      {
+        "assetId": "1622386294",
+        "slug": "Sky-script",
+        "url": "https://www.roblox.com/library/1622386294/Sky-script",
+        "account": "Account #2",
+        "date": "2020-08-17"
+      }
+    ],
+    "discoveredCatalogItems": [],
+    "discoveredGamePasses": [
+      {
+        "gamePassId": "1734559",
+        "slug": "Sprint-Gamepass",
+        "url": "https://www.roblox.com/game-pass/1734559/Sprint-Gamepass",
+        "account": "Account #2",
+        "date": "2019-04-25"
+      },
+      {
+        "gamePassId": "3578657",
+        "slug": "VIP-Chat-Tag",
+        "url": "https://www.roblox.com/game-pass/3578657/VIP-Chat-Tag",
+        "account": "Account #2",
+        "date": "2019-02-14"
+      }
+    ],
+    "discoveredGroups": [
+      {
+        "groupId": "2",
+        "slug": "",
+        "url": "https://www.roblox.com/Groups/group.aspx?gid=2",
+        "account": "Account #2",
+        "date": "2017-08-02"
+      },
+      {
+        "groupId": "8",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=8",
+        "account": "Account #2",
+        "date": "2017-08-02"
+      },
+      {
+        "groupId": "2929571",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=2929571",
+        "account": "Account #1",
+        "date": "2017-09-04 5:55:06 PM"
+      },
+      {
+        "groupId": "3006219",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=3006219",
+        "account": "Account #2",
+        "date": "2017-07-02"
+      },
+      {
+        "groupId": "3083863",
+        "slug": "",
+        "url": "https://www.roblox.com/My/Groups.aspx?gid=3083863",
+        "account": "Account #2",
+        "date": "2017-07-10"
+      },
+      {
+        "groupId": "3190257",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=3190257",
+        "account": "Account #2",
+        "date": "2017-09-04"
+      },
+      {
+        "groupId": "3314132",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=3314132",
+        "account": "Account #2",
+        "date": "2018-07-15"
+      },
+      {
+        "groupId": "3332775",
+        "slug": "No-owner-groups-claimer",
+        "url": "https://www.roblox.com/groups/3332775/No-owner-groups-claimer",
+        "account": "Account #2",
+        "date": "2019-02-28"
+      },
+      {
+        "groupId": "3982592",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=3982592",
+        "account": "Account #2",
+        "date": "2019-01-17"
+      },
+      {
+        "groupId": "4145674",
+        "slug": "",
+        "url": "https://www.roblox.com/groups/group.aspx?gid=4145674",
+        "account": "Account #2",
+        "date": "2018-07-03"
+      }
+    ],
+    "discoveredVisitedUsers": [
+      {
+        "userId": "1",
+        "url": "https://www.roblox.com/users/1/profile",
+        "account": "Account #2",
+        "date": "2017-08-31",
+        "username": "Roblox",
+        "displayName": "Roblox"
+      },
+      {
+        "userId": "156",
+        "url": "https://web.roblox.com/users/156/profile",
+        "account": "Account #2",
+        "date": "2017-08-29",
+        "username": "builderman",
+        "displayName": "builderman"
+      },
+      {
+        "userId": "48248",
+        "url": "https://www.roblox.com/users/48248/profile",
+        "account": "Account #1",
+        "date": "2016-07-04 5:44:16 PM",
+        "username": "Download",
+        "displayName": "Download"
+      },
+      {
+        "userId": "3991272",
+        "url": "https://www.roblox.com/users/3991272/profile",
+        "account": "Account #2",
+        "date": "2018-01-18",
+        "username": "Pokediger1",
+        "displayName": "Pokediger1"
+      },
+      {
+        "userId": "61319349",
+        "url": "https://www.roblox.com/users/61319349/profile",
+        "account": "Account #2",
+        "date": "2017-08-08",
+        "username": "45229",
+        "displayName": "45229"
+      },
+      {
+        "userId": "66895609",
+        "url": "https://www.roblox.com/users/66895609/profile",
+        "account": "Account #2",
+        "date": "2018-01-09",
+        "username": "MyUsernamesThis",
+        "displayName": "Bacon"
+      },
+      {
+        "userId": "131042178",
+        "url": "https://www.roblox.com/users/131042178/profile",
+        "account": "Account #2",
+        "date": "2018-10-25",
+        "username": "7TheGreatMin8",
+        "displayName": "7TheGreatMin8"
+      },
+      {
+        "userId": "186311650",
+        "url": "https://www.roblox.com/users/186311650/profile",
+        "account": "Account #2",
+        "date": "2020-10-14",
+        "username": "wikiepeidia",
+        "displayName": "floppa"
+      },
+      {
+        "userId": "215774833",
+        "url": "https://www.roblox.com/users/215774833/inventory/",
+        "account": "Account #2",
+        "date": "2017-08-16",
+        "username": "roblox_user_215774833",
+        "displayName": "roblox_user_215774833"
+      },
+      {
+        "userId": "294693199",
+        "url": "https://www.roblox.com/users/294693199/profile",
+        "account": "Account #2",
+        "date": "2017-07-03",
+        "username": "FYUERFH8UHFUVFFG",
+        "displayName": "FYUERFH8UHFUVFFG"
+      }
+    ],
+    "discoveredChromeExtensions": [
+      {
+        "extensionId": "jfbnmfgkohlfclfnplnlenbalpppohkm",
+        "slug": "roblox+",
+        "account": "Account #2",
+        "date": "2017-08-07"
+      }
+    ],
+    "topRobloxSearchQueries": [
+      {
+        "query": "wikiepeidia",
+        "count": 22
+      },
+      {
+        "query": "roblox",
+        "count": 18
+      },
+      {
+        "query": "floppa - roblox",
+        "count": 8
+      },
+      {
+        "query": "roblox bee swarm simulator codes",
+        "count": 6
+      },
+      {
+        "query": "codes | bee swarm simulator wiki | fandom",
+        "count": 6
+      },
+      {
+        "query": "roblox shirt template",
+        "count": 6
+      },
+      {
+        "query": "roblox plus",
+        "count": 5
+      },
+      {
+        "query": "wikiepeidia - roblox",
+        "count": 4
+      },
+      {
+        "query": "roblox system requirements",
+        "count": 4
+      },
+      {
+        "query": "buy robux",
+        "count": 3
+      },
+      {
+        "query": "roblox.com/users/2",
+        "count": 3
+      },
+      {
+        "query": "roblox.com",
+        "count": 3
+      },
+      {
+        "query": "roblox.com/users/186311650",
+        "count": 3
+      },
+      {
+        "query": "roblox bubble gum simulator code",
+        "count": 3
+      },
+      {
+        "query": "roblox logo",
+        "count": 3
+      },
+      {
+        "query": "bee swarm simulator wiki - fandom",
+        "count": 3
+      },
+      {
+        "query": "roblox download",
+        "count": 2
+      },
+      {
+        "query": "robux",
+        "count": 2
+      },
+      {
+        "query": "wikiepeidia- roblox<",
+        "count": 2
+      },
+      {
+        "query": "outrageous builders club lifetime renews on: never! add extra robux!",
+        "count": 2
+      },
+      {
+        "query": "roblox is now loading. get ready to play!",
+        "count": 2
+      },
+      {
+        "query": "ttps://web.roblox.com/users/186311650/profile\">wikiepeidia",
+        "count": 2
+      },
+      {
+        "query": "roblox cheez-it logo",
+        "count": 2
+      },
+      {
+        "query": "roblox.com/user/3359213",
+        "count": 2
+      },
+      {
+        "query": "roghoul roblox",
+        "count": 2
+      }
+    ],
+    "crossEraFriends": {
+      "july2017TotalInChatRoster": 182,
+      "july2017OnlineCount": 6,
+      "july2017InGameCount": 11,
+      "july2017OfflineCount": 165,
+      "dec2017FollowingCount": 18,
+      "persistent2017To2019Count": 20,
+      "persistent2017To2019": [
+        {
+          "username": "aeiou09090909",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "infinituscafe",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "kio00087",
+          "jul2017Status": "In Game",
+          "presentIn2019": true
+        },
+        {
+          "username": "themikelgaming",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "Tobyisawesom",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "Tomaszxx",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "totolili",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "Tstan20049",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "TwixBandits555",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "UAPTAiN",
+          "jul2017Status": "Online",
+          "presentIn2019": true
+        },
+        {
+          "username": "UnderZone99",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "witheredfoxy2099",
+          "jul2017Status": "In Game",
+          "presentIn2019": true
+        },
+        {
+          "username": "WuShuang",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "XBUBBLEX12",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "XxKillerMachineXxs",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "Yancheek",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "YaserNiazi16",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "Yautjamurderer",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "ZODAZAZO1234",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        },
+        {
+          "username": "zyboneq",
+          "jul2017Status": "Offline",
+          "presentIn2019": true
+        }
+      ],
+      "july2017Online": [
+        "Amendoza77",
+        "AwareMargrita",
+        "GeorgeDash27",
+        "Karmila2007",
+        "shena012",
+        "UAPTAiN"
+      ],
+      "july2017InGame": [
+        "angeldvillarreal",
+        "dasto12",
+        "diego19873",
+        "kennns",
+        "kio00087",
+        "LunaGreenGamer3305",
+        "maxzilla5",
+        "Mertcawumut",
+        "riebandt",
+        "UnicornNiinja",
+        "witheredfoxy2099"
+      ],
+      "dec2017Following": [
+        "0XproGamer0",
+        "Ayeitsjosh10",
+        "bozz1265",
+        "CrazyRafy",
+        "Cringley",
+        "Danny1288",
+        "DylanTheHyper",
+        "Jordy240797",
+        "JustKiddingMC",
+        "MonkeyVsRoblocks",
+        "NBZ16",
+        "OfficialDfield",
+        "PipSquink",
+        "Pokediger1",
+        "SeeDank",
+        "TwistedPandora",
+        "zacrichey",
+        "Zyleak"
+      ]
+    },
+    "robloxAudioArchive": {
+      "totalFiles": 49,
+      "totalBytes": 94766747,
+      "files": [
+        {
+          "name": "1.PNG",
+          "ext": ".png",
+          "bytes": 119287,
+          "assetId": "8661559522",
+          "status": "screenshot",
+          "notes": "Roblox library screenshot: nhạc tết by @edwqaqwd (Jan 28, 2022)"
+        },
+        {
+          "name": "2.PNG",
+          "ext": ".png",
+          "bytes": 169631,
+          "assetId": "8698295959",
+          "status": "screenshot",
+          "notes": "Roblox library screenshot: nhạc tết v2 by @edwqaqwd (Feb 01, 2022)"
+        },
+        {
+          "name": "3.PNG",
+          "ext": ".png",
+          "bytes": 161646,
+          "assetId": "8763230124",
+          "status": "screenshot",
+          "notes": "Roblox library screenshot: Rick Roll (low remix loud) by @jynz_l (Mar 11, 2022)"
+        },
+        {
+          "name": "4.PNG",
+          "ext": ".png",
+          "bytes": 247707,
+          "assetId": "2292735418",
+          "status": "screenshot",
+          "notes": "Roblox library screenshot: (Invalid audio) by @Danciing98 — removed Mar 16, 2022"
+        },
+        {
+          "name": "643113923967597520.mp3",
+          "ext": ".mp3",
+          "bytes": 2468151,
+          "assetId": "7799861393",
+          "status": "public-id",
+          "notes": "Super Idol 的笑容 (with demonstration, archived ~Mar 2022)"
+        },
+        {
+          "name": "Angu The Album 3 - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1085451,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Cupid (Bypassed, archived Sep 12, 2025)"
+        },
+        {
+          "name": "B-i-Ca-H-Ch-Minh-Ballad-of-Ho-Chi-Minh.mp3",
+          "ext": ".mp3",
+          "bytes": 5066429,
+          "assetId": "Pre-2022 archive (ID unrecorded)",
+          "status": "pre-2022-unrecorded",
+          "notes": "Bài ca Hồ Chí Minh / Ballad of Ho Chi Minh (archived ~Mar 2022)"
+        },
+        {
+          "name": "Beautiful - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1646507,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Avicii mashup: The Nights, Wake Me Up, etc. (Bypassed, archived Dec 12, 2025)"
+        },
+        {
+          "name": "boom2 - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1032047,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Boom, Boom, Boom, Boom!! (Bypassed, archived Dec 8, 2025)"
+        },
+        {
+          "name": "Candy Bear - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 904512,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Gummy Bear (Bypassed, archived Nov 25, 2025)"
+        },
+        {
+          "name": "Caoting - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1379347,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Counting Stars (Bypassed, archived Aug 6, 2026)"
+        },
+        {
+          "name": "cat - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1257350,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Caramelldansen (Bypassed, archived Dec 10, 2025)"
+        },
+        {
+          "name": "dang-remix.mp3",
+          "ext": ".mp3",
+          "bytes": 4681141,
+          "assetId": "2292735418",
+          "status": "public-id",
+          "notes": "Đảng remix / Như có Bác trong ngày vui đại thắng (archived Feb 1, 2022; removed Mar 16, 2022)"
+        },
+        {
+          "name": "Dekalog (Erika) - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 777151,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Erika (Bypassed, archived Jul 21, 2025)"
+        },
+        {
+          "name": "Description.html",
+          "ext": ".html",
+          "bytes": 15370,
+          "assetId": "Metadata HTML",
+          "status": "metadata",
+          "notes": "Internet Archive upload description draft (failed upload due to pasted Google/Word/YouTube HTML tags)"
+        },
+        {
+          "name": "eldest person alive - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1504128,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "All I Want for Christmas Is You (Bypassed, archived Nov 18, 2025)"
+        },
+        {
+          "name": "Goscat - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1972982,
+          "assetId": "93600104116531",
+          "status": "public-id",
+          "notes": "Proud of You remix (Creator Store, archived Jun 2, 2026)"
+        },
+        {
+          "name": "i lose sleep - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1947649,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Counting Stars (Bypassed, archived Jul 30, 2025)"
+        },
+        {
+          "name": "i-V-Nh-en-V-u-JustaTee.ogg",
+          "ext": ".ogg",
+          "bytes": 3988743,
+          "assetId": "Pre-2022 archive (ID unrecorded)",
+          "status": "pre-2022-unrecorded",
+          "notes": "Đi Về Nhà — Đen Vâu × JustaTee (archived ~Mar 2022)"
+        },
+        {
+          "name": "InYourEyes - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1294672,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Super Idol / 热爱105°C的你 (Bypassed, archived Dec 25, 2025)"
+        },
+        {
+          "name": "kaxvnb - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1285706,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Erika (Bypassed, archived Jul 16, 2025)"
+        },
+        {
+          "name": "LandInMiami - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1386261,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Señorita (Bypassed, archived Dec 25, 2025)"
+        },
+        {
+          "name": "long - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1108002,
+          "assetId": "Bypassed audio (orig 2022 ID: 6913550990)",
+          "status": "bypassed-audio",
+          "notes": "FNAF It's Been So Long — 2025 bypass (archived Dec 8, 2025; original 2022 ID: 6913550990)"
+        },
+        {
+          "name": "My Video.mp3",
+          "ext": ".mp3",
+          "bytes": 10148267,
+          "assetId": "4977761107",
+          "status": "public-id",
+          "notes": "Động Thăng Thiên — Quỳnh Búp Bê Parody - LEG (archived Mar 11, 2022)"
+        },
+        {
+          "name": "My Video1.mp3",
+          "ext": ".mp3",
+          "bytes": 8070813,
+          "assetId": "1251855028",
+          "status": "public-id",
+          "notes": "Đại Ca Lớp 12A — Túy Âm + Save Me Parody - LEG (archived Mar 11, 2022)"
+        },
+        {
+          "name": "nh-c-t-t-v2.ogg",
+          "ext": ".ogg",
+          "bytes": 1846814,
+          "assetId": "8698295959",
+          "status": "public-id",
+          "notes": "Nhạc Tết v2 / Đón Xuân (LOUD, created Feb 1, 2022, archived <Mar 2022)"
+        },
+        {
+          "name": "nh-c-t-t.ogg",
+          "ext": ".ogg",
+          "bytes": 2145802,
+          "assetId": "8661559522",
+          "status": "public-id",
+          "notes": "Nhạc Tết / Ngày Xuân Long Phụng Sum Vầy (LOUD, created Jan 16, 2022, archived <Mar 2022)"
+        },
+        {
+          "name": "NLO - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 2778647,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Faded NCS (Bypassed, archived Jul 3, 2026)"
+        },
+        {
+          "name": "NotAlone - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1252201,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Alan Walker — Alone (Bypassed, archived Dec 25, 2025)"
+        },
+        {
+          "name": "On and On - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1384907,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "NCS On & On (Bypassed, archived Dec 2, 2025)"
+        },
+        {
+          "name": "piggy - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1062760,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Bad Piggies Theme (LOUD Bypassed, archived Feb 15, 2026)"
+        },
+        {
+          "name": "Rick-Roll-Even-more-Louder.ogg",
+          "ext": ".ogg",
+          "bytes": 1698391,
+          "assetId": "8763230124",
+          "status": "public-id",
+          "notes": "Never Gonna Give You Up / Rick Roll low remix loud (created Mar 11, 2022, archived <Mar 22, 2022)"
+        },
+        {
+          "name": "screenshot_1705025462.png",
+          "ext": ".png",
+          "bytes": 79033,
+          "assetId": "1251855028, 1449516092 (+8)",
+          "status": "screenshot",
+          "notes": "robloxsong.com LEG catalog capture (1251855028, 1449516092, 2097323768, 1188942091, 1610926121, 1449519415)"
+        },
+        {
+          "name": "screenshot_1705025481.png",
+          "ext": ".png",
+          "bytes": 17676,
+          "assetId": "4977761107, 1073996353",
+          "status": "screenshot",
+          "notes": "robloxsong.com LEG catalog capture (Động Thăng Thiên 4977761107, Đời Anh Xe Ôm 1073996353)"
+        },
+        {
+          "name": "screenshot_1705029604.png",
+          "ext": ".png",
+          "bytes": 19136,
+          "assetId": "4942442431, 3034714316, 4721344123",
+          "status": "screenshot",
+          "notes": "robloxsong.com Vietnam audio IDs capture"
+        },
+        {
+          "name": "sfxlolwin_1 - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1536729,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Sunshine, Rainbow, White Pony / 阳光彩虹小白马 (Bypassed, archived Nov 11, 2025)"
+        },
+        {
+          "name": "Sin Teen (Embers) - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1256014,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "See Tình (Bypassed, archived Apr 12, 2026)"
+        },
+        {
+          "name": "snakegod_110 Er1ka - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1439803,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Erika (Loud distorted bypass, archived Aug 21, 2026)"
+        },
+        {
+          "name": "SpongeDance - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1561503,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Gangnam Style (Bypassed, archived Nov 11, 2025)"
+        },
+        {
+          "name": "Sunshine, Rainbow, White Pony - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1672167,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Sunshine, Rainbow, White Pony / 阳光彩虹小白马 (Bypassed, archived Dec 16, 2025)"
+        },
+        {
+          "name": "T-t-Nh-B-Hoan-Parody-H-i-T-t-2018-LEG.mp3",
+          "ext": ".mp3",
+          "bytes": 9661124,
+          "assetId": "1449516092",
+          "status": "public-id",
+          "notes": "Tết Nhà Bà Hoan — Parody Hài Tết 2018 - LEG (archived Mar 11, 2022)"
+        },
+        {
+          "name": "time - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1459390,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "The Muffin Song (Bypassed, archived Jun 10, 2026)"
+        },
+        {
+          "name": "Tlwmf - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1324757,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "L'Amour Toujours (Bypassed, archived Jun 10, 2026)"
+        },
+        {
+          "name": "Trappers - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1452502,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Erika (Bypassed, archived Nov 11, 2025)"
+        },
+        {
+          "name": "TridentMagic - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 2072859,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Undertale tracks — Megalovania, Bergentrückung, etc. (Bypassed)"
+        },
+        {
+          "name": "WorldOpportunity - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 1696508,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "C418 Minecraft (Bypassed, archived Jun 3, 2026)"
+        },
+        {
+          "name": "y2mate.com - ĐẮP MỘ IDOL.mp3",
+          "ext": ".mp3",
+          "bytes": 2078230,
+          "assetId": "9107020660",
+          "status": "public-id",
+          "notes": "Đắp Mộ Idol / Đập Vỡ Cây Đàn — Super Idol remix (created Mar 15, 2022)"
+        },
+        {
+          "name": "江大海 - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 606974,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "Đả Ca Muội / 打歌妹 Chinese meme (Bypassed, archived Dec 8, 2025)"
+        },
+        {
+          "name": "還願意嗎 - Creator Store.ogg",
+          "ext": ".ogg",
+          "bytes": 943870,
+          "assetId": "Bypassed audio (ID redacted)",
+          "status": "bypassed-audio",
+          "notes": "起风了 (DJ旋律) / cover: 怎么不算喜欢呢 (Bypassed, archived Dec 8, 2025)"
+        }
+      ],
+      "summary": {
+        "publicIds": 10,
+        "bypassedAudios": 29,
+        "pre2022Unrecorded": 2,
+        "screenshots": 7,
+        "metadataFiles": 1
+      },
+      "sourceHtmlNote": "Asset IDs and track notes extracted from Description.html and the 7 Roblox library / robloxsong.com screenshots. Modern Creator Store bypass Asset IDs remain redacted for moderation / anti-spam compliance."
+    },
+    "classicRelics": [
+      {
+        "title": "2017 DOSarrest 502 Bad Gateway",
+        "account": "Account #2",
+        "summary": "502 You DOSarrest Protection Host roblox.com — iconic 2017 Roblox DDoS-protection outage page."
+      },
+      {
+        "title": "2017 Roblox Installer Prompt",
+        "account": "Account #1",
+        "summary": "Click RobloxPlayerLauncher.exe -> Click Run -> Click Ok -> Click Play."
+      },
+      {
+        "title": "2017 Own Library Uploads",
+        "account": "Account #2",
+        "summary": "Library assets 1013085734/wikiepeidia & 1181190368/wikiepeidia."
+      }
+    ],
+    "timelineSpan": "2015-10-20 to 2026-05-05",
+    "strictTimelineCount": 1419,
+    "firstRobloxActivity": {
+      "date": "2015-10-20 20:16:12",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Search",
+      "action": "visit",
+      "text": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1",
+      "url": "http://www.roblox.com/games/69118166/Sinking-Ship-Simulator-v0-7-1"
+    },
+    "lastRobloxActivity": {
+      "date": "2026-05-05 11:56:40",
+      "year": 2026,
+      "account": "Account #3",
+      "category": "Cửa hàng Google Play",
+      "action": "app",
+      "text": "Roblox VN",
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client.vnggames"
+    },
+    "redactionSummary": {
+      "timelineEntriesRedacted": 366,
+      "byCategory": {
+        "free-robux": 100,
+        "roblox-exploit": 238,
+        "third-party-robux-shop": 28
+      },
+      "personalNonRobloxDropped": 17,
+      "deepForensicsItemsRemoved": {
+        "places": 1,
+        "libraryAssets": 3,
+        "catalogItems": 1,
+        "gamePasses": 1,
+        "chromeExtensions": 1,
+        "classicRelics": 1
+      },
+      "policy": "Free Robux scams, Roblox exploits/executors/hacks, third-party Robux shops, and unrelated personal/PII entries redacted for moderation & anti-spam compliance."
+    }
   }
 }

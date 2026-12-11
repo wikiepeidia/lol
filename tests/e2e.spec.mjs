@@ -105,6 +105,31 @@ test.describe("2019 Archive Inspector (/archive)", () => {
     await page.fill("#global-search", "VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ");
     await expect(page.locator("#tab-games")).toContainText("2512643572");
 
+    // Deep Forensics tab (2015-2026)
+    await page.fill("#global-search", "");
+    await page.click('#tab-list [data-tab="deep"]');
+    await expect(page.locator("#tab-deep")).toBeVisible();
+    await expect(page.locator("#cnt-deep")).toHaveText("1724");
+    await expect(page.locator("#tab-deep")).toContainText("Plane-Roleplay");
+    await expect(page.locator("#tab-deep")).toContainText("MyUsernamesThis");
+    await expect(page.locator("#tab-deep")).toContainText("2015-10-20");
+    await expect(page.locator("#tab-deep")).toContainText("8661559522");
+    await expect(page.locator("#tab-deep")).toContainText("Bypassed audio (ID redacted)");
+    await expect(page.locator("#tab-deep")).not.toContainText("muarobux.com");
+    await expect(page.locator("#tab-deep")).not.toContainText("free-robuux");
+
+    // Full History Log tab (1,419 chronological entries from 2015-10-20 to 2026-05-05, 366 redacted)
+    await page.click('#tab-list [data-tab="history"]');
+    await expect(page.locator("#tab-history")).toBeVisible();
+    await expect(page.locator("#cnt-history")).toHaveText("1419");
+    await page.click('#tab-history [data-hyear="2015"]');
+    await expect(page.locator("#tab-history tbody tr")).toHaveCount(8);
+    await expect(page.locator("#tab-history")).toContainText("Sinking-Ship-Simulator-v0-7-1");
+    await page.click('#tab-history [data-hyear="2017"]');
+    await expect(page.locator("#tab-history")).toContainText("[Redacted —");
+    await page.click('#tab-history [data-hredacted="toggle"]');
+    await expect(page.locator("#tab-history")).not.toContainText("[Redacted —");
+
     expect(errors).toEqual([]);
     expect(failedLocal).toEqual([]);
   });
