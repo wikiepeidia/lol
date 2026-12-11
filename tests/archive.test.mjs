@@ -145,9 +145,23 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   assert.ok(!/muarobux\.com|wearedevs\.net|free-robuux|robloxbot-roblox-free-rob|RobuxHack/i.test(md), "ARCHIVE-DUMP.md must not contain uncensored free robux / exploit / shop links");
   assert.ok(!emailOrPathRe.test(md), "ARCHIVE-DUMP.md must not contain email addresses or local user paths");
 
-  for (const doc of ["AGENTS.md", "CLAUDE.md", "GEMINI.md"]) {
-    assert.ok(fs.existsSync(path.join(ROOT, doc)), `${doc} privacy/safety guide must exist`);
+  assert.ok(
+    dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId === "5401700046"),
+    "expected recovered Asset ID 5401700046 for B-i-Ca-H-Ch-Minh-Ballad-of-Ho-Chi-Minh.mp3"
+  );
+  assert.ok(
+    Array.isArray(dump.deepForensics.robloxAudioArchive.historicalCrossSourceAudioIds) &&
+      dump.deepForensics.robloxAudioArchive.historicalCrossSourceAudioIds.length >= 35,
+    "expected cross-source historical pre-2022 Roblox audio IDs registry"
+  );
+
+  for (const doc of ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "ROBLOX-AUDIO-ARCHIVE.md"]) {
+    assert.ok(fs.existsSync(path.join(ROOT, doc)), `${doc} must exist`);
   }
+  const audioMd = fs.readFileSync(path.join(ROOT, "ROBLOX-AUDIO-ARCHIVE.md"), "utf8");
+  assert.ok(audioMd.includes("5401700046"));
+  assert.ok(audioMd.includes("https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia"));
+  assert.ok(!emailOrPathRe.test(audioMd), "ROBLOX-AUDIO-ARCHIVE.md must not contain emails or local paths");
 });
 
 test("all 6 reconstructed 2017-2018 pages and Time Machine hub exist with zero broken local refs", () => {

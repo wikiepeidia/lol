@@ -967,12 +967,15 @@ function renderMarkdownDump(dump) {
     });
     lines.push("");
 
-    lines.push(`## 12. Roblox Audio Archive Inventory (\`webarchive/arcive music/ROblox\` — ${df.robloxAudioArchive.totalFiles} files, ${(df.robloxAudioArchive.totalBytes / 1024 / 1024).toFixed(1)} MB)`);
+    lines.push(`## 12. Roblox Audio Archive Inventory (${df.robloxAudioArchive.totalFiles} files, ${(df.robloxAudioArchive.totalBytes / 1024 / 1024).toFixed(1)} MB)`);
     lines.push("");
     const audSum = df.robloxAudioArchive.summary;
     if (audSum) {
       lines.push(
-        `> **Asset ID Breakdown (from \`Description.html\` + 7 Roblox library / \`robloxsong.com\` screenshots):** \`${audSum.publicIds}\` verified public Roblox Audio IDs · \`${audSum.bypassedAudios}\` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · \`${audSum.pre2022Unrecorded}\` pre-2022 archives with unrecorded IDs · \`${audSum.screenshots}\` reference screenshots · \`${audSum.metadataFiles}\` upload draft HTML.`
+        `> **Asset ID Breakdown (cross-verified via Roblox public API, \`@wikiepeidia\` Favorites, CSV/Twitch archives & 7 screenshots):** \`${audSum.publicIds}\` verified public Roblox Audio IDs · \`${audSum.bypassedAudios}\` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · \`${audSum.pre2022Unrecorded}\` pre-2022 archive with unrecorded ID · \`${audSum.screenshots}\` reference screenshots · \`${audSum.metadataFiles}\` upload draft HTML.` +
+          (df.robloxAudioArchive.internetArchiveUrl
+            ? ` **Live Internet Archive Mirror:** ${df.robloxAudioArchive.internetArchiveUrl} (full cross-source catalog in \`ROBLOX-AUDIO-ARCHIVE.md\`).`
+            : "")
       );
       lines.push("");
     }
