@@ -1569,11 +1569,12 @@
     "url": "https://play.google.com/store/apps/details?id=com.roblox.client.vnggames"
   },
   "redactionSummary": {
-    "timelineEntriesRedacted": 366,
+    "timelineEntriesRedacted": 368,
     "byCategory": {
       "free-robux": 100,
       "roblox-exploit": 238,
-      "third-party-robux-shop": 28
+      "third-party-robux-shop": 28,
+      "local-command-output": 2
     },
     "personalNonRobloxDropped": 17,
     "deepForensicsItemsRemoved": {

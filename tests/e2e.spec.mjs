@@ -1,5 +1,25 @@
 import { test, expect } from "@playwright/test";
 
+test("browse asset metadata and find the last timeline record offline", async ({ page, context }) => {
+  await page.route("https://fonts.googleapis.com/**", route => route.abort());
+  await page.goto("/archive");
+  await page.getByRole("link", { name: "Browse all metadata" }).click();
+  await context.setOffline(true);
+  await page.getByRole("combobox", { name: "Collection" }).selectOption({ label: "Recovered assets" });
+  await page.getByRole("searchbox").fill("recoveredAt");
+  await page.locator("#records summary").click();
+  await expect(page.locator("#records pre")).toContainText(/\d{4}-\d{2}-\d{2}/);
+  await page.getByRole("combobox", { name: "Collection" }).selectOption({ label: "Activity timeline" });
+  await page.getByRole("searchbox").fill("entries[");
+  await page.getByRole("button", { name: "Next" }).click();
+  await expect(page.locator("#count")).toContainText("41–80");
+  const last = await page.evaluate(() => JSON.parse(document.querySelector("#datasets").textContent)
+    .find(source => source.title === "Activity timeline").data.entries.length - 1);
+  await page.getByRole("searchbox").fill("entries[" + last + "]");
+  await page.locator("#records summary").click();
+  await expect(page.locator("#records pre")).toContainText('"text"');
+});
+
 function trackHealth(page) {
   const errors = [];
   const failedLocal = [];
@@ -118,7 +138,7 @@ test.describe("2019 Archive Inspector (/archive)", () => {
     await expect(page.locator("#tab-deep")).not.toContainText("muarobux.com");
     await expect(page.locator("#tab-deep")).not.toContainText("free-robuux");
 
-    // Full History Log tab (1,451 chronological entries from 2015-10-20 to 2026-05-05, 366 redacted)
+    // Full History Log tab (1,451 chronological entries from 2015-10-20 to 2026-05-05)
     await page.click('#tab-list [data-tab="history"]');
     await expect(page.locator("#tab-history")).toBeVisible();
     await expect(page.locator("#cnt-history")).toHaveText("1451");

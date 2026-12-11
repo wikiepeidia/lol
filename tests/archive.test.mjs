@@ -6,6 +6,17 @@ import * as cheerio from "cheerio";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 
+test("offline catalogue preserves every field in each archive dataset", () => {
+  const $ = cheerio.load(fs.readFileSync(path.join(ROOT, "metadata.html"), "utf8"));
+  const datasets = JSON.parse($("#datasets").text());
+  const files = fs.readdirSync(path.join(ROOT, "assets"), { recursive: true })
+    .filter(name => name.endsWith(".json")).map(name => "assets/" + name.split(path.sep).join("/"));
+  assert.deepEqual(datasets.map(source => source.file).sort(), ["archive-dump.json", ...files].sort());
+  for (const { file, data } of datasets) {
+    assert.deepEqual(data, JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8")), file);
+  }
+});
+
 function checkLocalRefs(htmlPath) {
   const dir = path.dirname(htmlPath);
   const html = fs.readFileSync(htmlPath, "utf8");
@@ -111,7 +122,9 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
 
   const tl = JSON.parse(fs.readFileSync(path.join(ROOT, "assets", "roblox-timeline-full.json"), "utf8"));
   assert.equal(tl.totalEntries, 1451);
-  assert.equal(tl.redactedCount, 366);
+  assert.equal(tl.redactedCount, 368);
+  assert.equal(tl.entries.filter(entry => entry.redacted).length, tl.redactedCount);
+  assert.ok(tl.entries.every(entry => !/\b[a-z]:[\\/]/i.test(entry.text)));
   assert.equal(tl.implicitEntriesAdded, 32);
   assert.ok(tl.firstEntry.date.startsWith("2015-10-20"), "first Roblox activity must be 2015-10-20 Sinking Ship Simulator");
   assert.equal(tl.entries.filter((e) => !e.year).length, 0, "all timeline entries must have valid parsed timestamps");

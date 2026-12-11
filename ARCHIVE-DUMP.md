@@ -1,6 +1,6 @@
 # 2019 Roblox Home Snapshot — Full Forensic Data Dump
 
-> Auto-generated from `ORIGINAL.html` (`520.916` bytes, `5.559` lines).
+> Auto-generated from `ORIGINAL.html` (`520,916` bytes, `5,559` lines).
 
 ## 1. Account & Snapshot Forensics
 
@@ -208,7 +208,7 @@
 
 ## 7. Account Evolution Timeline (2015–2019 Cross-Source Forensics)
 
-> Excavated from **28** Google `MyActivity.html` files across 4 accounts (Account #1, Account #2, Account #3, Account #4) totaling **1.724** Roblox activity entries and **179** unique `roblox.com` URLs.
+> Excavated from **28** Google `MyActivity.html` files across 4 accounts (Account #1, Account #2, Account #3, Account #4) totaling **1,724** Roblox activity entries and **179** unique `roblox.com` URLs.
 
 | Timestamp | Source | Age | Msgs | Friend Req | Milestone |
 |---|---|---|---|---|---|
@@ -329,7 +329,7 @@
 
 ## 11. Yearly Roblox Activity Distribution (2015–2026) & Top 25 Clean Searches
 
-> Full exact-to-the-second chronological log of all **1451** Roblox entries (`2015-10-20 to 2026-05-05`) is archived in `assets/roblox-timeline-full.json` and browsable interactively in `archive.html` (**Full History Log** tab). **366** free Robux, Roblox exploit/hack, and third-party Robux shop entries have been redacted for moderation & anti-spam compliance.
+> Full exact-to-the-second chronological log of all **1451** Roblox entries (`2015-10-20 to 2026-05-05`) is archived in `assets/roblox-timeline-full.json` and browsable interactively in `archive.html` (**Full History Log** tab). **368** free Robux, Roblox exploit/hack, and third-party Robux shop entries have been redacted for moderation & anti-spam compliance.
 
 | Year | Roblox Activity Entries |
 |---|---|

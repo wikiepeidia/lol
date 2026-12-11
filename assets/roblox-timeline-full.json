@@ -868,8 +868,10 @@
       "account": "Account #2",
       "category": "Tìm kiếm",
       "action": "search",
-      "text": "Microsoft Windows [Version 10.0.14393] (c) 2016 Microsoft Corporation. All rights reserved. C:\\Windows\\system32> rap\" class=\"wrap no-gutter-ads logged-in\" data-gutter-ads-enabled=\"false\">Microsoft Windows [Version 10.0.14393] (c) 2016 Microsoft Corporation. All rights reserved. C:\\Windows\\system32> ",
-      "url": ""
+      "text": "[Redacted — Local Command Output]",
+      "url": "",
+      "redacted": true,
+      "redactedCategory": "local-command-output"
     },
     {
       "date": "2017-06-23 15:40:51",
@@ -877,8 +879,10 @@
       "account": "Account #2",
       "category": "Tìm kiếm hình ảnh",
       "action": "search",
-      "text": "Microsoft Windows [Version 10.0.14393] (c) 2016 Microsoft Corporation. All rights reserved. C:\\Windows\\system32> rap\" class=\"wrap no-gutter-ads logged-in\" data-gutter-ads-enabled=\"false\">Microsoft Windows [Version 10.0.14393] (c) 2016 Microsoft Corporation. All rights reserved. C:\\Windows\\system32> ",
-      "url": ""
+      "text": "[Redacted — Local Command Output]",
+      "url": "",
+      "redacted": true,
+      "redactedCategory": "local-command-output"
     },
     {
       "date": "2017-06-23 16:54:23",
@@ -13858,11 +13862,12 @@
       "url": "https://play.google.com/store/apps/details?id=com.roblox.client.vnggames"
     }
   ],
-  "redactedCount": 366,
+  "redactedCount": 368,
   "redactedByCategory": {
     "free-robux": 100,
     "roblox-exploit": 238,
-    "third-party-robux-shop": 28
+    "third-party-robux-shop": 28,
+    "local-command-output": 2
   },
   "implicitEntriesAdded": 32
 }
