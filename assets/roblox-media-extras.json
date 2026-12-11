@@ -1,0 +1,4446 @@
+{
+  "generatedFrom": "YouTube watch-history & Wayback/IA CSVs, anonymized Google Search/Image/Video CSVs, Twitch chat logs, and public Internet Archive Roblox items",
+  "summary": {
+    "youtubeVideosTotal": 371,
+    "youtubeWithWaybackMirror": 23,
+    "youtubeWithIaMirror": 21,
+    "youtubeWithAnyArchiveMirror": 39,
+    "youtubeImplicitGameOnly": 202,
+    "youtubeByGame": {
+      "Bee Swarm Simulator": 247,
+      "General Roblox": 88,
+      "Classic & Popular Games": 16,
+      "Simulators": 5,
+      "Bubble Gum Simulator": 5,
+      "Mining Simulator": 5,
+      "Phantom Forces": 3,
+      "Jailbreak": 2
+    },
+    "twitchHighlightsTotal": 46,
+    "implicitGoogleQueriesMerged": 32,
+    "internetArchiveItemsTotal": 11,
+    "expiredPrivateServerLinksTotal": 2
+  },
+  "internetArchiveItems": [
+    {
+      "identifier": "roblox-pre2022-audio-archive-wikiepeidia",
+      "title": "Roblox Audio Archive (Pre-2022 Public Audios & 2025-2026 Creator Store Collection)",
+      "mediatype": "audio",
+      "date": "2026-12-11",
+      "category": "Audio Archive",
+      "url": "https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia"
+    },
+    {
+      "identifier": "jitbit-macros",
+      "title": "Jitbit Macros bee swarm simulator",
+      "mediatype": "software",
+      "date": "2024-03-09",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/jitbit-macros"
+    },
+    {
+      "identifier": "polar-bear-macro",
+      "title": "Polar Bear Macro AHK Bee Swarm Simulator",
+      "mediatype": "software",
+      "date": "2024-03-09",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/polar-bear-macro"
+    },
+    {
+      "identifier": "no-gui-macro",
+      "title": "No Gui AHK Macro Bee swarm simulator",
+      "mediatype": "software",
+      "date": "2024-03-09",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/no-gui-macro"
+    },
+    {
+      "identifier": "zez-0.9x-6",
+      "title": "ZEZ macro 0.9x with natro enhancements",
+      "mediatype": "software",
+      "date": "2024-03-09",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/zez-0.9x-6"
+    },
+    {
+      "identifier": "natro-grindhouse",
+      "title": "Natro GrindHouse macro",
+      "mediatype": "software",
+      "date": "2024-01-18",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/natro-grindhouse"
+    },
+    {
+      "identifier": "zez-macro-old",
+      "title": "Zez Macro oldest versions",
+      "mediatype": "software",
+      "date": "2023-12-14",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/zez-macro-old"
+    },
+    {
+      "identifier": "natro-macro-v-0.5.1",
+      "title": "Natro Macro V0.5.1",
+      "mediatype": "software",
+      "date": "2023-12-14",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/natro-macro-v-0.5.1"
+    },
+    {
+      "identifier": "zez-macro-v-1.0",
+      "title": "Zez Macro V1.0",
+      "mediatype": "software",
+      "date": "2023-12-14",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/zez-macro-v-1.0"
+    },
+    {
+      "identifier": "zez-macro-v-0.9.00",
+      "title": "Zez Macro V0.9.00 + Natro EHM 0.1.2",
+      "mediatype": "software",
+      "date": "2023-12-14",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/zez-macro-v-0.9.00"
+    },
+    {
+      "identifier": "zez-macro-v-0.8.4",
+      "title": "Zez Macro V0.8.4",
+      "mediatype": "software",
+      "date": "2023-12-13",
+      "category": "Bee Swarm Macro",
+      "url": "https://archive.org/details/zez-macro-v-0.8.4"
+    }
+  ],
+  "youtubeVideos": [
+    {
+      "videoId": "YJzr0EmmPDc",
+      "title": "Let's Play ROBLOX - R.I.P. Windows XP 2001-2014 Simulator",
+      "date": "2017-06-02",
+      "game": "Simulators",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YJzr0EmmPDc",
+      "waybackUrl": "https://web.archive.org/web/20230429173008/https://rr3---sn-a5mekndz.googlevideo.com/videoplayback?expire=1682810993&ei=EVRNZLKfB7WIsfIP5pG_kAE&ip=207.241.233.93&id=o-AA_jaKpCT-d1I-wqWUPnmph_HQwnULKdFWubKEoIF80F&itag=22&source=youtube&requiressl=yes&gcr=us&spc=qEK7B2slLm5zzpsEcGMS-QP2Nr-xyTg&vprv=1&svpuc=1&mime=video%2Fmp4&cnr=14&ratebypass=yes&dur=204.103&lmt=1473496242896872&fexp=24007246&c=ANDROID&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cgcr%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIhAI15-DuuxC87Hs4noYLlT-X_v9n6VO7Ch04BxbDNEDWjAiBl1ea73IYt9KAUtx9YNba4E60f1Z1laAyKKsecv7-lOA%3D%3D&video_id=YJzr0EmmPDc&redirect_counter=1&cm2rm=sn-n4vs776&req_id=4ba798dccdd4a3ee&cms_redirect=yes&cmsv=e&mh=pP&mip=207.241.236.59&mm=34&mn=sn-a5mekndz&ms=ltu&mt=1682789085&mv=m&mvi=3&pl=20&lsparams=mh,mip,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRgIhAMKPdlJX1OkL1ZHIS4o8ZXunJmLAebS1a-N5FxctDBlhAiEA2PY_at1jPET0nL5gxB_915XwCHPCnbmiVAAYuS3nzEw%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "1imo9ynlSkk",
+      "title": "Roblox Studio Sky Tutorial (All)",
+      "date": "2019-01-03",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1imo9ynlSkk",
+      "waybackUrl": "https://web.archive.org/web/20180120092909/https://r2---sn-a5mekne7.googlevideo.com/videoplayback?ratebypass=yes&ipbits=0&itag=22&mime=video%2Fmp4&sparams=dur,ei,expire,id,initcwndbps,ip,ipbits,itag,lmt,mime,mm,mn,ms,mv,pl,ratebypass,requiressl,source&expire=1516462105&key=cms1&signature=24D9165F559CBC9C4904ACC7EAE79C2FBEC5F1B8.6E1A45D2C3222EE4D331F373C5C91CE11DECA689&id=o-ANYFzS48ZsLlW6T-vgrWMeKY9wjrI4tFwFQo7b39XYBB&requiressl=yes&ei=uQtjWp3hDdDB-AOHqZmoDw&dur=452.487&source=youtube&pl=20&lmt=1516294708844478&ip=207.241.229.47&signature=&redirect_counter=1&cm2rm=sn-n4vek7d&req_id=aa51e956ab6ba3ee&cms_redirect=yes&mm=34&mn=sn-a5mekne7&ms=ltu&mt=1516440442&mv=m",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "V_4q2gwzNuI",
+      "title": "\"Bubbles In The Sky\" Roblox, Bubble Gum Simulator - (Original Soundtrack) by BSlick",
+      "date": "2021-03-18",
+      "game": "Bubble Gum Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V_4q2gwzNuI",
+      "waybackUrl": "https://web.archive.org/web/20260120222617/https://rr2---sn-uqj-caak.googlevideo.com/videoplayback?expire=1768969575&ei=BwFwadDHGYPX0u8Pze26oA0&ip=93.165.254.210&id=o-APxSnxERJwKB9bO6wmx8dmhQ9HbUn6amXXfF7uwFgQst&itag=137&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=0&met=1768947975%2C&mh=ej&mm=31%2C29&mn=sn-uqj-caak%2Csn-5goeenes&ms=au%2Crdu&mv=m&mvi=2&pl=23&rms=au%2Cau&initcwndbps=4811250&bui=AW-iu_rmLoOCB7SwKW485J4TYuKLlPYN-oEOdArQFNTfvefZGop4dMV69c_0LBVHk25JnmHl6OoMSreV&spc=q5xjPFv2XfpuzT7CYtgPYm-fmqIs6MIKi2QZdRWg55biksM9op7DzKtiW5rb&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=5803569&ratebypass=yes&dur=134.999&lmt=1746502509039573&mt=1768947412&fvip=2&keepalive=yes&fexp=51552689%2C51565116%2C51565681%2C51580968%2C51626155&c=ANDROID&txp=5309224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AJEij0EwRQIhAInaA1xzu8nljoCTTY578Wtby_HXQjYf_0gtG0AHCARbAiB9XJP7lldObJJyFNxL02cZLAq1TXM-z6Yr54f-kMBkvg%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhANi7WXSRxCIoa4w0cKiOpQQ4dcOREPFqMgFJyF3xlzt2AiAYUutpM6SSPGpS8D5jStPdjxKGykbLqaUnpXnsTmPewg%3D%3D&video_id=V_4q2gwzNuI&stream_type=video",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "cs7P_s20Gcw",
+      "title": "\"Gum Hair Don't Care\" Roblox, Bubble Gum Simulator - (Original Soundtrack) by BSlick",
+      "date": "",
+      "game": "Bubble Gum Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cs7P_s20Gcw",
+      "waybackUrl": "https://web.archive.org/web/20260121204222/https://rr8---sn-uqj-55gs.googlevideo.com/videoplayback?expire=1769049741&ei=LTpxaYDsCurEv_IPhe-JuQE&ip=93.165.254.210&id=o-AJ35OSCFl8kfTnbO2MpaYBvnY6DJGeNy9Ape3wZhuILI&itag=137&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=0&met=1769028141%2C&mh=xW&mm=31%2C29&mn=sn-uqj-55gs%2Csn-5goeenez&ms=au%2Crdu&mv=m&mvi=8&pl=23&rms=au%2Cau&initcwndbps=4340000&bui=AW-iu_pVtnqCtadcC6klQw_OFHYPO3yQcw36Ni3O1NTO9XKxK7hfy803Yzl9cTvPwtXpdOA2IIpCqVcz&spc=q5xjPG2PLnLn4baIlN5G7zHvpWqdVi2Be0kGxh4803GrjgPqSyDlxyefADiA&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=9610622&ratebypass=yes&dur=124.999&lmt=1745922526066452&mt=1769027822&fvip=4&keepalive=yes&fexp=51552689%2C51565116%2C51565682%2C51580968%2C51626154&c=ANDROID&txp=5308224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AJEij0EwRgIhAPShSEF0iaeVKQatSB0NXFUKfNbM3g30mnQOWXrmPDhOAiEA3hBh6O91LDbDI6HI2y198sJn2oy5TFUJVLLtdbz4sYQ%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgGPyXjH5J5sAVFyUb8ORTzGdy7klHgx9BLImrntsVZVoCIACtrPwObvyzywXoWPx8Wx4jnNNOiT0OetW5UE5V3mZ9&video_id=cs7P_s20Gcw&stream_type=video",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "460ah7UCsr0",
+      "title": "\"No Pop Zone\" Roblox, Bubble Gum Simulator - (Original Soundtrack) by BSlick",
+      "date": "",
+      "game": "Bubble Gum Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=460ah7UCsr0",
+      "waybackUrl": "https://web.archive.org/web/20260204054215/https://rr1---sn-i3b7knsd.googlevideo.com/videoplayback?expire=1770205330&ei=MtyCadLZEPCI6dsPoKnwSA&ip=104.28.249.137&id=o-AAE-qqWAPt7E5IQkJJwoCIZk7TisFowdz2y00iaDeGDB&itag=137&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=121&met=1770183730%2C&mh=zd&mm=31%2C26&mn=sn-i3b7knsd%2Csn-hpa7znsz&ms=au%2Conr&mv=m&mvi=1&pl=24&rms=au%2Cau&initcwndbps=2642500&bui=AW-iu_oSYQ2YkYCJOxtHDrA7uJP4xstCYK4NSVTeyhwh1c77WxOs8NzDtXtT4jusFttExksqjG67lpS9&spc=q5xjPLg_U85dn7PHqj7W6ZMMnOQEjYznNaEODdFDyKFo4hvuvnOrx58lz7vk&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=4201913&ratebypass=yes&dur=129.999&lmt=1746620883212131&mt=1770183196&fvip=4&keepalive=yes&fexp=51552689%2C51565115%2C51565681%2C51580968&c=ANDROID&txp=5319224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AJEij0EwRQIhAJxGaeahSz7p6z21s82EfCp5hRFRwEJS_cuCkQha0S9fAiBOC2aemmKCAyUWL-7bzYbFFP6Azp4UyeZMyxllH5IJOQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgdgmbPIVGxPEUGu-OiYBKJD0JvlQqzup42_738IEYj00CIQCsJ6QvMeYTfKaClODlN7yYYVUSVg2PzN8Ci1a2-UXhrw%3D%3D&video_id=460ah7UCsr0&stream_type=video",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "pyMBDQyqC8Q",
+      "title": "\"Snow Bubbles\" Roblox, Bubble Gum Simulator - (Original Soundtrack) by BSlick",
+      "date": "",
+      "game": "Bubble Gum Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pyMBDQyqC8Q",
+      "waybackUrl": "https://web.archive.org/web/20260203083510/https://rr2---sn-h0jeenek.googlevideo.com/videoplayback?expire=1770129289&ei=KbOBafKkIaK7zPsPo6jX6QQ&ip=79.233.206.222&id=o-ABW_SndJuh01vbO4OSacIa9Xl1scPHrGGNKYDlzoS_ou&itag=137&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=62&met=1770107689%2C&mh=nc&mm=31%2C29&mn=sn-h0jeenek%2Csn-h0jelne6&ms=au%2Crdu&mv=m&mvi=2&pl=26&rms=au%2Cau&initcwndbps=2293750&bui=AW-iu_rA997XTylb9kyQ0RGHhrc3WXACdWMlxMnDki4wHjCJ6ImicfyaUyi7Yl6oisu1Pr-uvG53xRwN&spc=q5xjPDEqFqox3q9cQCiuqzKHvX0YBhpFsAUNXEkDA7ytLx8J00bI3B_QMQuz&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=4368750&ratebypass=yes&dur=129.999&lmt=1743953206061724&mt=1770107140&fvip=3&keepalive=yes&fexp=51552689%2C51565115%2C51565682%2C51580968&c=ANDROID&txp=5319224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AJEij0EwRQIhAOP-lrgoxHNpAfXADKtaBBP_XUDOF1GWKWG9UPtwbfTQAiBz5nMoupJO1lkjQfRuTFe8Mkskb8GtKdQihqi3P-yFTw%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgf_RltFB7xbAWodwmiWe2R9gxvWSXzNTrMUdxoQUZn0ECIQDwQKtD-Z40CLgb9gZtSo_8lpqwkFzQyfo1Lx4ugnHoXQ%3D%3D&video_id=pyMBDQyqC8Q&stream_type=video",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3xxx-slLGfY",
+      "title": "0 robux outfits",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3xxx-slLGfY",
+      "waybackUrl": "https://web.archive.org/web/20210218001731/https://r4---sn-a5mekn7k.googlevideo.com/videoplayback?expire=1613629049&ei=GbItYN6sCMmTkgbazpu4Cg&ip=207.241.229.243&id=o-AP3nIhiAkZ7VHTCSMdPMP57eHggy_b99QP_A5oTYqD7R&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ns=IFRnL3M0OA_16XjtsJsuZHUF&ratebypass=yes&dur=132.051&lmt=1608184941022795&fvip=4&c=WEB&txp=5432434&n=hpwsSfLjL9AQ_pH1h&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cns%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIhAMHkNYTRNAdpkwzjkGllbRJJFyPy5eUoF43kOEeVskgcAiB8dzks5xUjBPhWKXHymPOdSk8VefzO-qBrp1K45HqMBQ%3D%3D&video_id=3xxx-slLGfY&redirect_counter=1&cm2rm=sn-n4ve67z&req_id=55748e6eff56a3ee&cms_redirect=yes&mh=Mo&mm=34&mn=sn-a5mekn7k&ms=ltu&mt=1613607398&mv=m&mvi=4&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRQIhAN_QBnxpXUylruwNovHnfNEglJoRt9l6YLtWxRDysxa4AiAf2VWYqe-B06dIwnrlHiW1oMAF8xpV8G4wRkPLl9JpFg%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "5hruxekn0gs",
+      "title": "Arrow Keys Challenge (ROBLOX Jailbreak)",
+      "date": "",
+      "game": "Jailbreak",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5hruxekn0gs",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-5hruxekn0gs",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "AhXdqQM6cCI",
+      "title": "Bee Swarm Simulator Funny Moments",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AhXdqQM6cCI",
+      "waybackUrl": "https://web.archive.org/web/20221214055950/https://rr1---sn-a5meknde.googlevideo.com/videoplayback?expire=1671019171&ei=Q2aZY7S1FNHDkga2l6rQAg&ip=207.241.233.167&id=o-AIskQoLL62GzQhadZr6cSIA_vr5z0P_0LrD42ENE4gzT&itag=22&source=youtube&requiressl=yes&spc=SFxXNrTSVeU3EtaG3PGn_vv6u6L2iK0&vprv=1&svpuc=1&mime=video%2Fmp4&ratebypass=yes&dur=233.058&lmt=1612039288452259&fexp=24001373,24007246&c=ANDROID&txp=5432434&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIgdSVoZTumMm68RTEaPpHwF1NnfoYB3EWPT58gXEhZN0oCIQDPEU7gQ-sAehTGbR7o_xQNiQcOyAF1if5KJwVU-6Wnew%3D%3D&video_id=AhXdqQM6cCI&redirect_counter=1&cm2rm=sn-o09s67l&req_id=439e88b3d267a3ee&cms_redirect=yes&cmsv=e&mh=60&mip=207.241.231.175&mm=34&mn=sn-a5meknde&ms=ltu&mt=1670997417&mv=m&mvi=1&pl=20&lsparams=mh,mip,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRQIhAMq8jqaDopsM86FrFoHy75vQyF_t2i7FNuvlZZnujPP_AiBkuI0gc_vAfHUiPCsUxr3_yNn4pP5f_SkrpS4YoDNx3g%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "xJ27ufu3vRc",
+      "title": "BEE SWARM SIMULATOR IN RTX | Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xJ27ufu3vRc",
+      "waybackUrl": "https://web.archive.org/web/20240819055827/https://rr1---sn-5hne6nsk.googlevideo.com/videoplayback?expire=1724068700&ei=_N7CZsSUBufUi9oPlJLKiQM&ip=94.31.89.23&id=o-AIhtZ5SaFOdLfc7vjfnPdVxS-KcQd5_eJMlmo26_VgI3&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&bui=AQmm2eyOy8QCBa8NLNAiLqaz6JXby9EPfrXhSsOzOBG9GDAe7gg0R8A1GncRfW1fEocHP_A8CohlG4qo&spc=Mv1m9hwIVa8aPYR9TbA8l3jje-5OTy3UO6ddk9P2fw3VYgViLHQdupON7SZDT9g&vprv=1&svpuc=1&mime=video%2Fmp4&ns=GEj7aBT862WpPpPx0Jay2kMQ&rqh=1&cnr=14&ratebypass=yes&dur=859.416&lmt=1664287527213751&c=WEB&sefc=1&txp=5438434&n=zWyqy_kC9O38iQ&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AJfQdSswRQIgOGrUsJtdCGu3QzizKLMol8_P6b7pgYVjZOlAlKcNM_gCIQCj7ryVLJ3lpFIhYU3n0s6Aq_RcSDRuACygpMvjMFJ3ag%3D%3D&video_id=xJ27ufu3vRc&redirect_counter=1&cm2rm=sn-5hnezs7l&rrc=80&fexp=24350516,24350517,24350557,24350561&req_id=d3475393beb4a3ee&cms_redirect=yes&cmsv=e&mh=zU&mm=34&mn=sn-5hne6nsk&ms=ltu&mt=1724047011&mv=m&mvi=1&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AGtxev0wRgIhAL79mqmCM6-W2A_I0Daggu398ilGSqoNP0ISqRRFZRE2AiEA_rCCTwHm3mBGYNGqcPL0RkfpXA2Fa8_ttQ3giuIfO7c%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "0-7DqFI18Rk",
+      "title": "COCONUT CRAB BOSS, DIAMOND APHID & HOW TO FIND | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0-7DqFI18Rk",
+      "waybackUrl": "https://web.archive.org/web/20210216170655/https://r5---sn-a5mlrnek.googlevideo.com/videoplayback?expire=1613516802&ei=ovsrYLDpJsiSkgah05vwBQ&ip=207.241.229.47&id=o-AHzf0fNmlzZzOf4iQ6Vs-bA4QU36sHn5poWv3I3WG567&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ns=xM2kp1YgAyMHWHvY7ZTFTLYF&cnr=14&ratebypass=yes&dur=944.634&lmt=1567220349750126&fvip=5&c=WEB&txp=5535432&n=XtkOodhQknMcEIUTRc&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIgR1VAjRr0hAMRk-RwU9wX0H3pqf94bTnJWsvxjwmr4XcCIQD5rpeqycRcCWy8Bh2XK4ojS4eEhfTdZ50YEDn0Oh5U2Q%3D%3D&video_id=0-7DqFI18Rk&redirect_counter=1&cm2rm=sn-n4vek7e&req_id=d1a3cde2be3aa3ee&cms_redirect=yes&mh=zl&mm=34&mn=sn-a5mlrnek&ms=ltu&mt=1613495079&mv=m&mvi=5&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRQIhANwz7fsA-ydZIs0JFzoRrJDrF6TE_rRaCGd8ZCZReDfDAiA-KrPJiUdJip-fZPP2azABM2KGgcKZnsnV1AVB4hAuYw%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "B_CVZ8PS8jM",
+      "title": "Doing More Challenges (Roblox Phantom Forces)",
+      "date": "",
+      "game": "Phantom Forces",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B_CVZ8PS8jM",
+      "waybackUrl": "https://web.archive.org/web/20200508124754/https://r5---sn-a5meknsy.googlevideo.com/videoplayback?expire=1588963663&ei=71S1XtndDIW5kwbGwbLgCA&ip=207.241.231.175&id=o-ADJY17x56wS_rEH7vRwoLBqUkjyDKnftP1icJfZbMbz7&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ratebypass=yes&dur=691.281&lmt=1537322481333677&fvip=5&c=WEB&txp=4531332&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=AJpPlLswRQIhAJihBR_64ThLg_Aa_ByB-LRh6NCD-AgkjU81tOZ5EMCuAiBOJNmd1TkhXrYX9zTVpqKoj4dLTtk17cn5Ns7bqZiiUA%3D%3D&video_id=B_CVZ8PS8jM&redirect_counter=1&cm2rm=sn-o09ld7d&req_id=cda7734b293ba3ee&cms_redirect=yes&mh=sp&mm=34&mn=sn-a5meknsy&ms=ltu&mt=1588941988&mv=m&mvi=4&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=ALrAebAwRAIgVeEMA-vufiWulX9U1dUlovSmvl0TbSz-65NhFGCiVT0CIDgg7cZ35VXSfvAK_1jALmwilpMN2VEVvLfLXCY5ozW7",
+      "iaUrl": "https://archive.org/details/youtube-B_CVZ8PS8jM",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "F4SeNK7Frxg",
+      "title": "Doing Your Challenges (Roblox Phantom Forces)",
+      "date": "",
+      "game": "Phantom Forces",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F4SeNK7Frxg",
+      "waybackUrl": "https://web.archive.org/web/20180926060849/https://r3---sn-n4v7knlz.googlevideo.com/videoplayback?initcwndbps=1777500&source=youtube&ei=ZiKrW8rvFoSOkwaNuoKIAw&requiressl=yes&c=WEB&mime=video%2Fmp4&lmt=1537599589915886&key=yt6&ipbits=0&mv=m&mt=1537941955&sparams=dur%2Cei%2Cid%2Cinitcwndbps%2Cip%2Cipbits%2Citag%2Clmt%2Cmime%2Cmm%2Cmn%2Cms%2Cmv%2Cpl%2Cratebypass%2Crequiressl%2Csource%2Cexpire&fvip=8&ms=au%2Conr&itag=22&signature=5CD4FEEA22B4D57042EB500F7FE03B9E125C1885.B9D0B8855DCCFED65551FC94D2158582C1A1FD66&id=o-AIP18Wog6STA6pLHULn2X3eM1hUX79p-VT8j3mZRWaWX&ratebypass=yes&mn=sn-n4v7knlz%2Csn-nx57ynel&ip=207.241.231.172&mm=31%2C26&expire=1537963718&pl=20&dur=656.520&signature=",
+      "iaUrl": "https://archive.org/details/youtube-F4SeNK7Frxg",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "_1j4z9yoBrw",
+      "title": "EMERGENCY LANDING with NO gears... President Roleplay | PTFS (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_1j4z9yoBrw",
+      "waybackUrl": "https://web.archive.org/web/20230307154926/https://rr4---sn-a5mlrnek.googlevideo.com/videoplayback?expire=1678225755&ei=-1wHZJazN4Wxkgb62bDQCw&ip=207.241.235.173&id=o-ALVm4b2n_Txfdynac9DkP4LGqtTfZzj2ofoyYUCICgkS&itag=22&source=youtube&requiressl=yes&spc=H3gIhmG6aHCsKc_6Gy_KDPUDguOs6MM&vprv=1&svpuc=1&mime=video%2Fmp4&cnr=14&ratebypass=yes&dur=584.237&lmt=1630901471190595&fexp=24007246&c=ANDROID&txp=5432434&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIgUsDgX2qrQoTkatydKIOp-DVzz1Nc9z-1F55j9MPFAuUCIQDgyfUwsBFkTOR-t6A23Puw2w96fLk5GEi2dxMe95uy9A%3D%3D&video_id=_1j4z9yoBrw&redirect_counter=1&cm2rm=sn-n4vld7e&req_id=bd4becb72413a3ee&cms_redirect=yes&cmsv=e&mh=Be&mip=207.241.231.175&mm=34&mn=sn-a5mlrnek&ms=ltu&mt=1678203908&mv=m&mvi=4&pl=20&lsparams=mh,mip,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRQIgVZUQ2wR_iKfXStR15muwN5eyNMfJTpobsynDlTaQAmYCIQCCWKo-pXY7s-PO_pmRr3Q7dzYtCnYj9mBwtHQ0qytC4A%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "YX5ahuKcYtY",
+      "title": "Finding The Worst Gun in Phantom Forces (Roblox)",
+      "date": "",
+      "game": "Phantom Forces",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YX5ahuKcYtY",
+      "waybackUrl": "https://web.archive.org/web/20200508054106/https://r2---sn-n4v7knls.googlevideo.com/videoplayback?expire=1588938054&ei=5vC0XqTOH8ijkwburryoAg&ip=207.241.231.174&id=o-ACd7YcVG9mBVjnJWrPJKMU5xGEsGDMRuGQCCXy9If1Hs&itag=22&source=youtube&requiressl=yes&mh=MX&mm=31%2C29&mn=sn-n4v7knls%2Csn-n4v7sney&ms=au%2Crdu&mv=m&mvi=1&pl=20&initcwndbps=3167500&vprv=1&mime=video%2Fmp4&ratebypass=yes&dur=944.843&lmt=1540203629790702&mt=1588916384&fvip=2&fexp=23882514&c=WEB&txp=5531432&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=AJpPlLswRgIhAPFcuVJ9jGuhErcZ2lv3_n7yOXn2O2NhY2BxroY7pekIAiEAzpXyylGEJeCxU0tbTuUF3g7xDihb6hyK-OJAOHvGY9k%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=ALrAebAwRQIhAI78B1u7-0FX0PGLVKrNcn29Gq7W1hLuRhMfmWkGI2vHAiBkcjj-97bmjQlDdGmm-x4tODRabPLURLcNzRggiAQnwQ%3D%3D&video_id=YX5ahuKcYtY",
+      "iaUrl": "https://archive.org/details/youtube-YX5ahuKcYtY",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "mlD_STc06DU",
+      "title": "Hilton Hotels (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mlD_STc06DU",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-mlD_STc06DU",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "eWxhf3aBlEA",
+      "title": "Hilton Hotels: 1 Year Later (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eWxhf3aBlEA",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-eWxhf3aBlEA",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "U3p_1E9ln8Q",
+      "title": "How to Break Doomspire Brickbattle (Roblox)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U3p_1E9ln8Q",
+      "waybackUrl": "https://web.archive.org/web/20190502143438/https://r4---sn-n4v7knll.googlevideo.com/videoplayback?id=o-ADReBYgO1frdiP6WH9hqVchTNszIlGZgWkiYmV1HfdIe&itag=22&source=youtube&requiressl=yes&mm=31%2C26&mn=sn-n4v7knll%2Csn-nx5s7n7s&ms=au%2Conr&mv=m&pl=20&ei=7P_KXJOYH9ajkwac0Zq4DQ&initcwndbps=1211250&mime=video%2Fmp4&ratebypass=yes&dur=730.917&lmt=1537627501056667&mt=1556807552&fvip=4&c=WEB&ip=207.241.229.47&ipbits=0&expire=1556829260&sparams=ip%2Cipbits%2Cexpire%2Cid%2Citag%2Csource%2Crequiressl%2Cmm%2Cmn%2Cms%2Cmv%2Cpl%2Cei%2Cinitcwndbps%2Cmime%2Cratebypass%2Cdur%2Clmt&signature=D9575A3103568FCB52D4D8597A375C68D0A9C727.4EE3825CB020D295C4A138B152C24FCBDC8E78C1&key=yt8&signature=",
+      "iaUrl": "https://archive.org/details/youtube-U3p_1E9ln8Q",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "cPj-p6HXrkY",
+      "title": "I Added 100 VIRUSES TO MY Roblox GAME!!!! *LOL*",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cPj-p6HXrkY",
+      "waybackUrl": "https://web.archive.org/web/20200303194928/https://r1---sn-a5mekn7k.googlevideo.com/videoplayback?expire=1583286500&ei=hLReXqT1JJX-kgag2q6oDw&ip=207.241.231.175&id=o-APOrBKNgCRfsshkdc6XCO_qq7tpgvFxQ0plXySGNZ_aB&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ratebypass=yes&dur=721.560&lmt=1537300628578520&fvip=1&fexp=23842630&c=WEB&txp=5531332&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=ADKhkGMwRQIgdezkzPNbS3iv2JRLPgNsIz_5bXDjJEVEhskcVl2rODECIQCiDdKzlSlH_nca_A-zmUCsUHAEyLauwGQ8wYXj2mDyeQ%3D%3D&video_id=cPj-p6HXrkY&redirect_counter=1&cm2rm=sn-n4vlz7e&req_id=9c4d2b914482a3ee&cms_redirect=yes&mm=34&mn=sn-a5mekn7k&ms=ltu&mt=1583264840&mv=m&mvi=0&pl=20&lsparams=mm,mn,ms,mv,mvi,pl&lsig=ABSNjpQwRQIhAPVuOURngEdrJadsPwzyM8LxS8zvTbHpYBP_Yrpjc4VSAiA3CwrTGssHOIq1suIU-R0WvKjEo-MzL7fyTK_bDGp5wA%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "i1tFy4oIyjM",
+      "title": "More Place Roulette (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=i1tFy4oIyjM",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-i1tFy4oIyjM",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "IT6gBVjh7tY",
+      "title": "Natural Disaster Survival: 100+ Players Edition (Roblox)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IT6gBVjh7tY",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-IT6gBVjh7tY",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "uF32q2kPMYM",
+      "title": "Noob With 50 Gifted FUZZY Bees In Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uF32q2kPMYM",
+      "waybackUrl": "https://web.archive.org/web/20210127200640/https://r2---sn-n4v7knl6.googlevideo.com/videoplayback?expire=1611799588&ei=xMcRYLO1ONCnkgaK67DICQ&ip=207.241.225.181&id=o-ADzsizVwbvcGuvVBRXYBtGJwnNWx0RbUJNu50XwMVTxe&itag=22&source=youtube&requiressl=yes&mh=Vf&mm=31%2C29&mn=sn-n4v7knl6%2Csn-n4v7sn76&ms=au%2Crdu&mv=m&mvi=2&pl=20&initcwndbps=2575000&vprv=1&mime=video%2Fmp4&ns=pkgs-WK4AdTjICxvIsYZhE4F&cnr=14&ratebypass=yes&dur=832.203&lmt=1589754594080585&mt=1611777156&fvip=6&c=WEB&txp=5535432&n=lQ3lOOY_F6T67W2t-8aY&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRgIhAKA4BE6pjpGfgWqZ7CR6GAeZxHoMCtYvoU5bT242v5CDAiEAsK0Qx0hCPyiVpc61VxzyJuAhG3CKrxy4I-6B8gICjKs%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIgDCVdxEs6iba1tWfjYrBzON85AF28E1xGQ5-2d7_cLGACIQDmZhkEk9mDMzoSecmZODjLBovlLW04dEk2ERdDyolwNQ%3D%3D&video_id=uF32q2kPMYM",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "zcfdcRd8n6o",
+      "title": "Playing Roblox Games From 2008",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zcfdcRd8n6o",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-zcfdcRd8n6o",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "tsUuZf2ENeE",
+      "title": "Playing Weird Roblox Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tsUuZf2ENeE",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-tsUuZf2ENeE",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "65A4fn0qW7U",
+      "title": "PLAYING WITH ONETT! | Seeing the new items in Action! | Roblox Bee Swarm Simulator(READ DESCRIPTION)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=65A4fn0qW7U",
+      "waybackUrl": "https://web.archive.org/web/20200718172640/https://r2---sn-a5msen7s.googlevideo.com/videoplayback?expire=1595114798&ei=zTATX8DTOKyAsfIPnL-0-A8&ip=207.241.231.174&id=o-AHQCvEK-bh6QoJ-gUwqYXvWkbnQrOP8BWwbez0mHPzbV&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ratebypass=yes&dur=291.990&lmt=1569067166399260&fvip=2&c=WEB&txp=5316222&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRgIhAPBjjNXxWvZG8ILIUnFfJyOT9i17OTu4fAaPSJsEG1reAiEAjjl9mH4pkXkzcDPq_VGcJJqqPG0E7rFFcgTUwEQHtng%3D&video_id=65A4fn0qW7U&redirect_counter=1&cm2rm=sn-n4vll7l&req_id=34d9d5501df4a3ee&cms_redirect=yes&mh=pe&mm=34&mn=sn-a5msen7s&ms=ltu&mt=1595093131&mv=m&mvi=2&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRgIhAOKLyOTGX1IiUNunmfp3NVxS0a0QeSZ2Rckryd0LFe8AAiEA0EmPDi_T-65jKBzhS1C_arjEqK284yCr_ffM0HlEDh0%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "fnu4uLscIDI",
+      "title": "Roblox accidentally made this FREE for 2 MINUTES...",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fnu4uLscIDI",
+      "waybackUrl": "https://web.archive.org/web/20240729160556/https://rr4---sn-vgqsrnes.googlevideo.com/videoplayback?expire=1722290740&ei=1L2nZo2OLZXQlu8P8rPUyQw&ip=173.224.26.229&id=o-AAgKo8vXVWFKFMz-Oz-_fA12diNqSoG1VX6C4UXi_nlk&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&bui=AXc671JFduUQqJ7SlvSr30Zj6uIP_-FptuIlqIOQICaW5KhaUD7KaJvU7ybtF6vcck6lxRZgKSToyuTt&spc=NO7bAbGb87IulLVFLLNCQN8QVq3DRZzDcWMPp1nl_iYuXXmSpnPa21ldEKVMNPg&vprv=1&svpuc=1&mime=video%2Fmp4&ns=SrIvvky0xHJ5kQ4AR-8uL9AQ&rqh=1&cnr=14&ratebypass=yes&dur=493.122&lmt=1665104011963086&c=WEB&sefc=1&txp=5538434&n=55qOzp5p7ddpsg&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AJfQdSswRQIgP1I4kEtgu8REXdddGT0zBhm491tdZTJfK8H0ITELFuICIQDWrEO5z-7Lw5lSysCaNLnoDVlDzWUYfrw8xKYZnK0UkA%3D%3D&video_id=fnu4uLscIDI&cm2rm=sn-oxapo3-vh5e7l,sn-vgqeey7e&rrc=80,80&fexp=24350516,24350518,24350557&req_id=48c8877047faa3ee&redirect_counter=2&cms_redirect=yes&cmsv=e&mh=q5&mm=34&mn=sn-vgqsrnes&ms=ltu&mt=1722268845&mv=m&mvi=4&pl=24&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AGtxev0wRQIhAMBx3CWmVoe56PFewf3dTm7Q8_HYpqm0ZBhNbA0DfiJVAiA1S-aYu7fp34m312Zh44JcEOByHsqsaX1vzNXyljEQmA%3D%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3oHG2hzeRAY",
+      "title": "Roblox Bee Swarm Simulator In Minecraft",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3oHG2hzeRAY",
+      "waybackUrl": "https://web.archive.org/web/20191203081232/https://r2---sn-a5meknlz.googlevideo.com/videoplayback?expire=1575382332&ei=3BjmXYvQMtGTkgaHupmAAg&ip=207.241.231.175&id=o-AO5Zj3uL-TLxDBXYY_vlELRn9uY-UobFUGYIu7WbqlcO&itag=22&source=youtube&requiressl=yes&mime=video%2Fmp4&ratebypass=yes&dur=923.387&lmt=1566596782784184&fvip=2&fexp=9466586,23842630,23860862&beids=9466586&c=WEB&txp=5535432&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=ALgxI2wwRQIhANfAfb0Gq8BXxAjh6-6D3WyAOQD2FM-n8Bgw7BXc1ZvgAiBXr8msSkLeFQWXXDW9sNyWK6HzkyM-Ytapf4FNm2Gzwg%3D%3D&video_id=3oHG2hzeRAY&redirect_counter=1&cm2rm=sn-n4vle7l&req_id=2e4b90711003a3ee&cms_redirect=yes&mm=34&mn=sn-a5meknlz&ms=ltu&mt=1575360686&mv=m&mvi=1&pl=20&lsparams=mm,mn,ms,mv,mvi,pl&lsig=AHylml4wRgIhAMhQ6DffXP4ycSFnJ04r1KbxGWRrNVfh34gISJQjlTy3AiEAksuff3Y25x_dbKl2HLHDdUNfA3lirHvMRW_YOuEX9Wo=",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "p9_O-HTuS7s",
+      "title": "Roblox Deleted a lot of My Clothes",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=p9_O-HTuS7s",
+      "waybackUrl": "https://web.archive.org/web/20210210230305/https://r3---sn-a5msen7z.googlevideo.com/videoplayback?expire=1613019784&ei=KGYkYMC7AdWHkgavzY2QBA&ip=207.241.229.235&id=o-AEsqw9qr4Tvn5lHDUzUZXpzvB0UBNCPB8PXd4u1Pm5m5&itag=22&source=youtube&requiressl=yes&vprv=1&mime=video%2Fmp4&ns=JAUfVmuQz3AhjIlo-Gy9xRwF&cnr=14&ratebypass=yes&dur=147.260&lmt=1610329989900926&fvip=3&c=WEB&txp=5532434&n=aIUTWTgAgDEWal78&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=AOq0QJ8wRQIgG-82ohIRSuOFdN21sCpksKmpfk2HS16PRBMGsm5yHHACIQCkiYJJMbQnsw2--idn2dQCaBqHlmaZSmnZpBh-WXYIyw%3D%3D&video_id=p9_O-HTuS7s&redirect_counter=1&cm2rm=sn-n4ve67s&req_id=d4717a221fada3ee&cms_redirect=yes&mh=D3&mm=34&mn=sn-a5msen7z&ms=ltu&mt=1612998034&mv=m&mvi=3&pl=20&lsparams=mh,mm,mn,ms,mv,mvi,pl&lsig=AG3C_xAwRgIhAM73vkOUwX03AWacvbdFrnULD1vLxTFFszr0j285Z7UZAiEAuJXrzRYiusJQtpN5GiYNHHLtrGLD8MK28N2UrrYuHjk%3D",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "w1tiYk_T7I4",
+      "title": "ROBLOX forum simulator v.1",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w1tiYk_T7I4",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-w1tiYk_T7I4",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "eYSSQS7fx-Y",
+      "title": "Roblox Games From 10 Years Ago",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eYSSQS7fx-Y",
+      "waybackUrl": "https://web.archive.org/web/20200307051413/https://r5---sn-o097znl6.googlevideo.com/videoplayback?expire=1583579637&ei=lS1jXouVMoqGkgaVvY_IDQ&ip=207.241.231.173&id=o-AC6i8j9jSCd3jVLl2tZPwnBgi20rPtQ0HbLZM60Q0gI4&itag=22&source=youtube&requiressl=yes&mm=31%2C29&mn=sn-o097znl6%2Csn-n4v7sn76&ms=au%2Crdu&mv=m&mvi=4&pl=20&initcwndbps=1031250&vprv=1&mime=video%2Fmp4&ratebypass=yes&dur=1236.787&lmt=1576429694439277&mt=1583557944&fvip=5&fexp=23842630&c=WEB&txp=6531432&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cratebypass%2Cdur%2Clmt&sig=ADKhkGMwRQIhAMMNaDvAhqYBUJD096qbBdvhDw8xhietocDJuHVyesc7AiBm4j_1sWew_S0ni0GUjEvXv9yh4nUaQY6To0Ciyz5CLQ%3D%3D&lsparams=mm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=ABSNjpQwRgIhAJ0I3py_-U2GJlIZ-EOdLX1M2_eIxNJwmJm4nbzj-m-WAiEAroV59ZzBUFJL8R8-vzfzZYa_q3HjtylxtYQuHS1Dn_I%3D&video_id=eYSSQS7fx-Y",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "a50CanxQQDE",
+      "title": "ROBLOX Place Roulette",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=a50CanxQQDE",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-a50CanxQQDE",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "fr7B5fI-ilY",
+      "title": "Super Nostalgia Zone (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fr7B5fI-ilY",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-fr7B5fI-ilY",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "8LoqywfoNB4",
+      "title": "Terrible Luck (Roblox Plates of Fate)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8LoqywfoNB4",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-8LoqywfoNB4",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "10_3zW5U88I",
+      "title": "The Bottom of The Front Page (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=10_3zW5U88I",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-10_3zW5U88I",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "pxCmZLuKE2o",
+      "title": "The People of Jailbreak 2 (Roblox)",
+      "date": "",
+      "game": "Jailbreak",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pxCmZLuKE2o",
+      "waybackUrl": "https://web.archive.org/web/20180701081749/https://r5---sn-n4v7knlz.googlevideo.com/videoplayback?initcwndbps=6316250&beids=%5B9466594%5D&ipbits=0&sparams=dur%2Cei%2Cid%2Cinitcwndbps%2Cip%2Cipbits%2Citag%2Clmt%2Cmime%2Cmm%2Cmn%2Cms%2Cmv%2Cpcm2%2Cpl%2Cratebypass%2Crequiressl%2Csource%2Cexpire&mime=video%2Fmp4&pcm2=no&mn=sn-n4v7knlz%2Csn-n4v7sn76&mm=31%2C29&id=o-AO5IhhswZ3ENfDgyTFFtfNPV0XuCzeJ6EpySh1bmXWbs&mv=m&mt=1530432937&ms=au%2Crdu&ei=KI44W66BHoz5_APshYfoCA&ip=207.241.231.175&pl=20&c=WEB&fvip=5&ratebypass=yes&itag=22&expire=1530454664&fexp=23709359&key=yt6&signature=835AEEDA9B164935326C9A485C3D8D0A9D27CE47.9D2FF226E443CE90E34B2F7BC29D3BC16A27AE4A&dur=651.064&source=youtube&lmt=1519274468232525&requiressl=yes&signature=",
+      "iaUrl": "https://archive.org/details/youtube-pxCmZLuKE2o",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "DiqUCif8iA0",
+      "title": "The Removal Of Roblox Guests",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DiqUCif8iA0",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-DiqUCif8iA0",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "qxM04c-j2YE",
+      "title": "Top 10 Spookiest Roblox Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qxM04c-j2YE",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-qxM04c-j2YE",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "xgF2IjkumYs",
+      "title": "WORK AT A PIZZA PLACE COMMENTARY (GOne Wrong)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xgF2IjkumYs",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-xgF2IjkumYs",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "NxplI8pKgA0",
+      "title": "Zero Survivors (Roblox Natural Disaster Survival)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NxplI8pKgA0",
+      "waybackUrl": "",
+      "iaUrl": "https://archive.org/details/youtube-NxplI8pKgA0",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "OHu4PZ-9l5g",
+      "title": "PROMO CODE FOR ROBLOX!!",
+      "date": "2017-06-18",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OHu4PZ-9l5g",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "R5f1J6TOeFA",
+      "title": "ROBLOX is Currently Offline for Maintenance and Upgrades",
+      "date": "2017-08-18",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R5f1J6TOeFA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "TctjxS2CD7Y",
+      "title": "ROBLOX VIRTUAL ITEM CODES REVEALED!!!",
+      "date": "2018-01-11",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TctjxS2CD7Y",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "9_uuC9WhuLs",
+      "title": "ROBLOX HOW TO GET EGGMIN EGG IN EGG HUNT 2018! (The Great Yolktales)",
+      "date": "2018-04-16",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9_uuC9WhuLs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "QxwAV7lvNz8",
+      "title": "MINING SIMULATOR [BLOXY 2018 WINNER]",
+      "date": "2018-06-17",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QxwAV7lvNz8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "vTt__GSk-l0",
+      "title": "MOST OVERPOWERED MINING SIMULATOR CODES! | *LEGENDARY ITEMS* | JUNE 2018 CODES | ROBLOX",
+      "date": "2018-06-17",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vTt__GSk-l0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "v2NTINYb8og",
+      "title": "MOST OVERPOWERED MINING SIMULATOR CODES! | *MYTHICAL ITEMS* | JUNE 2018 CODES | ROBLOX",
+      "date": "2018-06-17",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=v2NTINYb8og",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "zpw41qrraIM",
+      "title": "(CODE + NEW UPDATES) ROBLOX | GÀ DẪN PET ĐI ĐÀO VÀNG| Mining Simulator",
+      "date": "2018-07-03",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zpw41qrraIM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "lpU2NjSFzsc",
+      "title": "(Gamepass) ROBLOX | TẠI SAO LẠI ĐI BỘ TRONG KHI CHÚNG TA CÓ THỂ DỊCH CHUYỂN TỨC THỜI NHƯ SON GOKU ?",
+      "date": "2018-07-03",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lpU2NjSFzsc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "eT9IX-y0G20",
+      "title": "Roblox - Event | Hướng Dẩn lấy Tai Nghe (Incredibles 2 Headphones) - H3G",
+      "date": "2018-07-03",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eT9IX-y0G20",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "tKj79EaKUWg",
+      "title": "How to get audio/music on ROBLOX for FREE!! ROBLOX Tutorial S1E1",
+      "date": "2018-07-05",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tKj79EaKUWg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "1sQjcL7X-BY",
+      "title": "Roblox RainBow Cursor Download December 2016",
+      "date": "2018-07-06",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1sQjcL7X-BY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Z9quBtBrBg0",
+      "title": "|ROBLOX| VOID SCRIPT BUILDER (BEST SCRIPTS)",
+      "date": "2018-09-08",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Z9quBtBrBg0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "QISvHI1Va5A",
+      "title": "✅NEW ROBLOX SCRIPT: AlphaX (Unpatchable) | [OP ROBLOX LUA SCRIPT HUB (op asf)] (20-12) 2017✅",
+      "date": "2018-09-08",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QISvHI1Va5A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Ex0I46Vg7F4",
+      "title": "How to convert scripts to FE for Void Script Builder!",
+      "date": "2018-09-09",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ex0I46Vg7F4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CJMQ1Wq-SMI",
+      "title": "ROBLOX | How To Convert Your Weapons To Be FE Compatible",
+      "date": "2018-09-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CJMQ1Wq-SMI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "691rnRhU2XI",
+      "title": "[INFORMATION] SYNAPSE X - Synapse is Back. How to download? [REVIEW] [10-Nov-18] [ROBLOX]",
+      "date": "2018-12-27",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=691rnRhU2XI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "gbEdWgysj-o",
+      "title": "STEALING SHIRTS AND PANTS! ( 2019 WORKING ) [ Roblox How-To ] (Read Desc)",
+      "date": "2019-02-28",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gbEdWgysj-o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "bdtFEhAmTgw",
+      "title": "New Dungeon Update In Roblox Unboxing Simulator",
+      "date": "2019-05-13",
+      "game": "Simulators",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bdtFEhAmTgw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "mk6PZJCh6tI",
+      "title": "NEW BSS UPDATE RELEASED!! - ROBLOX BSS",
+      "date": "2019-09-13",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mk6PZJCh6tI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "MX1ymhREyZ0",
+      "title": "Roblox BGS Kraken",
+      "date": "2019-09-13",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MX1ymhREyZ0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "CFFZZYUxS4M",
+      "title": "ALL NEW CODES! -🐰 EASTER UPDATE 🐰 | Rebirth Simulator Roblox [🚨UPDATE 9 🚨]",
+      "date": "2020-05-19",
+      "game": "Simulators",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CFFZZYUxS4M",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "kzJ3nQeKZIM",
+      "title": "ROBLOX FIX: \"This game may not function as intended\"",
+      "date": "2020-05-27",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kzJ3nQeKZIM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Z0mnDW7NRgY",
+      "title": "[ROBLOX] Script Builder: Rick Roll script! (Script in description)",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Z0mnDW7NRgY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "TUmEG3xSPjQ",
+      "title": "ROBLOX - ScriptBuilder (RickRoll Script)",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TUmEG3xSPjQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "4GFMbe52Qus",
+      "title": "ROBLOX Rick Roll",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4GFMbe52Qus",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "PPGJozOg1Kg",
+      "title": "Roblox Rickroll Song",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PPGJozOg1Kg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "5sKPnaD37Bw",
+      "title": "ROBLOX RICKROLL TROLLING",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5sKPnaD37Bw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Yhl8Rr5GXfg",
+      "title": "So Roblox decided to rick roll us in 2020.. (Roblox Voice - Technical Test)",
+      "date": "2020-08-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Yhl8Rr5GXfg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "TLOGkuGKBrQ",
+      "title": "How to get the SECRET BADGE in HOME TYCOON 2.0 | Roblox",
+      "date": "2020-09-01",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TLOGkuGKBrQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3w-2gUSus34",
+      "title": "Roblox Death Sound (Oof) - Sound Effect (HD)",
+      "date": "2020-09-23",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3w-2gUSus34",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "RHVCKFdHJD0",
+      "title": "[EVENT] How to get the HOW TO PROGRAM BASIC HAT in BEE SWARM SIMULATOR (READY PLAYER TWO!) | Roblox",
+      "date": "2020-12-09",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RHVCKFdHJD0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "AmON_BkbCIM",
+      "title": "[TUTORIAL] How to Get \"How to Program BASIC\" Book - Roblox Ready Player Two Event",
+      "date": "2020-12-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AmON_BkbCIM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Av6q-b1RLgg",
+      "title": "ROBLOX READY PLAYER TWO - Hướng dẫn lấy vật phẩm Rick's Boom Box",
+      "date": "2020-12-09",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Av6q-b1RLgg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "dz49umh6PLQ",
+      "title": "How To Change Your Display Name on Roblox! (FOR FREE!)",
+      "date": "2021-04-24",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dz49umh6PLQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "V1wg_Ajjz-k",
+      "title": "Roblox - Glitch Này Giúp Mình Mở Trứng Siêu Tốc Trong Mining Simulator 2!",
+      "date": "2022-06-13",
+      "game": "Mining Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V1wg_Ajjz-k",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "bwmx_v1hpRk",
+      "title": "bee swarm 6 your first hours at bee swarm test realm",
+      "date": "2023-01-10",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bwmx_v1hpRk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Oitrg_K9z60",
+      "title": "how to play pet simulator x parody in short amount of time before it gets deleted",
+      "date": "2023-01-10",
+      "game": "Simulators",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Oitrg_K9z60",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "REZ-_T2TU94",
+      "title": "BI HUỲNH TẠO TẤT CẢ MUTATION CHO CÂY GRAND TOMATO 567KG PHÁ ĐẢO GROW A GARDEN",
+      "date": "2025-08-04",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=REZ-_T2TU94",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "0tJXiYdEIF4",
+      "title": "HOW TO GET A FREE STAR EGG IN ROBLOX BEE SWARM SIMULATOR! *EASY*",
+      "date": "2026-01-28",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0tJXiYdEIF4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "PKeYdU_2c-g",
+      "title": "\"Going Higher and Higher\" Roblox, Bubble Gum Simulator - (Original Soundtrack) by BSlick",
+      "date": "",
+      "game": "Bubble Gum Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PKeYdU_2c-g",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "jsF_YtIU0CE",
+      "title": "#1 Bee Swarm Simulator Player - Unique New Code - SDMittens",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jsF_YtIU0CE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "9idPJSitZjs",
+      "title": "*NEW* Getting WORLD RECORD Stickbug Score w/ No1 e_lol  | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9idPJSitZjs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "A4ecG8sehpE",
+      "title": "*NEW* GIANT SNOW BEAR LEAKED! - Bee Swarm Simulator Test Server",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A4ecG8sehpE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "2Og33eiOLPE",
+      "title": "*NEW* GUMMY SATELLITE & DONATING *GIFTED* MYTHIC EGG (too op) | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2Og33eiOLPE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "q7hQItowwXU",
+      "title": "*NEW* NEXT UPDATE CLUE, FINAL QUEST FREE TICKETS!! | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=q7hQItowwXU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "UvdVKglif5A",
+      "title": "*New* Opening Gift Boxes 1-9 - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UvdVKglif5A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "U7dhTP34p8o",
+      "title": "*New* Ticket Farming Guide! 200+ Tickets a Day! Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U7dhTP34p8o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "wGr5VBFel5k",
+      "title": "*NEW* UPDATE ITEM LEAKS (New Fields + Beequips?) | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wGr5VBFel5k",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "VzfT04CCYsA",
+      "title": "*UPDATE* New OP Flawless Bee Unlocked! World 9 - Bee Sim Roblox",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VzfT04CCYsA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "uMbAqvrNp20",
+      "title": "1 HIVE, 50 GIFTED SPICY BEES! Roblox Bee Swarm Simulator Test Realm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uMbAqvrNp20",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "8NVF3IDnfQ0",
+      "title": "10 Weirdest ROBLOX Hacking Incidents",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8NVF3IDnfQ0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "lp0gfJnjRSw",
+      "title": "100 Billion Honey! - SDMittens - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lp0gfJnjRSw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "dzloAzCE8Nw",
+      "title": "101st capture commando chick",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dzloAzCE8Nw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "RzhBCOjSq1o",
+      "title": "13 Best Roblox Horror Games for 2020 - 2021 (Roblox Horror games)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RzhBCOjSq1o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "zMbfdENz4Rs",
+      "title": "200th brown bear|bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zMbfdENz4Rs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "opue48n9rKc",
+      "title": "3t gummy star! bee swarm simulator.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=opue48n9rKc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_ooExpZ7oOE",
+      "title": "3x Tunnel Bear Loot",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_ooExpZ7oOE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "yd_9Dj__Uno",
+      "title": "42 Hive Slots! WOW - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yd_9Dj__Uno",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "n_YG4LKpxjg",
+      "title": "7T Coconut Field Boost + 600B Gummy Star in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=n_YG4LKpxjg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "agDB9HGfELw",
+      "title": "8 wierd sound effects in roblox bee swarm simulator!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=agDB9HGfELw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "03EdpD8xtdQ",
+      "title": "[NEW] *OP* THE SUPREME SATURATOR *UNLOCKED* Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=03EdpD8xtdQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "wNGS467VCno",
+      "title": "[OLD]♫🐝All Bee Swarm Simulator songs🐝♫",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wNGS467VCno",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "eNRkamtV6EA",
+      "title": "A New Beginning | Bee Swarm Simulator (#1)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eNRkamtV6EA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "w2O_-CfydOo",
+      "title": "A normal day in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w2O_-CfydOo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "kDsbY7g05vU",
+      "title": "A pro glitch when fighting stick bug at mountain top.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kDsbY7g05vU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "e1D9SJrW2Ec",
+      "title": "A Special Surprise in Bee Swarm Simulator :)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e1D9SJrW2Ec",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "rMOY5MRWi7k",
+      "title": "AFKing in Bee Swarm be like",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rMOY5MRWi7k",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "K17Hp5m1jWo",
+      "title": "All Supreme Star Amulet Passive! Mythic Meteor Shower! - Bee Swarm Simulator Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=K17Hp5m1jWo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3SeF3AP4_Oo",
+      "title": "All the Bee Swarm Simulator Youtubers are Here Part 2!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3SeF3AP4_Oo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "J5SbE770S6Y",
+      "title": "ALL THE LEAKED READY PLAYER 2 EVENT SOUND EFECTS IN Bee Swarm Simulator!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=J5SbE770S6Y",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Di33yHWSLMI",
+      "title": "All your bee swarm nostalgia in ONE Video",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Di33yHWSLMI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "9nYJhLcky-I",
+      "title": "All your Bee Swarm Simulator Pain in One More Video.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9nYJhLcky-I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CsTv4Cbwb6o",
+      "title": "All your Roblox Bee Swarm Simulator nostalgia in ONE video....",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CsTv4Cbwb6o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "_4eygl6GYIc",
+      "title": "Ant Challenge with Lyrics - Bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_4eygl6GYIc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Kb4tgdOGiPg",
+      "title": "Ant Challenge Without Any Bees?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Kb4tgdOGiPg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WUDKrq8iNJk",
+      "title": "APHIDS! - TEST REALM - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WUDKrq8iNJk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "53qwK2dkJDY",
+      "title": "arsenal april fools is CURSED... (Arsenal Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=53qwK2dkJDY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "-Aaol6V-si4",
+      "title": "Beating Coconut Crab with CHEAPEST ITEMS from the Game",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-Aaol6V-si4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "E05o21i7TuE",
+      "title": "Becoming the Most UNLUCKIEST Player in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=E05o21i7TuE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "4_VUOQgMio8",
+      "title": "Bee Swarm (Test Realm) (How To Get Good Under 1 Hour) (Vol. 1)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4_VUOQgMio8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "YeZsfQMyCu8",
+      "title": "BEE SWARM DIAMOND MASK = DIAMOND DRAIN + HUGE CONTAINER SPACE! | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YeZsfQMyCu8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "DgZtrm_5xmo",
+      "title": "bee swarm sim doing mondo chick in 1 minute and 2 seconds no sting er or oil or tropical drink",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DgZtrm_5xmo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "iGtk2_0KFms",
+      "title": "Bee Swarm Simulator - (Gifted Ability) Pollen Haze Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iGtk2_0KFms",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "NDYa0FbnYiw",
+      "title": "Bee Swarm Simulator - Beesmas Cheer Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NDYa0FbnYiw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "d0yeZ5HD8II",
+      "title": "Bee Swarm Simulator - BIG Rose Field Boost (Huge pollen text)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=d0yeZ5HD8II",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WmP9I1tHh9A",
+      "title": "Bee Swarm Simulator - Breaking The Game With 250+ Bees?!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WmP9I1tHh9A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_ndk6PDbqvo",
+      "title": "Bee Swarm Simulator - Festive Cheer Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_ndk6PDbqvo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "FaZ7qIZfjsw",
+      "title": "Bee Swarm Simulator - Mythic Bee Acquired Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FaZ7qIZfjsw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "5eLLIgOpAvE",
+      "title": "Bee Swarm Simulator - Mythic Meteor Shower Announcement Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5eLLIgOpAvE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "X3upZAWWwxQ",
+      "title": "Bee Swarm Simulator - Mythic Meteor Shower Background Noise Sound Effect",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=X3upZAWWwxQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "6XLrhXQ1EI0",
+      "title": "Bee Swarm Simulator - Scorching Star",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6XLrhXQ1EI0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "EuTlN_OKo_8",
+      "title": "Bee Swarm Simulator - Which Hive Color Should You Choose?",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EuTlN_OKo_8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "BX6eKwMpHVs",
+      "title": "BEE SWARM SIMULATOR /DONATING 1000 TROPICAL DRINKS !?",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BX6eKwMpHVs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "ZZ68CHB9iiQ",
+      "title": "bee swarm simulator a look inside the coconut crab cave",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZZ68CHB9iiQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "qQl0YTZ-ZJ0",
+      "title": "BEE SWARM SIMULATOR BEESMAS TUNNEL BEAR HACK - HOW TO CRUSH THE TUNNEL BEAR DURING BESMAS",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qQl0YTZ-ZJ0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Copnr-voY30",
+      "title": "Bee Swarm Simulator BEESMAS Wrap-Up | Bee Swarm Simulator Code | 50 Super Smoothies",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Copnr-voY30",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "p34dxgfTufM",
+      "title": "Bee Swarm Simulator Coconut Crab Glitch!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=p34dxgfTufM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "YaU11HmkRcc",
+      "title": "Bee Swarm Simulator Cursed Images #1",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YaU11HmkRcc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WP_qojzTI40",
+      "title": "BEE SWARM SIMULATOR DONATING 1000 GLUE",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WP_qojzTI40",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "6PD_aadU86w",
+      "title": "BEE SWARM SIMULATOR DONATING 666 OILS TO THE WIND SHRINE?!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6PD_aadU86w",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "vwp5ciqV_s4",
+      "title": "Bee Swarm Simulator EXTRA CURSED IMAGES",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vwp5ciqV_s4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "UXD1ZYMuThg",
+      "title": "Bee swarm simulator frog fest",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UXD1ZYMuThg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "ffwZhOe7ouc",
+      "title": "Bee Swarm Simulator LIVE grinding",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ffwZhOe7ouc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "y85iq9-Hczw",
+      "title": "BEE SWARM SIMULATOR MYTHIC BEE SILVER EGG",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y85iq9-Hczw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "7hOKrlux7_8",
+      "title": "BEE SWARM SIMULATOR NOOB TO PRO.... BUT I HAVE A 2 HOUR TIME LIMIT! - Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7hOKrlux7_8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "35Xshfhg0x0",
+      "title": "Bee Swarm Simulator Physics be Like..",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=35Xshfhg0x0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Vtz69DdiUPw",
+      "title": "Bee swarm simulator red cannon broken",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Vtz69DdiUPw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "yU07qxi1phI",
+      "title": "Bee Swarm Simulator Switched To Red Hive",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yU07qxi1phI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "9HxNCsUtX5M",
+      "title": "Bee Swarm Simulator Test Realm - Mountain Top Boosting, made 30b!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9HxNCsUtX5M",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "g4LWFCmnUWo",
+      "title": "Bee Swarm Simulator | Chicks, But if you close your eyes...",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=g4LWFCmnUWo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "wMP9tnCEi2c",
+      "title": "Bee Swarm Simulator: Expectations vs Reality",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wMP9tnCEi2c",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "JIu-5PnSXic",
+      "title": "Beesmas Bee Swarm Simulator Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JIu-5PnSXic",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "JbWnUnpgZ6c",
+      "title": "Big Update! Secret Areas! New Boss! New Bees! New Field and More! - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JbWnUnpgZ6c",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "GMelb8YfD-I",
+      "title": "Blue Hives Sucks! Bee swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GMelb8YfD-I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "LSlkT8lrxd8",
+      "title": "BSS mod testing 👀",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LSlkT8lrxd8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "J6NK44sPFl8",
+      "title": "But If You Close Your Eyes (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=J6NK44sPFl8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Q8MDDZzLYts",
+      "title": "But if You Close Your Eyes (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Q8MDDZzLYts",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "H-x5_wrjf2w",
+      "title": "But if you close your eyes (Bee swarm simulator) #shorts",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=H-x5_wrjf2w",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "8xxXqdkFR1I",
+      "title": "But If You Close Your Eyes [ROBLOX Arsenal]",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8xxXqdkFR1I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "HA1N7yqFMh0",
+      "title": "but if you close your eyes bee swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HA1N7yqFMh0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "pRThUvOz3ig",
+      "title": "But if you close your eyes... (Roblox Winning Smile)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pRThUvOz3ig",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "RD3DHEqViwo",
+      "title": "Buying new petal wand and coconut backpack in Bee Swarm Simulator [Roblox]",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RD3DHEqViwo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "KBs3JZwab18",
+      "title": "Buying the Supreme Saturator and the Coconut Canister!! (OVERPOWERED)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KBs3JZwab18",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "z744-0CCXcQ",
+      "title": "CABBAGE BACKPACK CONFIRMED?!?!? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=z744-0CCXcQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "NLvkeZxV0_0",
+      "title": "Can I Summon 2 Stick Bug at The Same Time?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NLvkeZxV0_0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "QmBF4gZg-Gc",
+      "title": "Car Crushers 2 trailer",
+      "date": "",
+      "game": "Simulators",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QmBF4gZg-Gc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "y-13UVnvIZc",
+      "title": "Cave Monster! - Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y-13UVnvIZc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "U4M82yvcfQs",
+      "title": "chaos at void script builder",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U4M82yvcfQs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "aY7l9J7PYes",
+      "title": "Chick Boss! Completed Egg Hunt Mission For Bee Swarm Simulator New Update!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aY7l9J7PYes",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "ZLTQAtse6u4",
+      "title": "Classic Versions of Popular Roblox Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZLTQAtse6u4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "L8hDZPIEkh8",
+      "title": "Completing \"Honey Bees Honey Wreath?\" Roblox Bee Swarm Simulator!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=L8hDZPIEkh8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "yHpXiQF9B54",
+      "title": "Completing All Field Masteries (World First) - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yHpXiQF9B54",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "gd72gXiGUR8",
+      "title": "Completing BBM's Quest! Activating Naughty List! + 49th Hive Slot! - Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gd72gXiGUR8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "rFT8fjKHXqs",
+      "title": "Completing Onett's last quest - Bee Swarm Simulator | Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rFT8fjKHXqs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "ONc6v8FLQWg",
+      "title": "Completing the FIRST Onett quest in Bee Swarm Simulator!!!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ONc6v8FLQWg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "XEs4kMPTU9I",
+      "title": "Crafting Coconut Clogs - Bee Swarm Simulator | Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XEs4kMPTU9I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "QFiOQJJOr7o",
+      "title": "Crazy Onett did something bad in bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QFiOQJJOr7o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "7L_IxKqlK5s",
+      "title": "cursed bee swarm images plays over gummy bee tune song",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7L_IxKqlK5s",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "stv7VjrYdr0",
+      "title": "Debug Sprout Server-Wide Event! [2021] - Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=stv7VjrYdr0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "e5ZGHylzZy0",
+      "title": "Defeat LV20 SNOWBEAR,DONE BBM,OPEN 14 GIFT -Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e5ZGHylzZy0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CkAfjG0douU",
+      "title": "Defeating Stump Snail for the first time - Bee Swarm Simulator | Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CkAfjG0douU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Xo7KxJZJSiM",
+      "title": "Do Not Do This on Your Bees | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Xo7KxJZJSiM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "UJnnDV3bo1E",
+      "title": "Doing Your Flee The Facility Challenges (Roblox)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UJnnDV3bo1E",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "o705jUdzs4c",
+      "title": "Donate Cloud Vial x40 in Bee Swarm Simulator Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=o705jUdzs4c",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "8OWxV_oKZ28",
+      "title": "e_lol (top 1 honeymaker!!!) is a GIRL!!!?!??!?",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8OWxV_oKZ28",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "MB7kiDaKU5s",
+      "title": "e_lol delete Video New Tops Snow Bear - e_IoI Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MB7kiDaKU5s",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "72hj2Erw5ss",
+      "title": "Easiest way to kill the king beetle (Bee swarm simulator)(Roblox)(i got my 1st mythic bee)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=72hj2Erw5ss",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "75a520rp640",
+      "title": "Event Bee Sound/ Legendary Bee/Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=75a520rp640",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "2wlOEAIa0EI",
+      "title": "Every Hat Accessories in Bee Swarm Simulator | Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2wlOEAIa0EI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "R7s_dPDBoxM",
+      "title": "Every Type of Bee Swarm Simulator Player in 41 Seconds or Less",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R7s_dPDBoxM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "DUchMu2cVsQ",
+      "title": "Fast Honey Farming Guide! Tips for Quick Midgame Progression! + Boost - Roblox Bee Swarm Simulator.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DUchMu2cVsQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "E2IMoMSRZHs",
+      "title": "Feeding my Spicy Bee ONE Strawberry in Bee Swarm Simulator..",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=E2IMoMSRZHs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "abA6tpax7V4",
+      "title": "Finding The \"Best\" Game in Roblox",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=abA6tpax7V4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "k1rVRTnvJsA",
+      "title": "Flight Line Flight Sim- How GOOD Can A Roblox Flight Simulator Be?",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=k1rVRTnvJsA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "g_CsFnmKMIA",
+      "title": "FREE BEE SWARM SIMULATOR VIP SERVERS! (2018)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=g_CsFnmKMIA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "8pBaAZ9E14s",
+      "title": "Getting e_lol a lump of coal beequip! Bee swarm simulator.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8pBaAZ9E14s",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "OtoNO6bdn9Q",
+      "title": "Getting the LUCKIEST Mutation in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OtoNO6bdn9Q",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "MFFfw7iT8MU",
+      "title": "GETTING THE OP GIFTED TADPOLE BEE IN ROBLOX BEE SWARM SIMULATOR",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MFFfw7iT8MU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "VQIb-Kqz3Os",
+      "title": "Getting the RAREST Jelly Beans TWICE in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VQIb-Kqz3Os",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "q5NlG5ML80s",
+      "title": "Gifted Bee Sound/Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=q5NlG5ML80s",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "5urX7lz0iOo",
+      "title": "Gifted Mythic bee from royal jelly!!! - Roblox Bee Swarm Simulator (READ THE DESCRIPTION)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5urX7lz0iOo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "aHRbO7LENik",
+      "title": "Going Super Saiyan Mode in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aHRbO7LENik",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "P6yDuGy2f9E",
+      "title": "Goodbye beesmas",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=P6yDuGy2f9E",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CmMbCWYm-V8",
+      "title": "Gotta Go Fast! (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CmMbCWYm-V8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "OjY6l4qdqlg",
+      "title": "Guiding Star on Coconut Field - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OjY6l4qdqlg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "O0ViYDP__3k",
+      "title": "Gummy bee claim sound",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=O0ViYDP__3k",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "6QiBtxXzU9o",
+      "title": "Gummy Siege Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6QiBtxXzU9o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "zF7AvTJsUD4",
+      "title": "Gummy Star + Scorching star + pop star - bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zF7AvTJsUD4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "t6VhQiN75EU",
+      "title": "HAPPY BIRTHDAY BEE GAME | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=t6VhQiN75EU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "k-Ml7Q2DAl8",
+      "title": "How do mobile play even ladder flick in tower of hell",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=k-Ml7Q2DAl8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "fLR23ygbsG0",
+      "title": "How I beat a bee swarm world record! (Biggest boost without market and buffs)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fLR23ygbsG0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "0hnRqKQMoDQ",
+      "title": "How I Made 200,000 ROBUX In 4 HOURS",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0hnRqKQMoDQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "gyx_oDUGq88",
+      "title": "How I make 1 Trillion honey everyday?--Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gyx_oDUGq88",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "vkYylruRz0E",
+      "title": "How I make 35+ *BILLION* honey EVERY BOOST! Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vkYylruRz0E",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "7fSA_ZdxowQ",
+      "title": "How Much Has My Game Made in 1 Week.. (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7fSA_ZdxowQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "59Neku8E_Gc",
+      "title": "How Roblox can FIX Display Names",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=59Neku8E_Gc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "ZPAQz_Z8m8s",
+      "title": "How TDS Pros act playing with a Noob in TDS (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZPAQz_Z8m8s",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "csXL4VI42A0",
+      "title": "How to ALWAYS get *RARE* Items from Memory Match in Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=csXL4VI42A0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "50al82IglJc",
+      "title": "How To Boost | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=50al82IglJc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "RAHVq0hCcyU",
+      "title": "How to Fail at Murder Mystery 2 (Roblox)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RAHVq0hCcyU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "OqZY27GhFCM",
+      "title": "How to Farm Pineapples/Enzymes Fast - 50,000 Pineapples an Hour! - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OqZY27GhFCM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "-nmzn5bRpzc",
+      "title": "HOW TO GET A TON OF TREATS FAST IN BEE SWARM SIMULATOR",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-nmzn5bRpzc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "-fAAiTU970c",
+      "title": "How to Get Banned on Roblox in 5 Minutes",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-fAAiTU970c",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "5Ew_lZH2XWc",
+      "title": "How to Get Glue FAST! Free Daily Glue! - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5Ew_lZH2XWc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "iXA97dalo80",
+      "title": "How to get honey mask fast? Bee swarm - Helping my wievers #2",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iXA97dalo80",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "pdcJqNLvrT8",
+      "title": "How to get oofed by Onett Part#2 (Bee Swarm Simulator)!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pdcJqNLvrT8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1xxk9VMSRPA",
+      "title": "How to glitch into Ant Challenge - Bee Swarm Simulator.",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1xxk9VMSRPA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Py6gxlHq-Xw",
+      "title": "How to make 250 Trillion Honey a day with e_lol - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Py6gxlHq-Xw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_dS1AvJT78I",
+      "title": "How To Make Billions of Honey In Just Three Minutes Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_dS1AvJT78I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "K6q26gPXOE0",
+      "title": "How to make BILLIONS of honey per boost!   Bee Swarm Simulator 🍯 🐝",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=K6q26gPXOE0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "sytqhG3e5fc",
+      "title": "HOW TO MAKE ROBUX ON ROBLOX (2023)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=sytqhG3e5fc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "RPjaw-RYOj4",
+      "title": "How to use Onett's Honey Hammer!/Infinite Event Bees - Bee Swarm Simulator Sandbox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RPjaw-RYOj4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "sM_y-K2ko50",
+      "title": "i bet you 100k robux you can't do this (Roblox Arsenal)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=sM_y-K2ko50",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "gih26cVqJMU",
+      "title": "I decided to speedrun Bee Swarm Simulator and regretted my decision instantly",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gih26cVqJMU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "mwjHFz5yb5o",
+      "title": "I FOUND A ROBO APHID :O - playing a roblox bee swarm simulator leak game!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mwjHFz5yb5o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "CXn8uWV6buU",
+      "title": "I GOT A *GIFTED SPICY BEE* FROM A ROYAL JELLY!!!!!!!!! (Bee swarm sim)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CXn8uWV6buU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_gjY1xRtXL4",
+      "title": "I got chased by blue backpackers [Bee Swarm Simulator]",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_gjY1xRtXL4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "vmLC0ShJOHo",
+      "title": "I got MURDERER and SHERIFF at the same time in MM2... (WHAT?)",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vmLC0ShJOHo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CDCNE4S0OBI",
+      "title": "I Havent Played This 🐝 Game In MONTHS! (Roblox 🐝 BEE SWARM Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CDCNE4S0OBI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "w_SlAk5noac",
+      "title": "I made 1 billion honey! (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w_SlAk5noac",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "oobXajts8r0",
+      "title": "I Scripted Your Funny Roblox Ideas.. (Insane)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oobXajts8r0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "V3CnaVUMpPE",
+      "title": "I SPENT 2.2 TRILLION ON 50TH MAX BEE SLOT! | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V3CnaVUMpPE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "mg0HP2DXwIk",
+      "title": "I SWITCHED TO WHITE HIVE | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mg0HP2DXwIk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "FqiJWd_RcD8",
+      "title": "If Every ROBLOX Game Only Had One Server",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FqiJWd_RcD8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "trrrUXZp25o",
+      "title": "If You Couldn't Logout Of ROBLOX",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=trrrUXZp25o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "ef2ofUVd41k",
+      "title": "Journey to Diamond Mask #2 (47th HIVE SLOT AND MORE!) | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ef2ofUVd41k",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "jwCm3QIbLa4",
+      "title": "Journey To Fuzzy/Guiding Star Hive #4 Finishing All Panda Bear Quests | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jwCm3QIbLa4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "r1Hwkb0iidQ",
+      "title": "Kill Stump Snail with blue backpack and playing with subs",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=r1Hwkb0iidQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "dEZ8qEEPdpo",
+      "title": "Killing All The Bosses In Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dEZ8qEEPdpo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "e55Nu9w0Uxs",
+      "title": "Killing rage aphid !!! bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e55Nu9w0Uxs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "fiEy8KacFv4",
+      "title": "killing stump snail in 1 minute - bee swarm simulator test",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fiEy8KacFv4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "zeAv-6bralo",
+      "title": "Leveling my vicious bee to lvl 12 to defeat the coconut crab",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zeAv-6bralo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "aR9VfxtqTJ0",
+      "title": "lol windy bee",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aR9VfxtqTJ0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "a7vHGgVWCwE",
+      "title": "Lots of (BAD) Luck | Bee Swarm Simulator (#3)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=a7vHGgVWCwE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "P7T93CFYTJI",
+      "title": "luck in bee swarm simulator be like...",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=P7T93CFYTJI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "p1YOcfWv_ag",
+      "title": "Luckiest BGS Server in Roblox History.",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=p1YOcfWv_ag",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "NBYi5BlVQKs",
+      "title": "LUCKIEST EVER TUNNEL BEAR DROP ( 2 EGGS)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NBYi5BlVQKs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "mNiT-o6bnl4",
+      "title": "LVL 14 STICKBUG!! | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mNiT-o6bnl4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "6aejkBTCIKc",
+      "title": "Making a White Hive + Getting Gummy Star + Star Saw in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6aejkBTCIKc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "p1oh8R8urNI",
+      "title": "Minecraft Ripoffs in Roblox 2",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=p1oh8R8urNI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "rOjI2BDYDQ8",
+      "title": "More bee swarm cursed images *still loud*",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rOjI2BDYDQ8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "2h8fyt__sQU",
+      "title": "MrMocito joins my Bee Swarm Simulator server",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2h8fyt__sQU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "zAFQ06drjKA",
+      "title": "My first amulet event bee and star egg Bee Swarm simulator noob to pro part 6",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zAFQ06drjKA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "njP8LPPriEI",
+      "title": "My Reaction Lisa Gaming Roblox Got Banned : )",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=njP8LPPriEI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "JG1PZ1qudXA",
+      "title": "Mythic egg boi....(Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JG1PZ1qudXA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CujofQGxc10",
+      "title": "Mythic Egg from Brown Bear and Riley Bee Gifted Gold Egg! + BBM Progress! Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CujofQGxc10",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3HtCQCFk1W0",
+      "title": "Never Gonna Give You Up but it's recreated on Roblox",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3HtCQCFk1W0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "rU8OaGzHDS4",
+      "title": "NEW 'GUMMY STAR' SUPREME AMULET TEST REALM! | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rU8OaGzHDS4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "4p30KL7JR1Y",
+      "title": "NEW 'SCORCHING STAR' SUPREME & 666 TRILLION REWARD!? | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4p30KL7JR1Y",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "AP8Vsu9RAQ4",
+      "title": "NEW COMPETITION IN BEE SWARM SIMULATOR (TEST REALM) - 3 NEW CODES  - Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AP8Vsu9RAQ4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "qSov89_BV74",
+      "title": "NEW OP PASSIVE! Star Saw! Its Crazy Good! - Bee Swarm Simulator Test Server",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qSov89_BV74",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "CjmrqBWR8qI",
+      "title": "Noob to pro getting my first supreme sprout/amulet |Bee swarm Simulator Part 2|",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CjmrqBWR8qI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_Ag7nbFkZTk",
+      "title": "Noob With 4 Mythic Bees! Made 100 Million Honey - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_Ag7nbFkZTk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "EQ4hitim-XA",
+      "title": "Noob With 50 Gifted TADPOLE Bees In Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EQ4hitim-XA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "SJC_5M1PXaA",
+      "title": "Nymph Call Music (Stick Bug Amulet Custom Passive)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SJC_5M1PXaA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "HsaEoZbX4g4",
+      "title": "Old Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HsaEoZbX4g4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1-AXr5rOeao",
+      "title": "OM.. FIRST ON DAILY HONEY LEADERBOARD AND DAILY WHITE! ROBLOX BEE SWARM SIMULATOR",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1-AXr5rOeao",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Ld7GB_uQsLw",
+      "title": "Onett Be like | Bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ld7GB_uQsLw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_cyMR1hE-WE",
+      "title": "ONETT LOOKING FOR 3D MODELER MORE UPDATES???? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_cyMR1hE-WE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "3gbF0NXE9Rk",
+      "title": "Onett's real hive has a secret bee... | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3gbF0NXE9Rk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "WyEYxqXLa7U",
+      "title": "ONETTS NEW GROUP AND NEW CODE! | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WyEYxqXLa7U",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "83Kp0RDqtgI",
+      "title": "Onetts Secret Field! Purple Potion bee Quest? - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=83Kp0RDqtgI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "MaJ7Ks6uWH8",
+      "title": "Only bee swarm SIMULATOR fans will know this meme lol (roblox)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MaJ7Ks6uWH8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "jWSfSub7CnM",
+      "title": "OP in 1 *HOUR* using only CODES! | Bee Swarm Simulator Test Realm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jWSfSub7CnM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "57n0qHRb7dY",
+      "title": "pay to win be like (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=57n0qHRb7dY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "phQmSjG6ADk",
+      "title": "Playing Bee Swarm Simulator with Onett!",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=phQmSjG6ADk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1LRr46HmcGw",
+      "title": "Playing My Old Roblox Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1LRr46HmcGw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "4a4qgiG-R28",
+      "title": "Playing Tower of Hell with the GOOSE VIRUS?!",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4a4qgiG-R28",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "itsWlIfUDr0",
+      "title": "Playing With *WORLD* NO 1 GUMADEN For DIAMOND STICK BUG AMULET! | Roblox Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=itsWlIfUDr0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "PL3PvTGzVu0",
+      "title": "Playing With SDMittens! Top Leaderboard! - Bee swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PL3PvTGzVu0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "nmaY27s7R2Q",
+      "title": "POV: It's Your First Time Playing Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nmaY27s7R2Q",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "rUoIDfYQH5A",
+      "title": "POV: It's Your First Time Playing Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rUoIDfYQH5A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1bKjYqQVMog",
+      "title": "POV: The Game Saves You From Windy Bee in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1bKjYqQVMog",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "PGJcONs7bCc",
+      "title": "POV: You Do an Ant Challenge (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PGJcONs7bCc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "swJwgygHG-8",
+      "title": "POV: You Lag During a Boost in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=swJwgygHG-8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "yRo3jDhLhjM",
+      "title": "POV: You meet a Blue Backpack (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yRo3jDhLhjM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "GUv00eifCN8",
+      "title": "Quest Rewards in Bee Swarm Simulator be Like..",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GUv00eifCN8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "ytBKQdFfak0",
+      "title": "RBLX04 vs Super Nostalgia Zone vs RETROBLOX",
+      "date": "",
+      "game": "Classic & Popular Games",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ytBKQdFfak0",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "U-au8BQ4LG4",
+      "title": "Reacting to the LUCKIEST Bee Swarm Players..",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U-au8BQ4LG4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "3I19jccaoXU",
+      "title": "Red Backpack Kills Coconut Crab :o",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3I19jccaoXU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "f1nN4ND-HyU",
+      "title": "Rick Astley plays Roblox",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=f1nN4ND-HyU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "-tgK2TFikmg",
+      "title": "Rick Astley Plays Roblox (Pembroke Pines)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-tgK2TFikmg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "3kd_wYzbOZs",
+      "title": "Roblox \"AFK Until Someone Donates\" Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3kd_wYzbOZs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "GnAwg-1qQfs",
+      "title": "Roblox - Free admin \" :spin all & :spin others \"",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GnAwg-1qQfs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "rduBn8viB8A",
+      "title": "Roblox - Free admin \":speed all 0\"",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rduBn8viB8A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "pq_sox9OSG4",
+      "title": "ROBLOX - New OP Code in the Public Test Realm!",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pq_sox9OSG4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "EEMmXrb4tUU",
+      "title": "Roblox ads",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EEMmXrb4tUU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "CDIgQAIb3TE",
+      "title": "Roblox Advertisements 3",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CDIgQAIb3TE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "rcDKB20K_WE",
+      "title": "Roblox Bee Swarm Simulator Donating 33333 Basic Eggs",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rcDKB20K_WE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "MMvMrF4J17U",
+      "title": "ROBLOX Bee Swarm Simulator Memes 1",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MMvMrF4J17U",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "PAKx9GoFeSE",
+      "title": "Roblox Display Name Chaos",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PAKx9GoFeSE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "sej1j_tE3cg",
+      "title": "Roblox Noob OS (2019 Edition)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=sej1j_tE3cg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "bPr_NluR954",
+      "title": "Roblox Paid Access Event Drama",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bPr_NluR954",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "qa60w2koiq8",
+      "title": "Roblox Star Program, where there are no rules",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qa60w2koiq8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "fwxcT1LzueM",
+      "title": "Roblox “Hotel” Games",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fwxcT1LzueM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "QBo7xUa836o",
+      "title": "Roblox’s Most Infamous Fake Hacker",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QBo7xUa836o",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "JcquLw66-Wo",
+      "title": "SDMittens Codes Too OP - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JcquLw66-Wo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "gj4NDK3q_qI",
+      "title": "So I Change my Cursor Into Honey Bee | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gj4NDK3q_qI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1ya3tw7AIHQ",
+      "title": "So I decided to speedrun Bee Swarm Simulator (Finale)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1ya3tw7AIHQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "U2cd-1geuIg",
+      "title": "So I Got the RAREST Memory Match.. (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=U2cd-1geuIg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "5yEPRb4O6Vk",
+      "title": "So I Met AR Animates.. (Bee Swarm Simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5yEPRb4O6Vk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "zx_qt7aYOV8",
+      "title": "Some Secrets of the Test Realm in 55 Seconds - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zx_qt7aYOV8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "o9n-0-LcFRU",
+      "title": "Sticky Situation Music (Stick Bug Amulet Custom Passive)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=o9n-0-LcFRU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "h1UkYPA2emM",
+      "title": "Strange Mother Bear Text? Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h1UkYPA2emM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "uI4ixJcULkk",
+      "title": "Stump snail is so easy",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uI4ixJcULkk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "nb5eMkXzp8U",
+      "title": "Surviving The Purge (Roblox Break In)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nb5eMkXzp8U",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "xqd9b3xZU1M",
+      "title": "TAMED MY DREAM BEE *WINDY BEE* FEEDING STAR TREAT AND GUIDE!!! (New Code) Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=xqd9b3xZU1M",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "A_1bXCHodgE",
+      "title": "Test Server Gone Crazy! Update Soon? - Bee Swarm Simulator Test Server",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A_1bXCHodgE",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "_7Wx3wcLwe8",
+      "title": "the bee swarm plushies...",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_7Wx3wcLwe8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "gpCBf96Howk",
+      "title": "The Best Hive Spot in Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gpCBf96Howk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1cYGCUP7Oh8",
+      "title": "The FUNNIEST Bee Swarm Simulator Memes",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1cYGCUP7Oh8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "McJuMhd5pag",
+      "title": "The Future of Roblox (2020 Edition)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=McJuMhd5pag",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "n32uRH_JoEU",
+      "title": "This happens when you get IP Banned on roblox!",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=n32uRH_JoEU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "YyAm3geeZLY",
+      "title": "This is how much capacity I can not have (bee swarm simulator Roblox)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YyAm3geeZLY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "ioRec-jg5oA",
+      "title": "this roblox obby pays you 100 robux if you win",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ioRec-jg5oA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "aatvIFfk1po",
+      "title": "Time traveler on ROBLOX?",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aatvIFfk1po",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "hYhfnyJ21aM",
+      "title": "Tips & Tricks for MID Game Players! Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hYhfnyJ21aM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WxKJHPFYE7A",
+      "title": "Tips for Midgame Players! | Bee Swarm Simulator Roblox",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WxKJHPFYE7A",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "vt9t2DjqgpI",
+      "title": "Touring The Bee Swarm Simulator Custom Showcase!! [April Fools Video]",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vt9t2DjqgpI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "dG0bRcT1WL8",
+      "title": "Tunnel Bear after he kills you",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dG0bRcT1WL8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "8zkTVhLTxss",
+      "title": "TWO PERIWINKLE JELLY BEANS? stack! (Bee swarm simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8zkTVhLTxss",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "zFLRjSzYb0I",
+      "title": "Types of Bee Swarm Simulator Players Based on Your Tool",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zFLRjSzYb0I",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "9RHctlci64Q",
+      "title": "Unreleased Windy bee location (Roblox Bee Swarm)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9RHctlci64Q",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "8v3BHfFlUhc",
+      "title": "UPDATE NEWS! *100 BILLION HONEY ITEM!?!* Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8v3BHfFlUhc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "eh75Tg5hlBQ",
+      "title": "Update News! Crazy Honey Increases! - Bee Swarm Simulator Test Server",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=eh75Tg5hlBQ",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "-J51BFQg2hg",
+      "title": "Vicious bee at clover field",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-J51BFQg2hg",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "LeYwGtWly7g",
+      "title": "Vifted Gicious Bee... | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LeYwGtWly7g",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "x4Ccdji7ZQc",
+      "title": "WHAT BEE SWARM",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=x4Ccdji7ZQc",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "qmdV539L43M",
+      "title": "What Happen if I Donate 1000 atomic treats in wind Shrine??... | Roblox | Bee 🐝 Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qmdV539L43M",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "R-k5ll7DLNk",
+      "title": "What Happens If I Summon Honey Storm During Meteor Shower?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R-k5ll7DLNk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "bUpAGw_9DP8",
+      "title": "What Happens if I Use Night Bell During Night Time?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=bUpAGw_9DP8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "7SchTKbXjYo",
+      "title": "What Happens if You Cancel Crafting in Blender?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7SchTKbXjYo",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "cwgHX0jXk_M",
+      "title": "What Happpns If You Activate Gummy Morph Outside The Field?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cwgHX0jXk_M",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "9nokZHZA0RI",
+      "title": "what is happening with Bee Swarm...? | Roblox Bee Swarm",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9nokZHZA0RI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "_GNYJhKR1Gs",
+      "title": "What's Hidden Under Mountain Top Field?? | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_GNYJhKR1Gs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "15MFKAgxsBU",
+      "title": "When ur crab shows no mercy | Bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=15MFKAgxsBU",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WRJ0Q8peJVI",
+      "title": "When you no have luck!!! bee swarm simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WRJ0Q8peJVI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "Wd39Hh4T3wY",
+      "title": "When you overpay (Roblox)",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Wd39Hh4T3wY",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "Sg7XVcSKAGs",
+      "title": "Which Bee is The Best? | Bee Swarm Simulator Tier List (Read Pinned Comment)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Sg7XVcSKAGs",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "pFGR6RAvYEM",
+      "title": "Why (bee swarm simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pFGR6RAvYEM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WZTKLJQL7nI",
+      "title": "WHY IS RED CANNON BROKEN (bee swarm simulator)",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WZTKLJQL7nI",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "yM3AOTD7EWk",
+      "title": "Why Puppy Bee is the *BEST* Bee in Bee Swarm Simulator..",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yM3AOTD7EWk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "EhlTM-qb5n8",
+      "title": "why Roblox gave this guy a FREE item for making an account...",
+      "date": "",
+      "game": "General Roblox",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EhlTM-qb5n8",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": true
+    },
+    {
+      "videoId": "1IXdiBlBpTw",
+      "title": "Windy Crab... Tornado + Coconut = ???| Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1IXdiBlBpTw",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "0X25x6BL-os",
+      "title": "World First Buying 43rd Hive Slot - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0X25x6BL-os",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "S9jkC6AafQM",
+      "title": "WORLD RECORD 26t Gummy Star! 140t Boost | Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=S9jkC6AafQM",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "1UinyMpk9ho",
+      "title": "You cant defeat me, bee swarm simulator edition",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1UinyMpk9ho",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "WsBWIYHpv9w",
+      "title": "You cant defeat me, bee swarm simulator edition, e_lol and ant challenge",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WsBWIYHpv9w",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "R7nPwR8OUc4",
+      "title": "♫🐝Crawlers song (Bee Swarm Simulator)🐝♫",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R7nPwR8OUc4",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "gPPKHt6hFCA",
+      "title": "♫🐝Stick Bug song (Bee Swarm Simulator)🐝♫",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gPPKHt6hFCA",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    },
+    {
+      "videoId": "baHQgk4fzmk",
+      "title": "🍯🍯 How to Farm Honey Quick!🍯🍯 1.6 BILLION Honey A Second! - Bee Swarm Simulator",
+      "date": "",
+      "game": "Bee Swarm Simulator",
+      "youtubeUrl": "https://www.youtube.com/watch?v=baHQgk4fzmk",
+      "waybackUrl": "",
+      "iaUrl": "",
+      "explicitRoblox": false
+    }
+  ],
+  "twitchHighlights": [
+    {
+      "date": "2018-07-05 03:14:03",
+      "year": 2018,
+      "message": "https://web.roblox.com/games/1417427737/July-4th-Mining-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-05 03:14:53",
+      "year": 2018,
+      "message": "give me r$ so i can get ∞backpack in mining simulator",
+      "game": "Mining Simulator"
+    },
+    {
+      "date": "2018-07-05 03:18:50",
+      "year": 2018,
+      "message": "i need r$ to buy ∞(inf)backpack in mining simulator (800R$",
+      "game": "Mining Simulator"
+    },
+    {
+      "date": "2018-07-05 03:20:40",
+      "year": 2018,
+      "message": "i play mining sim&beeswarmsim",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-07-06 03:11:19",
+      "year": 2018,
+      "message": "mining sim is better",
+      "game": "Mining Simulator"
+    },
+    {
+      "date": "2018-07-06 03:13:02",
+      "year": 2018,
+      "message": "i got 72 rebirth in mining sim and i got the best ore value mythic hat and pet now i'm so op but i need 800 r$ to buy infinite backpack or 400 r$ to buy vip",
+      "game": "Mining Simulator"
+    },
+    {
+      "date": "2018-07-06 03:15:24",
+      "year": 2018,
+      "message": "who like beeswarmsim",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-07-06 03:16:16",
+      "year": 2018,
+      "message": "i know this game is this!!!!!!!!!!! this game is FAKE JAILBREAK",
+      "game": "Jailbreak"
+    },
+    {
+      "date": "2018-07-11 23:29:43",
+      "year": 2018,
+      "message": "lol mining sim",
+      "game": "Mining Simulator"
+    },
+    {
+      "date": "2018-07-30 19:02:10",
+      "year": 2018,
+      "message": "my ROBLOX USERNAME IS wikiepeidia (w-i-k-i-e-p-e-i-d-i-a)",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-30 19:05:11",
+      "year": 2018,
+      "message": "play this game https://web.roblox.com/games/1537690962",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-30 19:16:47",
+      "year": 2018,
+      "message": "play this game https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-31 01:55:12",
+      "year": 2018,
+      "message": "anyone played this game https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-31 01:58:36",
+      "year": 2018,
+      "message": "i dont have event bees in bee swarm sim need 11k robux",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-07-31 03:20:39",
+      "year": 2018,
+      "message": "what is ya roblox user",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-31 22:47:29",
+      "year": 2018,
+      "message": "wat is ya roblox name",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-07-31 23:03:49",
+      "year": 2018,
+      "message": "i'm inside ya roblox server",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-01 00:58:53",
+      "year": 2018,
+      "message": "yOU NEED TO DRAW ROBLOX BEE SWARM SIMULATOR'S LOGO",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-08-01 01:01:41",
+      "year": 2018,
+      "message": "ROBLOX LOGO PLS",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-01 01:03:35",
+      "year": 2018,
+      "message": "IF U play roblox pls play https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-01 01:04:08",
+      "year": 2018,
+      "message": "or join me https://web.roblox.com/users/186311650/profile",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-01 01:04:43",
+      "year": 2018,
+      "message": "pls draw the picture at https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-04 00:34:46",
+      "year": 2018,
+      "message": "wikiepedia is the best player on roblox",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-14 01:02:12",
+      "year": 2018,
+      "message": "anyone join https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-14 01:05:04",
+      "year": 2018,
+      "message": "anypne pls jopin me on https://web.roblox.com/games/1537690962/Bee-Swarm-Simulator",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-08-14 01:09:52",
+      "year": 2018,
+      "message": "i nneed 11k robox for bss",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-08-14 01:14:57",
+      "year": 2018,
+      "message": "⭐ Bee Swarm Simulator ⭐⭐ Bee Swarm Simulator ⭐",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-08-29 02:50:50",
+      "year": 2018,
+      "message": "can u givae me 1000 robux",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-09-08 07:53:12",
+      "year": 2018,
+      "message": "follow 2 acc howtokillothers and wikiepeidia in roblox.play my game,buy my model and play bee swarm simulator with me",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-09-27 01:06:23",
+      "year": 2018,
+      "message": "what is your roblox user",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-10-11 00:12:16",
+      "year": 2018,
+      "message": "what is your roblox user",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-10-11 00:24:25",
+      "year": 2018,
+      "message": "vidis playing Legendary Sprout It Drops Star Egg Too OP!!! / Moon Amulet - Bee Swarm Simulator — mayrushart",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-10-11 00:24:52",
+      "year": 2018,
+      "message": "roblox bss",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2018-10-27 04:41:51",
+      "year": 2018,
+      "message": "pls frind me https://www.roblox.com/users/186311650/profile",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-10-27 17:41:45",
+      "year": 2018,
+      "message": "roblox is upating wth",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2018-10-27 18:08:30",
+      "year": 2018,
+      "message": "i need 1000 robux",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2019-08-06 00:52:35",
+      "year": 2019,
+      "message": "i played roblox 1 moth aggo",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2020-08-06 21:31:04",
+      "year": 2020,
+      "message": "hey do you play bee swarm simulator? \\",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2022-01-16 22:12:28",
+      "year": 2022,
+      "message": "5136341396",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2022-02-07 02:01:38",
+      "year": 2022,
+      "message": "389504418 389504418 389504418",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2022-02-07 02:01:40",
+      "year": 2022,
+      "message": "389504418",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2022-02-18 22:26:54",
+      "year": 2022,
+      "message": ";music 1449516092 ;pitch 0.8",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2022-02-18 22:33:13",
+      "year": 2022,
+      "message": ";music 1449516092 ;pitch 0.83",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2025-05-15 06:25:04",
+      "year": 2025,
+      "message": "CAUSAL ROBLOX gameplay part 1",
+      "game": "General Roblox"
+    },
+    {
+      "date": "2026-03-18 20:58:33",
+      "year": 2026,
+      "message": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799",
+      "game": "Bee Swarm Simulator"
+    },
+    {
+      "date": "2026-03-18 21:25:21",
+      "year": 2026,
+      "message": "whether roblox do something we dont know",
+      "game": "General Roblox"
+    }
+  ],
+  "implicitGoogleQueries": [
+    {
+      "date": "2015-10-20 20:54:17",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "how to download sinking ship simulator",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2015-10-21 20:54:31",
+      "year": 2015,
+      "account": "Account #1",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Sinking Ship Simulator",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2017-07-20 13:26:36",
+      "year": 2017,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "War Tycoon>",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-01-09 17:24:43",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "myusernamesthis",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-01-18 16:36:26",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "@asimo3089",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-01-18 17:30:26",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Pokediger1",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-03-03 08:57:15",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "@asimo3089",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-05-22 10:12:34",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "join discord.gg/myusernamesthis",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-08-29 13:49:33",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Void Script Builder",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-09-05 11:05:23",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "void script builder command",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-09-09 07:36:01",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm video",
+      "action": "search",
+      "text": "How to convert scripts to FE for Void Script Builder! - YouTube",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-09-09 08:30:09",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "How to make scripts FE for Void Script Builder",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-09-09 08:40:09",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm video",
+      "action": "search",
+      "text": "How to convert scripts to FE for Void Script Builder! - YouTube",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2018-10-11 17:15:15",
+      "year": 2018,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "roblocanime tycoon",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2019-09-13 15:36:56",
+      "year": 2019,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2019-09-13 15:37:13",
+      "year": 2019,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "Bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-06-02 10:54:14",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm hình ảnh",
+      "action": "search",
+      "text": "bss",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-08-15 20:57:12",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "what is STICK BUG",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-08-30 09:26:12",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Bee Swarm Simulator Wiki",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-09-01 12:39:11",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Home Tycoon 2.0",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-09-03 09:36:54",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Tower of Hell",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2020-12-24 18:32:18",
+      "year": 2020,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "Ultimate Driving code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-01-01 14:45:50",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-03-06 10:59:58",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "bss leak",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-15 08:33:18",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-22 07:49:04",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "ore magnet simulator codes",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-04-24 21:48:44",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "arsenal code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-05-18 08:55:38",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "noob army tycoon code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2021-08-09 10:50:52",
+      "year": 2021,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "pet simulator x wiki code",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2022-06-12 22:57:21",
+      "year": 2022,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "code yeet legends",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2023-01-07 14:03:19",
+      "year": 2023,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "e_lol so pro weary",
+      "url": "",
+      "implicitMatch": true
+    },
+    {
+      "date": "2023-01-15 20:18:36",
+      "year": 2023,
+      "account": "Account #2",
+      "category": "Tìm kiếm",
+      "action": "search",
+      "text": "bit ly/NatroMacro",
+      "url": "",
+      "implicitMatch": true
+    }
+  ],
+  "expiredPrivateServerLinks": [
+    {
+      "date": "2019-03-11",
+      "placeId": "2512643572",
+      "game": "Bubble Gum Simulator (SHELL EVENT)",
+      "code": "VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "source": "ORIGINAL.html group chat #5",
+      "url": "https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ",
+      "status": "Expired (2019)"
+    },
+    {
+      "date": "2026-03-18 20:58:33",
+      "placeId": "1537690962",
+      "game": "Bee Swarm Simulator",
+      "code": "16782112033716623803554946989799",
+      "source": "Twitch chat CSV",
+      "url": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799",
+      "status": "Expired"
+    }
+  ]
+}

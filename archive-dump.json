@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:13:20.136Z",
+  "generatedAt": "2026-12-11T03:41:13.593Z",
   "snapshotMeta": {
     "sourceFile": "ORIGINAL.html",
     "bytes": 520916,
@@ -42,7 +42,11 @@
     "deepForensicsLibrariesFound": 19,
     "deepForensicsGroupsFound": 10,
     "deepForensicsPersistentFriends": 20,
-    "deepForensicsAudioFiles": 49
+    "deepForensicsAudioFiles": 49,
+    "mediaExtrasYoutubeVideos": 371,
+    "mediaExtrasArchiveMirrors": 39,
+    "mediaExtrasTwitchHighlights": 46,
+    "mediaExtrasIaItems": 11
   },
   "friendsList": [
     {
@@ -1999,15 +2003,15 @@
       "Account #2/YouTube/MyActivity.html": 1
     },
     "activityByYear": {
-      "2015": 8,
+      "2015": 10,
       "2016": 12,
-      "2017": 227,
-      "2018": 311,
-      "2019": 109,
-      "2020": 229,
-      "2021": 71,
-      "2022": 7,
-      "2023": 11,
+      "2017": 228,
+      "2018": 322,
+      "2019": 111,
+      "2020": 235,
+      "2021": 78,
+      "2022": 8,
+      "2023": 13,
       "2025": 393,
       "2026": 41
     },
@@ -3517,7 +3521,7 @@
       }
     ],
     "timelineSpan": "2015-10-20 to 2026-05-05",
-    "strictTimelineCount": 1419,
+    "strictTimelineCount": 1451,
     "firstRobloxActivity": {
       "date": "2015-10-20 20:16:12",
       "year": 2015,
@@ -3553,6 +3557,48 @@
         "classicRelics": 1
       },
       "policy": "Free Robux scams, Roblox exploits/executors/hacks, third-party Robux shops, and unrelated personal/PII entries redacted for moderation & anti-spam compliance."
+    },
+    "mediaExtrasSummary": {
+      "youtubeVideosTotal": 371,
+      "youtubeWithWaybackMirror": 23,
+      "youtubeWithIaMirror": 21,
+      "youtubeWithAnyArchiveMirror": 39,
+      "youtubeImplicitGameOnly": 202,
+      "youtubeByGame": {
+        "Bee Swarm Simulator": 247,
+        "General Roblox": 88,
+        "Classic & Popular Games": 16,
+        "Simulators": 5,
+        "Bubble Gum Simulator": 5,
+        "Mining Simulator": 5,
+        "Phantom Forces": 3,
+        "Jailbreak": 2
+      },
+      "twitchHighlightsTotal": 46,
+      "implicitGoogleQueriesMerged": 32,
+      "internetArchiveItemsTotal": 11,
+      "expiredPrivateServerLinksTotal": 2
     }
+  },
+  "mediaExtrasSummary": {
+    "youtubeVideosTotal": 371,
+    "youtubeWithWaybackMirror": 23,
+    "youtubeWithIaMirror": 21,
+    "youtubeWithAnyArchiveMirror": 39,
+    "youtubeImplicitGameOnly": 202,
+    "youtubeByGame": {
+      "Bee Swarm Simulator": 247,
+      "General Roblox": 88,
+      "Classic & Popular Games": 16,
+      "Simulators": 5,
+      "Bubble Gum Simulator": 5,
+      "Mining Simulator": 5,
+      "Phantom Forces": 3,
+      "Jailbreak": 2
+    },
+    "twitchHighlightsTotal": 46,
+    "implicitGoogleQueriesMerged": 32,
+    "internetArchiveItemsTotal": 11,
+    "expiredPrivateServerLinksTotal": 2
   }
 }

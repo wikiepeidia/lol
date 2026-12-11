@@ -118,17 +118,30 @@ test.describe("2019 Archive Inspector (/archive)", () => {
     await expect(page.locator("#tab-deep")).not.toContainText("muarobux.com");
     await expect(page.locator("#tab-deep")).not.toContainText("free-robuux");
 
-    // Full History Log tab (1,419 chronological entries from 2015-10-20 to 2026-05-05, 366 redacted)
+    // Full History Log tab (1,451 chronological entries from 2015-10-20 to 2026-05-05, 366 redacted)
     await page.click('#tab-list [data-tab="history"]');
     await expect(page.locator("#tab-history")).toBeVisible();
-    await expect(page.locator("#cnt-history")).toHaveText("1419");
+    await expect(page.locator("#cnt-history")).toHaveText("1451");
     await page.click('#tab-history [data-hyear="2015"]');
-    await expect(page.locator("#tab-history tbody tr")).toHaveCount(8);
+    await expect(page.locator("#tab-history tbody tr")).toHaveCount(10);
     await expect(page.locator("#tab-history")).toContainText("Sinking-Ship-Simulator-v0-7-1");
     await page.click('#tab-history [data-hyear="2017"]');
     await expect(page.locator("#tab-history")).toContainText("[Redacted —");
     await page.click('#tab-history [data-hredacted="toggle"]');
     await expect(page.locator("#tab-history")).not.toContainText("[Redacted —");
+
+    // YouTube, Twitch & Web Archive tab (371 YT videos, 39 Wayback/IA mirrors, 46 Twitch highlights, 11 IA items)
+    await page.click('#tab-list [data-tab="media"]');
+    await expect(page.locator("#tab-media")).toBeVisible();
+    await expect(page.locator("#cnt-media")).toHaveText("428");
+    await expect(page.locator("#tab-media")).toContainText("roblox-pre2022-audio-archive-wikiepeidia");
+    await expect(page.locator("#tab-media")).toContainText("natro-macro-v-0.5.1");
+    await expect(page.locator("#tab-media")).toContainText("i play mining sim&beeswarmsim");
+    await expect(page.locator("#tab-media")).toContainText("16782112033716623803554946989799");
+    await expect(page.locator("#tab-media")).toContainText("RBLX04 vs Super Nostalgia Zone vs RETROBLOX");
+    await page.click('#tab-media [data-mfilter="archived"]');
+    await expect(page.locator("#tab-media")).toContainText("PLAYING WITH ONETT!");
+    await expect(page.locator("#tab-media")).toContainText("The Removal Of Roblox Guests");
 
     expect(errors).toEqual([]);
     expect(failedLocal).toEqual([]);

@@ -29,9 +29,10 @@ const OUTPUT_DUMP_MD = path.join(ROOT, "ARCHIVE-DUMP.md");
 const RECOVERY_MANIFEST = path.join(ROOT, "assets", "recovery-manifest.json");
 const RECON_MANIFEST = path.join(ROOT, "assets", "thumbs", "reconstructed", "manifest.json");
 const DEEP_FORENSICS = path.join(ROOT, "assets", "deep-forensics-2017-2019.json");
+const MEDIA_EXTRAS = path.join(ROOT, "assets", "roblox-media-extras.json");
 
 async function loadRecoveryManifest() {
-  let base = { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [], reconGameIcons: {}, deepForensics: null };
+  let base = { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [], reconGameIcons: {}, deepForensics: null, mediaExtras: null };
   try {
     base = { ...base, ...JSON.parse(await fs.readFile(RECOVERY_MANIFEST, "utf8")) };
   } catch {}
@@ -41,6 +42,9 @@ async function loadRecoveryManifest() {
   } catch {}
   try {
     base.deepForensics = JSON.parse(await fs.readFile(DEEP_FORENSICS, "utf8"));
+  } catch {}
+  try {
+    base.mediaExtras = JSON.parse(await fs.readFile(MEDIA_EXTRAS, "utf8"));
   } catch {}
   return base;
 }
@@ -765,6 +769,10 @@ function buildForensicDump(rawHtml, $, manifest) {
       deepForensicsGroupsFound: manifest.deepForensics?.discoveredGroups?.length || 0,
       deepForensicsPersistentFriends: manifest.deepForensics?.crossEraFriends?.persistent2017To2019Count || 0,
       deepForensicsAudioFiles: manifest.deepForensics?.robloxAudioArchive?.totalFiles || 0,
+      mediaExtrasYoutubeVideos: manifest.mediaExtras?.summary?.youtubeVideosTotal || 0,
+      mediaExtrasArchiveMirrors: manifest.mediaExtras?.summary?.youtubeWithAnyArchiveMirror || 0,
+      mediaExtrasTwitchHighlights: manifest.mediaExtras?.summary?.twitchHighlightsTotal || 0,
+      mediaExtrasIaItems: manifest.mediaExtras?.summary?.internetArchiveItemsTotal || 0,
     },
     friendsList,
     allDiscoveredUsers: [...usersMap.values()].sort((a, b) => a.username.localeCompare(b.username)),
@@ -784,12 +792,13 @@ function buildForensicDump(rawHtml, $, manifest) {
     },
     environmentUrls,
     deepForensics: manifest.deepForensics || null,
+    mediaExtrasSummary: manifest.mediaExtras?.summary || null,
   };
 
   return { dump, uidToName };
 }
 
-function renderMarkdownDump(dump) {
+function renderMarkdownDump(dump, manifest) {
   const lines = [];
   lines.push("# 2019 Roblox Home Snapshot — Full Forensic Data Dump");
   lines.push("");
@@ -989,6 +998,63 @@ function renderMarkdownDump(dump) {
     lines.push("");
   }
 
+  const mx = manifest?.mediaExtras;
+  if (mx) {
+    lines.push(`## 13. YouTube Watch History (Wayback & IA Mirrors), Twitch Highlights & Internet Archive Shelf`);
+    lines.push("");
+    lines.push(
+      `> Full dataset archived in \`assets/roblox-media-extras.json\` and browsable interactively in \`archive.html\` (**YouTube, Twitch & Web Archive** tab): **${mx.summary.youtubeVideosTotal}** clean Roblox YouTube videos (**${mx.summary.youtubeWithAnyArchiveMirror}** with Wayback Machine / Internet Archive mirrors; **${mx.summary.youtubeImplicitGameOnly}** implicit game-only titles), **${mx.summary.twitchHighlightsTotal}** clean Twitch Roblox chat highlights (\`2018–2026\`), **${mx.summary.implicitGoogleQueriesMerged}** implicit Roblox Google queries merged into \`assets/roblox-timeline-full.json\`, and **${mx.summary.internetArchiveItemsTotal}** live Internet Archive items.`
+    );
+    lines.push("");
+    lines.push(`### Internet Archive Roblox Preservation Shelf (${mx.internetArchiveItems.length} Live Items)`);
+    lines.push("");
+    lines.push("| Date | Category | Title | Type | Archive.org URL |");
+    lines.push("|---|---|---|---|---|");
+    for (const it of mx.internetArchiveItems) {
+      lines.push(`| ${it.date} | ${it.category} | ${it.title.replaceAll("|", "\\|")} | \`${it.mediatype}\` | ${it.url} |`);
+    }
+    lines.push("");
+    lines.push("### Roblox YouTube Watch History by Game");
+    lines.push("");
+    lines.push("| Game / Topic | Unique Videos |");
+    lines.push("|---|---|");
+    for (const [g, c] of Object.entries(mx.summary.youtubeByGame)) {
+      lines.push(`| ${g} | ${c} |`);
+    }
+    lines.push("");
+    const mirrored = mx.youtubeVideos.filter((v) => v.waybackUrl || v.iaUrl);
+    lines.push(`### Roblox YouTube Videos Preserved on Wayback Machine / Internet Archive (${mirrored.length})`);
+    lines.push("");
+    lines.push("| Date | Game | Video ID | Title | Archive Mirror(s) |");
+    lines.push("|---|---|---|---|---|");
+    for (const v of mirrored) {
+      const mirrors = [
+        v.waybackUrl ? `[Wayback](${v.waybackUrl})` : "",
+        v.iaUrl ? `[Archive.org](${v.iaUrl})` : "",
+      ].filter(Boolean).join(" · ");
+      lines.push(`| ${v.date || "—"} | ${v.game} | \`${v.videoId}\` | ${v.title.replaceAll("|", "\\|")} | ${mirrors} |`);
+    }
+    lines.push("");
+    lines.push(`### Clean Twitch Roblox Chat Highlights (${mx.twitchHighlights.length} Entries, 2018–2026)`);
+    lines.push("");
+    lines.push("| Timestamp | Game | Message |");
+    lines.push("|---|---|---|");
+    for (const t of mx.twitchHighlights) {
+      lines.push(`| ${t.date} | ${t.game} | ${t.message.replaceAll("|", "\\|")} |`);
+    }
+    lines.push("");
+    if (mx.expiredPrivateServerLinks?.length) {
+      lines.push(`### Expired Historical VIP Private Server Links (${mx.expiredPrivateServerLinks.length})`);
+      lines.push("");
+      lines.push("| Date | Game | Place ID | Source | Status | URL |");
+      lines.push("|---|---|---|---|---|---|");
+      for (const v of mx.expiredPrivateServerLinks) {
+        lines.push(`| ${v.date} | ${v.game} | \`${v.placeId}\` | ${v.source} | ${v.status} | ${v.url} |`);
+      }
+      lines.push("");
+    }
+  }
+
   return lines.join("\n");
 }
 
@@ -999,7 +1065,7 @@ async function extractThemesAndRestoreDom(manifest) {
 
   const { dump, uidToName } = buildForensicDump(rawHtml, $, manifest);
   await fs.writeFile(OUTPUT_DUMP_JSON, JSON.stringify(dump, null, 2) + "\n", "utf8");
-  await fs.writeFile(OUTPUT_DUMP_MD, renderMarkdownDump(dump), "utf8");
+  await fs.writeFile(OUTPUT_DUMP_MD, renderMarkdownDump(dump, manifest), "utf8");
   console.log(
     `  [OK] Dumped ${dump.stats.totalChatConversations} chats, ${dump.stats.totalUniqueDiscoveredUsers} users, ` +
       `${dump.stats.totalGameCards} game cards, ${dump.stats.hiddenPlaceIdsFound} hidden PlaceIds -> archive-dump.json & ARCHIVE-DUMP.md`
