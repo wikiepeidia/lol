@@ -27,13 +27,18 @@ const OUTPUT_HTML = path.join(ROOT, "restored-2019.html");
 const OUTPUT_DUMP_JSON = path.join(ROOT, "archive-dump.json");
 const OUTPUT_DUMP_MD = path.join(ROOT, "ARCHIVE-DUMP.md");
 const RECOVERY_MANIFEST = path.join(ROOT, "assets", "recovery-manifest.json");
+const RECON_MANIFEST = path.join(ROOT, "assets", "thumbs", "reconstructed", "manifest.json");
 
 async function loadRecoveryManifest() {
+  let base = { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [], reconGameIcons: {} };
   try {
-    return JSON.parse(await fs.readFile(RECOVERY_MANIFEST, "utf8"));
-  } catch {
-    return { fonts: {}, waybackThumbs: {}, usernameToUserId: {}, userAvatars: {}, placeIcons: {}, rplusAssets: {}, extraImages: {}, archivedJs: [] };
-  }
+    base = { ...base, ...JSON.parse(await fs.readFile(RECOVERY_MANIFEST, "utf8")) };
+  } catch {}
+  try {
+    const rm = JSON.parse(await fs.readFile(RECON_MANIFEST, "utf8"));
+    base.reconGameIcons = rm.gameIcons || {};
+  } catch {}
+  return base;
 }
 
 const ASSETS_CSS_DIR = path.join(ROOT, "assets", "css");
@@ -1012,10 +1017,22 @@ async function extractThemesAndRestoreDom(manifest) {
 
       if ($img.hasClass("game-card-thumb")) {
         const title = cleanSpaces($img.attr("alt") || $img.attr("title") || "Roblox Game");
-        // Priority 2: Verified Place ID from ORIGINAL.html (Bubble Gum Simulator = 2512643572)
-        if (title.toLowerCase() === "bubble gum simulator" && manifest.placeIcons?.["2512643572"]) {
+        const titleLow = title.toLowerCase();
+        const titleIconMap = {
+          "mining simulator": manifest.reconGameIcons?.["mining-sim"],
+          "tradelands": manifest.reconGameIcons?.["tradelands"],
+          "ultimate driving: westover islands": manifest.reconGameIcons?.["ultimate-driving"],
+          "adonis admin house": manifest.reconGameIcons?.["adonis-admin"],
+          "car crash simulator": manifest.reconGameIcons?.["car-crash-sim"],
+        };
+        // Priority 2: Verified Place ID from ORIGINAL.html (Bubble Gum Simulator = 2512643572) or verified classic game icon
+        if (titleLow === "bubble gum simulator" && manifest.placeIcons?.["2512643572"]) {
           $img.attr("src", manifest.placeIcons["2512643572"]);
           $img.attr("data-recovery-source", "roblox-place-icon");
+          placeIconsUsed++;
+        } else if (titleIconMap[titleLow]) {
+          $img.attr("src", titleIconMap[titleLow]);
+          $img.attr("data-recovery-source", "roblox-classic-icon");
           placeIconsUsed++;
         } else {
           $img.attr("src", makeGameTileSvg(title));

@@ -84,21 +84,23 @@
 
     function mountToolbar() {
         if (document.getElementById("r2019-toolbar")) return;
+        var base = (document.body && document.body.getAttribute("data-base-prefix")) || "";
         var bar = document.createElement("div");
         bar.id = "r2019-toolbar";
         bar.innerHTML =
             '<div class="r2019-toolbar-head">' +
-            '  <span class="r2019-badge"><span class="r2019-dot"></span>2019 Roblox Restored</span>' +
+            '  <span class="r2019-badge"><span class="r2019-dot"></span>2017–2019 Roblox Archive</span>' +
             '  <button type="button" class="r2019-min-btn" id="r2019-toggle-min" title="Minimize/Expand">Hide</button>' +
             '</div>' +
             '<div class="r2019-toolbar-body">' +
-            '  <button type="button" class="r2019-theme-btn active" data-theme="">Vanilla 2019</button>' +
+            '  <button type="button" class="r2019-theme-btn active" data-theme="">Vanilla</button>' +
             '  <button type="button" class="r2019-theme-btn" data-theme="obc-theme-v2">OBC V2</button>' +
             '  <button type="button" class="r2019-theme-btn" data-theme="easter-theme-v2">Easter V2</button>' +
             '  <button type="button" class="r2019-theme-btn" data-theme="darkblox-theme">Darkblox</button>' +
             '  <button type="button" class="r2019-theme-btn" data-egg="rplus" title="Toggle official 2019 Roblox+ navbar & sidebar icons">Roblox+ UI</button>' +
             '  <button type="button" class="r2019-theme-btn" data-egg="rainbow" title="Roblox+ 2019 rockefellerStreet.css Easter Egg">1273 Rainbow</button>' +
-            '  <a class="r2019-theme-btn" href="archive.html" style="text-decoration:none;border-color:rgba(34,197,94,0.55);color:#86efac;" title="Open full forensic dump of all 30 chats, users, games & hidden Place IDs">Full Data Dump</a>' +
+            '  <a class="r2019-theme-btn" href="' + base + 'restored-pages/index.html" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#7dd3fc;" title="Browse all 7 recovered 2017-2019 Roblox pages">Time Machine (7)</a>' +
+            '  <a class="r2019-theme-btn" href="' + base + 'archive.html" style="text-decoration:none;border-color:rgba(34,197,94,0.55);color:#86efac;" title="Open full forensic dump of all 30 chats, users, games & hidden Place IDs">Full Data Dump</a>' +
             '</div>';
         document.body.appendChild(bar);
 

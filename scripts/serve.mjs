@@ -41,6 +41,8 @@ const server = http.createServer(async (req, res) => {
       relPath = "/ORIGINAL.html";
     } else if (relPath === "/archive") {
       relPath = "/archive.html";
+    } else if (relPath === "/time-machine" || relPath === "/restored-pages" || relPath === "/restored-pages/") {
+      relPath = "/restored-pages/index.html";
     }
 
     const absPath = path.resolve(ROOT, "." + relPath);
@@ -64,9 +66,10 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, "127.0.0.1", () => {
-  console.log(`\n  2019 Roblox DOM Archive running locally:`);
-  console.log(`  -> Restored 2019 Home:     http://localhost:${PORT}/`);
-  console.log(`  -> Full Archive Inspector: http://localhost:${PORT}/archive`);
-  console.log(`  -> Raw ORIGINAL.html:      http://localhost:${PORT}/original`);
+  console.log(`\n  2017–2019 Roblox DOM Archive running locally:`);
+  console.log(`  -> Restored 2019 Home:      http://localhost:${PORT}/`);
+  console.log(`  -> 2017–2019 Time Machine:  http://localhost:${PORT}/time-machine`);
+  console.log(`  -> Full Archive Inspector:  http://localhost:${PORT}/archive`);
+  console.log(`  -> Raw ORIGINAL.html:       http://localhost:${PORT}/original`);
   console.log(`  Press Ctrl+C to stop.\n`);
 });
