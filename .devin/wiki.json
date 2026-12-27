@@ -1,0 +1,183 @@
+{
+  "repo_notes": [
+    {
+      "content": ""
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "High-level overview of the roblox-2019-dom-archive repository (wikiepeidia/lol), its purpose as an offline 2017-2019 Roblox DOM restoration and forensic archive, and links to child pages. ",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Getting Started & Local Server",
+      "purpose": "Setup, npm scripts in package.json (build, reconstruct, recover, start, test), and the zero-dependency local HTTP preview server in scripts/serve.mjs with its URL routes.",
+      "parent": "Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Repository Lineage & Legacy Artifacts",
+      "purpose": "Historical evolution of the repository from the legacy Windows temporary-file cleaner (clean windows trash.bat and README.md) to the Roblox forensic archive.",
+      "parent": "Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "2019 Roblox Home Restoration",
+      "purpose": "Overview of how the read-only March 2019 DOM snapshot (ORIGINAL.html) is transformed into an interactive offline experience (restored-2019.html), linking to child pages for the pipeline, interactivity/themes, and cached assets.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "DOM Restoration Pipeline (scripts/restore.mjs)",
+      "purpose": "Detailed walkthrough of scripts/restore.mjs: loading recovery manifests, downloading/localizing CSS and Wayback thumbnails, stripping Roblox+ extension artifacts and tracking scripts, and emitting restored-2019.html.",
+      "parent": "2019 Roblox Home Restoration",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Offline Interactivity & Themes (restored-2019.js, themes/)",
+      "purpose": "Client-side interactivity in assets/js/restored-2019.js and extracted Roblox+ theme stylesheets and artwork in themes/ (Vanilla 2019, OBC V2, Easter V2, Darkblox, Rockefeller Street Easter egg, Roblox+ UI toggle, and chat dock).",
+      "parent": "2019 Roblox Home Restoration",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Cached Stylesheets, Fonts & Visual Assets (assets/)",
+      "purpose": "Organization of locally cached 2019 Roblox CSS bundles (base-gotham.css, microfrontends-2019.css, leanbase.css, page-home.css), 10 GothamSSm font files, SVG/image sprites (assets/img/), and thumbnail caches (assets/thumbs/).",
+      "parent": "2019 Roblox Home Restoration",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Time Machine: Reconstructed 2017-2018 Pages",
+      "purpose": "Overview of the 2017-2018 Time Machine hub (restored-pages/) reconstructed from verbatim Ctrl+A Google Activity search pastes, linking to child pages for the generator and individual pages.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Page Reconstruction Engine (build-reconstructed-pages.mjs)",
+      "purpose": "How scripts/build-reconstructed-pages.mjs builds theme-compatible offline HTML pages using cached 2019 CSS, deterministic SVG avatar/tile generators, and assets/thumbs/reconstructed/manifest.json.",
+      "parent": "Time Machine: Reconstructed 2017-2018 Pages",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Reconstructed Historical Pages (restored-pages/)",
+      "purpose": "Catalog of the 6 reconstructed 2017-2018 Roblox pages (Promocodes, SFS Flight Simulator, OBC Redeem with DOSarrest 502 toggle, Friends Haitian Creole, Bee Swarm Simulator, Mining Simulator) and their interactive features.",
+      "parent": "Time Machine: Reconstructed 2017-2018 Pages",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Forensic Archive & Data Inspector",
+      "purpose": "Overview of the forensic excavation datasets spanning 2015-2026 and the browser-based inspection tools (archive.html, metadata.html), linking to child pages for the UI and datasets.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Archive Inspector UI (archive.html) & Offline Metadata (metadata.html)",
+      "purpose": "Client-side architecture of archive.html (async JSON loading, KPI grid, 9 interactive tabs, global search, JSON export) and how scripts/embed-metadata.mjs bundles all JSON datasets into standalone metadata.html.",
+      "parent": "Forensic Archive & Data Inspector",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Core Forensic Datasets (archive-dump.json & ARCHIVE-DUMP.md)",
+      "purpose": "Schema and contents of archive-dump.json and ARCHIVE-DUMP.md: account telemetry, 2019 environmentUrls microservices, social graphs, visible/ng-hide chats, game sections, hidden Place IDs, and VIP server links.",
+      "parent": "Forensic Archive & Data Inspector",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Deep Forensics, Timeline & Audio Archive",
+      "purpose": "Multi-account 2015-2026 Google MyActivity logs in assets/deep-forensics-2017-2019.json and assets/roblox-timeline-full.json, creator portfolio and media extras in assets/roblox-media-extras.json, and the 50-track ROBLOX-AUDIO-ARCHIVE.md.",
+      "parent": "Forensic Archive & Data Inspector",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Testing & Quality Assurance",
+      "purpose": "Overview of automated verification covering dataset integrity, binary asset validation, PII/banned-term redaction, and Playwright browser end-to-end tests.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Unit & Forensic Integrity Tests (tests/archive.test.mjs)",
+      "purpose": "Node.js test runner suite validating metadata.html dataset parity, ORIGINAL.html byte size, local HTML references, GothamSSm fonts, image magic bytes, timeline counts, and security redaction regexes.",
+      "parent": "Testing & Quality Assurance",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "End-to-End Playwright Suite (tests/e2e.spec.mjs)",
+      "purpose": "Playwright browser tests validating zero console/HTTP errors, visible image loading, offline metadata browsing, theme/Easter-egg toggles, Archive Inspector tabs, and all 6 Time Machine pages.",
+      "parent": "Testing & Quality Assurance",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Glossary",
+      "purpose": "Definitions of codebase-specific terms, Roblox platform jargon, forensic concepts, and abbreviations (e.g., Place ID, VIP Server Link, OBC, Roblox+, GothamSSm, ng-hide, DFP Targeting, DOSarrest, March 5 Blast, Time Machine) with code pointers.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    }
+  ]
+}
