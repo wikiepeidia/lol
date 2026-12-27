@@ -134,6 +134,8 @@ test.describe("2019 Archive Inspector (/archive)", () => {
     await expect(page.locator("#tab-deep")).toContainText("MyUsernamesThis");
     await expect(page.locator("#tab-deep")).toContainText("2015-10-20");
     await expect(page.locator("#tab-deep")).toContainText("8661559522");
+    await expect(page.locator("#tab-deep")).toContainText("1040456848");
+    await expect(page.locator("#tab-deep")).toContainText("Noi-Nay-Co-Co-MiNi-Anti.m4a");
     await expect(page.locator("#tab-deep")).toContainText("Bypassed audio (ID redacted)");
     await expect(page.locator("#tab-deep")).not.toContainText("muarobux.com");
     await expect(page.locator("#tab-deep")).not.toContainText("free-robuux");
@@ -162,6 +164,20 @@ test.describe("2019 Archive Inspector (/archive)", () => {
     await page.click('#tab-media [data-mfilter="archived"]');
     await expect(page.locator("#tab-media")).toContainText("PLAYING WITH ONETT!");
     await expect(page.locator("#tab-media")).toContainText("The Removal Of Roblox Guests");
+
+    // Creator & Dev Forensics tab (@wikiepeidia portfolio + sanitized OpenAI dev logs)
+    await page.click('#tab-list [data-tab="creator"]');
+    await expect(page.locator("#tab-creator")).toBeVisible();
+    await expect(page.locator("#cnt-creator")).toHaveText("455");
+    await expect(page.locator("#tab-creator")).toContainText("2853570418");
+    await expect(page.locator("#tab-creator")).toContainText("25,579");
+    await expect(page.locator("#tab-creator")).toContainText("My first place");
+    await expect(page.locator("#tab-creator")).toContainText("Natro Macro to HIVE HUB");
+    await expect(page.locator("#tab-creator")).not.toContainText("DistrokidOfficial");
+    await expect(page.locator("#tab-creator")).not.toContainText("exploit game");
+    await page.click('#tab-creator [data-oakind="official"]');
+    await expect(page.locator("#tab-creator")).toContainText("Spring In Saigon");
+    await expect(page.locator("#tab-creator")).toContainText("1838910172");
 
     expect(errors).toEqual([]);
     expect(failedLocal).toEqual([]);

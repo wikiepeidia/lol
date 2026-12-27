@@ -1,5 +1,5 @@
 {
-  "generatedFrom": "YouTube watch-history & Wayback/IA CSVs, anonymized Google Search/Image/Video CSVs, Twitch chat logs, and public Internet Archive Roblox items",
+  "generatedFrom": "YouTube watch-history & Wayback/IA CSVs, anonymized Google Search/Image/Video CSVs, Twitch chat logs, public Internet Archive Roblox items, @wikiepeidia public Roblox creator portfolio, sanitized OpenAI ChatGPT Roblox dev archive (2023–2026), and anonymized social export audit",
   "summary": {
     "youtubeVideosTotal": 371,
     "youtubeWithWaybackMirror": 23,
@@ -19,7 +19,13 @@
     "twitchHighlightsTotal": 46,
     "implicitGoogleQueriesMerged": 32,
     "internetArchiveItemsTotal": 11,
-    "expiredPrivateServerLinksTotal": 2
+    "expiredPrivateServerLinksTotal": 2,
+    "wikiepeidiaPlacesTotal": 5,
+    "wikiepeidiaThumbnailsTotal": 53,
+    "wikiepeidiaAudioUploadsTotal": 27,
+    "openaiCleanConversationsTotal": 105,
+    "openaiPre2022CommunityAudioIdsTotal": 149,
+    "openaiPre2022OfficialAudioIdsTotal": 116
   },
   "internetArchiveItems": [
     {
@@ -4442,5 +4448,2838 @@
       "url": "https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799",
       "status": "Expired"
     }
-  ]
+  ],
+  "creatorPortfolio": {
+    "username": "wikiepeidia",
+    "userId": "186311650",
+    "span": "2016-11-25 to 2026-08-02",
+    "publicPlaces": [
+      {
+        "placeId": "557007884",
+        "universeId": "219778699",
+        "name": "My first place",
+        "created": "2016-11-25",
+        "updated": "2025-03-22",
+        "visits": 0,
+        "visibility": "Public",
+        "url": "https://www.roblox.com/games/557007884",
+        "notes": "Original starter Roblox Studio place created Nov 25, 2016."
+      },
+      {
+        "placeId": "2631746215",
+        "universeId": "944678280",
+        "name": "wikiepeidia's Place Number: 22",
+        "created": "2018-12-08",
+        "updated": "2024-10-03",
+        "visits": 4,
+        "visibility": "Public",
+        "url": "https://www.roblox.com/games/2631746215",
+        "notes": "Destruction sandbox template featured in @wikiepeidia's classic videos (previously used pre-2022 NCS audio)."
+      },
+      {
+        "placeId": "2853570418",
+        "universeId": "1032775928",
+        "name": "Sandbox",
+        "created": "2019-02-14",
+        "updated": "2024-10-03",
+        "visits": 25579,
+        "visibility": "Public",
+        "url": "https://www.roblox.com/games/2853570418",
+        "notes": "Flagship F3X building sandbox (Build 36, ';startbuild' command) with 25,579 visits."
+      },
+      {
+        "placeId": "6445290450",
+        "universeId": null,
+        "name": "benchmark Your computer (Small quiz!)",
+        "created": "2021-02-26",
+        "updated": "2021-02-26",
+        "visits": null,
+        "visibility": "Discovered in OpenAI Export",
+        "url": "https://www.roblox.com/games/6445290450",
+        "notes": "2021 GPU/computer benchmark experience referenced in GDPR erasure compliance inquiry."
+      },
+      {
+        "placeId": "104312261205509",
+        "universeId": "8698903910",
+        "name": "survive the planes",
+        "created": "2025-09-13",
+        "updated": "2025-09-13",
+        "visits": 4,
+        "visibility": "Public",
+        "url": "https://www.roblox.com/games/104312261205509",
+        "notes": "2025 Studio arcade experience defending a neighborhood from AI planes."
+      }
+    ],
+    "gameThumbnailsAndDecals": [
+      {
+        "assetId": "1051665222",
+        "kind": "Game Thumbnail / Image",
+        "name": "Insane Plane game_Image",
+        "created": "2017-09-17"
+      },
+      {
+        "assetId": "1106175530",
+        "kind": "Game Thumbnail / Image",
+        "name": "destroy stuff_Image",
+        "created": "2017-10-14"
+      },
+      {
+        "assetId": "1120484583",
+        "kind": "Game Thumbnail / Image",
+        "name": "free boombox_Image",
+        "created": "2017-10-21"
+      },
+      {
+        "assetId": "1139086410",
+        "kind": "Game Thumbnail / Image",
+        "name": "srry i cant find any good ship_Image",
+        "created": "2017-10-29"
+      },
+      {
+        "assetId": "1245696925",
+        "kind": "Game Thumbnail / Image",
+        "name": "free admin_Image",
+        "created": "2017-12-16"
+      },
+      {
+        "assetId": "1413835110",
+        "kind": "Game Thumbnail / Image",
+        "name": "admin destruction_Image",
+        "created": "2018-02-12"
+      },
+      {
+        "assetId": "1778909646",
+        "kind": "Game Thumbnail / Image",
+        "name": "pro's life_Image",
+        "created": "2018-05-16"
+      },
+      {
+        "assetId": "1820096598",
+        "kind": "Game Thumbnail / Image",
+        "name": "train simulator_Image",
+        "created": "2018-05-22"
+      },
+      {
+        "assetId": "2853570437",
+        "kind": "Game Thumbnail / Image",
+        "name": "shooting simulator_Image",
+        "created": "2019-02-14"
+      },
+      {
+        "assetId": "2905305709",
+        "kind": "Game Thumbnail / Image",
+        "name": "plane roleplay_Image",
+        "created": "2019-02-28"
+      },
+      {
+        "assetId": "3015028985",
+        "kind": "Game Thumbnail / Image",
+        "name": "group join",
+        "created": "2019-03-29"
+      },
+      {
+        "assetId": "3110606165",
+        "kind": "Game Thumbnail / Image",
+        "name": "football simulator_Image",
+        "created": "2019-04-25"
+      },
+      {
+        "assetId": "5100808372",
+        "kind": "Game Thumbnail / Image",
+        "name": "Free gear! (moved here) version 0.12 beta_Image",
+        "created": "2020-05-28"
+      },
+      {
+        "assetId": "6442783281",
+        "kind": "Game Thumbnail / Image",
+        "name": "Benchmark your GPU with this game _Image",
+        "created": "2021-02-25"
+      },
+      {
+        "assetId": "7676053486",
+        "kind": "Game Thumbnail / Image",
+        "name": "benchmark Your phone's GPU chipset _Image",
+        "created": "2021-10-08"
+      },
+      {
+        "assetId": "7725619831",
+        "kind": "Game Thumbnail / Image",
+        "name": "ship simulator_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "7725627316",
+        "kind": "Game Thumbnail / Image",
+        "name": "gun simulator_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "7725630086",
+        "kind": "Game Thumbnail / Image",
+        "name": "free admin_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "7725632230",
+        "kind": "Game Thumbnail / Image",
+        "name": "free ADmin_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "7725639686",
+        "kind": "Game Thumbnail / Image",
+        "name": "free admin_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "7725640705",
+        "kind": "Game Thumbnail / Image",
+        "name": "test_Image",
+        "created": "2021-10-13"
+      },
+      {
+        "assetId": "8003814512",
+        "kind": "Game Thumbnail / Image",
+        "name": "benchmark Your discrete graphic card (random item)",
+        "created": "2021-11-15"
+      },
+      {
+        "assetId": "8003862491",
+        "kind": "Game Thumbnail / Image",
+        "name": "benchmark Your phone's GPU chipset (random stuff)_",
+        "created": "2021-11-15"
+      },
+      {
+        "assetId": "8003863942",
+        "kind": "Game Thumbnail / Image",
+        "name": "Benchmark your Intergrated Graphic( Building)_Imag",
+        "created": "2021-11-15"
+      },
+      {
+        "assetId": "8003933998",
+        "kind": "Game Thumbnail / Image",
+        "name": "The original ROBLOX terrain (UNCOPYLOCK)_Image",
+        "created": "2021-11-15"
+      },
+      {
+        "assetId": "8261782360",
+        "kind": "Game Thumbnail / Image",
+        "name": "wikiepeidia's Place Number: 22_Image",
+        "created": "2021-12-16"
+      },
+      {
+        "assetId": "8526566652",
+        "kind": "Game Thumbnail / Image",
+        "name": "Game for RTX 3090 or high end GPU_Image",
+        "created": "2022-01-13"
+      },
+      {
+        "assetId": "8564795133",
+        "kind": "Game Thumbnail / Image",
+        "name": "The ROBLOX's original baseplate (UNCOPYLOCK)_Image",
+        "created": "2022-01-17"
+      },
+      {
+        "assetId": "8651597082",
+        "kind": "Game Thumbnail / Image",
+        "name": "Game for RTX 3090 or high end GPU_Image",
+        "created": "2022-01-27"
+      },
+      {
+        "assetId": "8901933126",
+        "kind": "Game Thumbnail / Image",
+        "name": "Destroying zombie simulator _Image",
+        "created": "2022-02-22"
+      },
+      {
+        "assetId": "8901959203",
+        "kind": "Game Thumbnail / Image",
+        "name": "Destroying zombie simulator _Image",
+        "created": "2022-02-22"
+      },
+      {
+        "assetId": "9052065598",
+        "kind": "Game Thumbnail / Image",
+        "name": "Practice destroying zombies (update)_Image",
+        "created": "2022-03-09"
+      },
+      {
+        "assetId": "9600361046",
+        "kind": "Game Thumbnail / Image",
+        "name": "escape npc obby (build 25)_Image",
+        "created": "2022-05-11"
+      },
+      {
+        "assetId": "9705630956",
+        "kind": "Game Thumbnail / Image",
+        "name": "destructible world_Image",
+        "created": "2022-05-23"
+      },
+      {
+        "assetId": "9705631605",
+        "kind": "Game Thumbnail / Image",
+        "name": "destructible world_Image",
+        "created": "2022-05-23"
+      },
+      {
+        "assetId": "10100245658",
+        "kind": "Game Thumbnail / Image",
+        "name": "DESTROY&HANGOUT in ROBLOXIA town _Image",
+        "created": "2022-07-03"
+      },
+      {
+        "assetId": "10217933574",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218324113",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218325072",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218325987",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218328074",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218328577",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10218329117",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-07-14"
+      },
+      {
+        "assetId": "10519273391",
+        "kind": "Game Thumbnail / Image",
+        "name": "(update) HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-08"
+      },
+      {
+        "assetId": "10519274634",
+        "kind": "Game Thumbnail / Image",
+        "name": "(update) HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-08"
+      },
+      {
+        "assetId": "10519902364",
+        "kind": "Game Thumbnail / Image",
+        "name": "(update) HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-08"
+      },
+      {
+        "assetId": "10519904792",
+        "kind": "Game Thumbnail / Image",
+        "name": "(update) HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-08"
+      },
+      {
+        "assetId": "10553343166",
+        "kind": "Game Thumbnail / Image",
+        "name": "HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-11"
+      },
+      {
+        "assetId": "10553344874",
+        "kind": "Game Thumbnail / Image",
+        "name": "HANGOUT in ROBLOXIA city_Image",
+        "created": "2022-08-11"
+      },
+      {
+        "assetId": "11625285840",
+        "kind": "Game Thumbnail / Image",
+        "name": "TU LIEM  district_Image",
+        "created": "2022-11-21"
+      },
+      {
+        "assetId": "11625286153",
+        "kind": "Game Thumbnail / Image",
+        "name": "TU LIEM  district_Image",
+        "created": "2022-11-21"
+      },
+      {
+        "assetId": "11775582595",
+        "kind": "Game Thumbnail / Image",
+        "name": "Soldiers VS Monster but AI?_Image",
+        "created": "2022-12-09"
+      },
+      {
+        "assetId": "17469067511",
+        "kind": "Decal",
+        "name": "map of sandbox",
+        "created": "2024-05-12"
+      }
+    ],
+    "originalAudioUploads": [
+      {
+        "assetId": "2935204224",
+        "title": "quc ## #### Nam  (vietnam's national anthem}",
+        "created": "2019-03-08",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "3034714316",
+        "title": "Vietnam national anthem 2010",
+        "created": "2019-04-04",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "5383957234",
+        "title": "VÌ MỘT THẾ GIỚI NGÀY ### ver 2003",
+        "created": "2020-07-20",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9058614918",
+        "title": "NHẠC #### CA",
+        "created": "2022-03-10",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9058640989",
+        "title": "VÌ NHÂN ### #### MÌNH",
+        "created": "2022-03-10",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9058651984",
+        "title": "Vi Một Thế Giới Ngày ### VER 2002",
+        "created": "2022-03-10",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9058665600",
+        "title": "Se Chien Thang full version",
+        "created": "2022-03-10",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9058669163",
+        "title": "##### đến vinh ##### full version",
+        "created": "2022-03-10",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9107020660",
+        "title": "SUPER IDOL making tombs",
+        "created": "2022-03-15",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "9107023696",
+        "title": "SUPER IDOL AT NORTH-LOTTERY-PROGRAM",
+        "created": "2022-03-15",
+        "era": "Pre-2022"
+      },
+      {
+        "assetId": "10279466765",
+        "title": "Samsung SGH E250 start up",
+        "created": "2022-07-19",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "10279468676",
+        "title": "Samsung SGH E250 shutdown",
+        "created": "2022-07-19",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11365968099",
+        "title": "KFC  Chizza",
+        "created": "2022-10-24",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11365969553",
+        "title": "kFC ad",
+        "created": "2022-10-24",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11592035081",
+        "title": "LÊN ĐÀNG",
+        "created": "2022-11-18",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11717053340",
+        "title": "Em Của Mùa World Cup",
+        "created": "2022-12-02",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11877323156",
+        "title": "JVC aD",
+        "created": "2022-12-21",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "11885054728",
+        "title": "México 86",
+        "created": "2022-12-22",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "13490872208",
+        "title": "Chúc T",
+        "created": "2023-05-20",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "13505244906",
+        "title": "LET-SHINE VERSION 1 9/3/22",
+        "created": "2023-05-21",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "16405726004",
+        "title": "From a street intersection",
+        "created": "2024-02-17",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "17442921860",
+        "title": "Tu Liem district radio station opening",
+        "created": "2024-05-10",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "17443125821",
+        "title": "dan phuong district radio station",
+        "created": "2024-05-10",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "99861801994947",
+        "title": "manual army center alarm",
+        "created": "2024-08-28",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "104394387925027",
+        "title": "Autumn afternoon draws you, Past still has you.",
+        "created": "2026-07-05",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "123060059257824",
+        "title": "your train pass mountain, chaos night",
+        "created": "2026-07-05",
+        "era": "Post-2022"
+      },
+      {
+        "assetId": "86284743364311",
+        "title": "Em Cua Mua Euro - FIXED (vanhleg)",
+        "created": "2026-08-02",
+        "era": "Post-2022"
+      }
+    ]
+  },
+  "openaiRobloxForensics": {
+    "span": "2023-03-02 to 2026-09-05",
+    "summary": {
+      "conversationsScannedMatchingRoblox": 201,
+      "conversationsCleanCurated": 105,
+      "byYear": {
+        "2023": 21,
+        "2024": 17,
+        "2025": 45,
+        "2026": 22
+      },
+      "byCategory": {
+        "Roblox Studio & Lua Scripting": 48,
+        "Platform, Safety & History": 21,
+        "Audio & Sound IDs": 7,
+        "Client, Linux & Roblox VNG": 22,
+        "Bee Swarm & Macros": 7
+      },
+      "recoveredPre2022CommunityAudioIds": 149,
+      "recoveredPre2022OfficialAudioIds": 116,
+      "discoveredExternalPlaces": 3,
+      "redactedOrExcludedNote": "Exploit/bypass/cheat queries, profane/inappropriate audio titles, modern post-2022 Creator Store bypassed audio IDs, and unrelated personal conversations are strictly excluded per AGENTS.md."
+    },
+    "discoveredExternalPlaces": [
+      {
+        "placeId": "13242087637",
+        "name": "CodeSampleView_3",
+        "creator": "rafaelwleq",
+        "created": "2023-04-24",
+        "url": "https://www.roblox.com/games/13242087637",
+        "context": "Referenced in ChatGPT conversation (2025-05-14)"
+      },
+      {
+        "placeId": "13772394625",
+        "name": "Blade Ball",
+        "creator": "Wiggity.",
+        "created": "2023-06-17",
+        "url": "https://www.roblox.com/games/13772394625",
+        "context": "Referenced in ChatGPT conversation (2025-05-14)"
+      },
+      {
+        "placeId": "126884695634066",
+        "name": "[⛄] Grow a Garden 🌶️",
+        "creator": "The Garden Game",
+        "created": "2025-03-25",
+        "url": "https://www.roblox.com/games/126884695634066/Grow-a-Garden",
+        "context": "Referenced in ChatGPT conversation (2025-05-29)"
+      }
+    ],
+    "curatedConversations": [
+      {
+        "date": "2023-03-02",
+        "year": 2023,
+        "title": "Roblox Script Template.",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-14",
+        "year": 2023,
+        "title": "Stop Script on Insufficient Money",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-16",
+        "year": 2023,
+        "title": "Change Object Color on Power",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-18",
+        "year": 2023,
+        "title": "Indentation Correction",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-21",
+        "year": 2023,
+        "title": "Customize Kick Message",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-21",
+        "year": 2023,
+        "title": "Single-Time TOS GUI",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2023-08-22",
+        "year": 2023,
+        "title": "Random Cash Increase",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-22",
+        "year": 2023,
+        "title": "Lua Scripting Issues",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-23",
+        "year": 2023,
+        "title": "Organizing Tools in ReplicatedStorage",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-28",
+        "year": 2023,
+        "title": "Random Money & Transparency",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-28",
+        "year": 2023,
+        "title": "Fix Script: Leaderstats Tickets",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-28",
+        "year": 2023,
+        "title": "Camera Controls with Right-Click",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-08-29",
+        "year": 2023,
+        "title": "roblox audio format List for Excel",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2023-09-03",
+        "year": 2023,
+        "title": "Roblox Distance Tracker Leaderstat",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-09-05",
+        "year": 2023,
+        "title": "Delaying Part Touch Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-09-05",
+        "year": 2023,
+        "title": "Agregar moneda y tickets.",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-09-05",
+        "year": 2023,
+        "title": "Roblox Lua Syntax Correction",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-09-06",
+        "year": 2023,
+        "title": "Random Money Value Increase",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2023-09-15",
+        "year": 2023,
+        "title": "Roblox Sound ID Finder",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2023-10-08",
+        "year": 2023,
+        "title": "First Roblox Players Unknown",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2023-11-24",
+        "year": 2023,
+        "title": "Roblox Script: Print Thumbnails",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-01-15",
+        "year": 2024,
+        "title": "Roblox Boot Screen Explanation",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2024-07-21",
+        "year": 2024,
+        "title": "Network Issues Roblox Fix",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2024-08-28",
+        "year": 2024,
+        "title": "Disabling Roblox Graphics Flag",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2024-10-05",
+        "year": 2024,
+        "title": "AHK Script for Key Press",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2024-10-05",
+        "year": 2024,
+        "title": "Jumpscare Game Roblox TOS",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2024-10-05",
+        "year": 2024,
+        "title": "DataStore Ticket Management",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-10-07",
+        "year": 2024,
+        "title": "Leaderboard Update on Join",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-10-08",
+        "year": 2024,
+        "title": "Roblox Unexpected Closure Troubleshooting",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2024-10-10",
+        "year": 2024,
+        "title": "Roblox Chat Tips Script",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2024-10-15",
+        "year": 2024,
+        "title": "Roblox Script Functionality Explained",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-10-16",
+        "year": 2024,
+        "title": "Natro Macro to HIVE HUB",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2024-10-21",
+        "year": 2024,
+        "title": "Cash Per Second Tracker",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-11-11",
+        "year": 2024,
+        "title": "ID Formatting Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-11-13",
+        "year": 2024,
+        "title": "Health GUI Insertion Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-11-19",
+        "year": 2024,
+        "title": "TextLabel KWH Update",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-11-22",
+        "year": 2024,
+        "title": "Horror Fog Settings",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2024-12-16",
+        "year": 2024,
+        "title": "Speedometer Leaderboard Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-01-24",
+        "year": 2025,
+        "title": "Ignore MS Store Roblox",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-02-17",
+        "year": 2025,
+        "title": "Roblox Process Management",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-02-18",
+        "year": 2025,
+        "title": "Tracking Player Movement",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-02-19",
+        "year": 2025,
+        "title": "Auto Respawn for Bosses",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-02-27",
+        "year": 2025,
+        "title": "Right to Erasure Compliance",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-03-01",
+        "year": 2025,
+        "title": "Robux Pricing Summary",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-03-01",
+        "year": 2025,
+        "title": "Excavator Part Breaking Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-03-07",
+        "year": 2025,
+        "title": "Roblox Friend Limit Update",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-03-10",
+        "year": 2025,
+        "title": "Play Roblox on Ubuntu",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-03-20",
+        "year": 2025,
+        "title": "Car Physics Fix Tips",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-03-21",
+        "year": 2025,
+        "title": "Bloxstrap vs Fishtrap Comparison",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-03-22",
+        "year": 2025,
+        "title": "Avoid Roblox Termination Risk",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-03-24",
+        "year": 2025,
+        "title": "Update Sober Roblox Linux",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-03-25",
+        "year": 2025,
+        "title": "Roblox Warning Expiration",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-03-27",
+        "year": 2025,
+        "title": "Roblox Performance Stats Shortcuts",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-04-13",
+        "year": 2025,
+        "title": "Roblox CSS Issue Vietnam",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-04-19",
+        "year": 2025,
+        "title": "RDP vs Roblox CPU Usage",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-04-23",
+        "year": 2025,
+        "title": "Distance Tracker Leaderboard Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-04-24",
+        "year": 2025,
+        "title": "Quick Login 2SV Behavior",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-04-27",
+        "year": 2025,
+        "title": "Copyright Claim Roblox BGM",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2025-05-07",
+        "year": 2025,
+        "title": "Meme SFX Chaos",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2025-05-14",
+        "year": 2025,
+        "title": "Limite de temps Roblox",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-05-14",
+        "year": 2025,
+        "title": "Roblox Server Join Issues",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-05-22",
+        "year": 2025,
+        "title": "Estimate fruit weight Roblox",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2025-05-28",
+        "year": 2025,
+        "title": "Roblox Decal Cloud Storage",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-05-29",
+        "year": 2025,
+        "title": "Grow a Garden Game",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2025-06-20",
+        "year": 2025,
+        "title": "Wikiepeidia Retro Website Idea",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-06-30",
+        "year": 2025,
+        "title": "Roblox server block method",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-07-24",
+        "year": 2025,
+        "title": "Roblox Player Beta Explanation",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-07-29",
+        "year": 2025,
+        "title": "Finding old Roblox streams",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-07-30",
+        "year": 2025,
+        "title": "Bloxstrap memory bomb",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-08-08",
+        "year": 2025,
+        "title": "Roblox username policy",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-08-14",
+        "year": 2025,
+        "title": "Trigger Drawing games Roblox",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "questionaire Roblox",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-08-19",
+        "year": 2025,
+        "title": "Roblox server algorithm issues",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-08-20",
+        "year": 2025,
+        "title": "Zombie infection script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-09-09",
+        "year": 2025,
+        "title": "Rotate propeller in Roblox",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-09-09",
+        "year": 2025,
+        "title": "Bizarre Roblox usernames",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-09-13",
+        "year": 2025,
+        "title": "Roblox captcha frustration",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-09-13",
+        "year": 2025,
+        "title": "Leaderboard with data saving",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-09-19",
+        "year": 2025,
+        "title": "Distance reset issue",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-09-29",
+        "year": 2025,
+        "title": "Convert health to numbers",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2025-10-01",
+        "year": 2025,
+        "title": "Roblox data erasure request",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2025-11-12",
+        "year": 2025,
+        "title": "Water and Roblox lag",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2025-12-15",
+        "year": 2025,
+        "title": "Roblox false positive crash",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-01-11",
+        "year": 2026,
+        "title": "AHK Script for Roblox",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2026-01-14",
+        "year": 2026,
+        "title": "Roblox Chat in 2026",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2026-01-18",
+        "year": 2026,
+        "title": "TV Roblox Performance Limitations",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-02-07",
+        "year": 2026,
+        "title": "Upload Mesh to Roblox",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-03-09",
+        "year": 2026,
+        "title": "AHK Script Patch",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2026-03-10",
+        "year": 2026,
+        "title": "Roblox Built-in Recorder Issues",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-03-20",
+        "year": 2026,
+        "title": "Roblox Physics Chaos",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-04-10",
+        "year": 2026,
+        "title": "AutoHotkey v2 Fix",
+        "category": "Bee Swarm & Macros"
+      },
+      {
+        "date": "2026-04-16",
+        "year": 2026,
+        "title": "Upload Music to Roblox",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2026-04-30",
+        "year": 2026,
+        "title": "Playing Roblox on Blanket",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-05-15",
+        "year": 2026,
+        "title": "Roblox Age Verification Debate",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2026-05-27",
+        "year": 2026,
+        "title": "Roblox Music Script",
+        "category": "Audio & Sound IDs"
+      },
+      {
+        "date": "2026-06-01",
+        "year": 2026,
+        "title": "Roblox vehicle script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-06-02",
+        "year": 2026,
+        "title": "Roblox Moderation Issues",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2026-06-07",
+        "year": 2026,
+        "title": "Roblox Numbers-Only Usernames",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2026-06-08",
+        "year": 2026,
+        "title": "Roblox Group Game Permissions",
+        "category": "Platform, Safety & History"
+      },
+      {
+        "date": "2026-07-02",
+        "year": 2026,
+        "title": "Minecraft vs Roblox VNG",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-07-02",
+        "year": 2026,
+        "title": "Simple Roblox Leaderboard",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-07-17",
+        "year": 2026,
+        "title": "Syncing TimePlayed Datastore",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-07-18",
+        "year": 2026,
+        "title": "Roblox VNG Issues",
+        "category": "Client, Linux & Roblox VNG"
+      },
+      {
+        "date": "2026-07-19",
+        "year": 2026,
+        "title": "Roblox TV Script",
+        "category": "Roblox Studio & Lua Scripting"
+      },
+      {
+        "date": "2026-09-05",
+        "year": 2026,
+        "title": "Roblox Bug Sound Ideas",
+        "category": "Audio & Sound IDs"
+      }
+    ],
+    "recoveredPre2022CommunityAudioIds": [
+      {
+        "assetId": "130808056",
+        "title": "The Most Annoying Sound in the World",
+        "creator": "iamtheman4882",
+        "created": "2013-09-26"
+      },
+      {
+        "assetId": "130944130",
+        "title": "Bonk!",
+        "creator": "Halodrake1",
+        "created": "2013-09-27"
+      },
+      {
+        "assetId": "133379260",
+        "title": "Achievement Sound",
+        "creator": "Maximum_ADHD",
+        "created": "2013-10-23"
+      },
+      {
+        "assetId": "142642350",
+        "title": "Laughing Audience",
+        "creator": "CrazyMcBloxx",
+        "created": "2014-01-19"
+      },
+      {
+        "assetId": "155394143",
+        "title": "Blutarch: run, it's the Skeleton King",
+        "creator": "Halodrake1",
+        "created": "2014-04-29"
+      },
+      {
+        "assetId": "162456532",
+        "title": "Super Mario Bros. 3 - Mushroom",
+        "creator": "CruiserTetron",
+        "created": "2014-06-21"
+      },
+      {
+        "assetId": "170297200",
+        "title": "Cartoon Falling",
+        "creator": "Aurarus",
+        "created": "2014-08-05"
+      },
+      {
+        "assetId": "180384381",
+        "title": "BBC News & Weather Forecast",
+        "creator": "PCsmith9",
+        "created": "2014-10-01"
+      },
+      {
+        "assetId": "186805453",
+        "title": "Five Nights at Freddy's 2:Ventwalk1",
+        "creator": "Draggyy",
+        "created": "2014-11-13"
+      },
+      {
+        "assetId": "200779737",
+        "title": "This is the story of a man named stanley",
+        "creator": "GamingBeacon",
+        "created": "2015-01-05"
+      },
+      {
+        "assetId": "247824088",
+        "title": "A Player has Joined the Game",
+        "creator": "Helloburp",
+        "created": "2015-05-12"
+      },
+      {
+        "assetId": "254833667",
+        "title": "Shotgun Reload Shell in",
+        "creator": "lightpower26",
+        "created": "2015-06-02"
+      },
+      {
+        "assetId": "291315892",
+        "title": "General Lee (LOUD) Horn",
+        "creator": "Hypermatter",
+        "created": "2015-08-30"
+      },
+      {
+        "assetId": "336912999",
+        "title": "[ANNOYING] SAXTON HAAAAAAAAAALEE!",
+        "creator": "Basmylin",
+        "created": "2015-12-28"
+      },
+      {
+        "assetId": "418255766",
+        "title": "Overwatch Tracer Cheers Love The Cavalry's Here",
+        "creator": "Hello891011",
+        "created": "2016-05-22"
+      },
+      {
+        "assetId": "450166903",
+        "title": "[Loud] Minecraft Nerd 2",
+        "creator": "SerfofSweg",
+        "created": "2016-07-07"
+      },
+      {
+        "assetId": "520021655",
+        "title": "Funtime Freddy voice",
+        "creator": "imgvod",
+        "created": "2016-10-10"
+      },
+      {
+        "assetId": "574998190",
+        "title": "Zombie Died SFX | Minecraft",
+        "creator": "ONLYTW3NTYCH4RACT3R5",
+        "created": "2016-12-15"
+      },
+      {
+        "assetId": "630360483",
+        "title": "Mission Failed we'll get em next time",
+        "creator": "creeperdie836",
+        "created": "2017-01-28"
+      },
+      {
+        "assetId": "757154772",
+        "title": "Roblox death sound repeated 274877906944 times",
+        "creator": "6_ejou",
+        "created": "2017-04-29"
+      },
+      {
+        "assetId": "892233254",
+        "title": "Scary Car Commercial Scream LOUD",
+        "creator": "MsMike999",
+        "created": "2017-06-30"
+      },
+      {
+        "assetId": "1135348823",
+        "title": "Albert [LOUD] (AlbertsStuff / Flamingo)",
+        "creator": "MundoJulio",
+        "created": "2017-10-28"
+      },
+      {
+        "assetId": "1166082641",
+        "title": "Windows xp shutdown (LOUD)",
+        "creator": "kit7une",
+        "created": "2017-11-10"
+      },
+      {
+        "assetId": "1180206217",
+        "title": "Asriel voice",
+        "creator": "7dusts",
+        "created": "2017-11-16"
+      },
+      {
+        "assetId": "1279204356",
+        "title": "REALLY LOUD",
+        "creator": "iranathan",
+        "created": "2017-12-28"
+      },
+      {
+        "assetId": "1282502889",
+        "title": "THE LOUDEST THING ON ROBLOX",
+        "creator": "Sax_MachineGirl",
+        "created": "2017-12-29"
+      },
+      {
+        "assetId": "1330835992",
+        "title": "ANNOYING SOUND (LOUD) (100 SALES)",
+        "creator": "astroswrId",
+        "created": "2018-01-15"
+      },
+      {
+        "assetId": "1387765086",
+        "title": "Ａｎｎｏｙｉｎｇ",
+        "creator": "TheBestBudds",
+        "created": "2018-02-03"
+      },
+      {
+        "assetId": "1711040364",
+        "title": "loud chewing",
+        "creator": "Polarcapsx",
+        "created": "2018-05-04"
+      },
+      {
+        "assetId": "1833784028",
+        "title": "Subscribe to AndreiGames on Youtube!",
+        "creator": "OfficialAndrei",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1857369248",
+        "title": "SCP : Comix Mod Plague Doctor Saying",
+        "creator": "DangerOfBuilding3",
+        "created": "2018-05-29"
+      },
+      {
+        "assetId": "2321413961",
+        "title": "ultimate custom night Jack O Chica Voice",
+        "creator": "Senor_Toybonnie",
+        "created": "2018-09-08"
+      },
+      {
+        "assetId": "2379212055",
+        "title": "LOUD BIRD SOUND ANNOYING EAR BLASTER",
+        "creator": "PerksBurnt",
+        "created": "2018-09-20"
+      },
+      {
+        "assetId": "2401760595",
+        "title": "Jayingee Yelling MOM I'M RECORDING! (Warning Loud)",
+        "creator": "BlockMan208",
+        "created": "2018-09-26"
+      },
+      {
+        "assetId": "2473639958",
+        "title": "monkey sounds",
+        "creator": "xLilFatherFigure",
+        "created": "2018-10-11"
+      },
+      {
+        "assetId": "2695434337",
+        "title": "Random Audio (its loud btw)",
+        "creator": "7dusts",
+        "created": "2018-12-31"
+      },
+      {
+        "assetId": "2700037721",
+        "title": "ear destroyer",
+        "creator": "r_ockk",
+        "created": "2019-01-01"
+      },
+      {
+        "assetId": "2745270351",
+        "title": "[TikTok] Kêu quá trời mà k ra mở cửa.",
+        "creator": "Group Roblox Pro Việt Nam",
+        "created": "2019-01-13"
+      },
+      {
+        "assetId": "2747378326",
+        "title": "CS:S Five-SeveN Shot",
+        "creator": "554676",
+        "created": "2019-01-13"
+      },
+      {
+        "assetId": "2784767783",
+        "title": "Bruh Sound Effect EAR HURT",
+        "creator": "DancingDegenerate",
+        "created": "2019-01-26"
+      },
+      {
+        "assetId": "2810941511",
+        "title": "[FAILED AUDIO] (Too loud)",
+        "creator": "KroJlik",
+        "created": "2019-02-02"
+      },
+      {
+        "assetId": "2812768435",
+        "title": "Mario Fire Sound Effect",
+        "creator": "UnobtainableDust",
+        "created": "2019-02-03"
+      },
+      {
+        "assetId": "2883035475",
+        "title": "Con Bướm Xuân X 3.14",
+        "creator": "RobloNhatanh",
+        "created": "2019-02-22"
+      },
+      {
+        "assetId": "3008598428",
+        "title": "hit_by_truck.mp4",
+        "creator": "BeezelduD",
+        "created": "2019-03-26"
+      },
+      {
+        "assetId": "3177712713",
+        "title": "Gun Machine (Super Loud)",
+        "creator": "SmukRun",
+        "created": "2019-05-14"
+      },
+      {
+        "assetId": "3182304803",
+        "title": "TRTF 3 Jumpscare (Loud)",
+        "creator": "NoobNoobNoobNoob53",
+        "created": "2019-05-15"
+      },
+      {
+        "assetId": "3362346832",
+        "title": "(minecraft) hurt3.ogg",
+        "creator": "txnes",
+        "created": "2019-06-25"
+      },
+      {
+        "assetId": "3401225902",
+        "title": "Tyler1 Car Sound",
+        "creator": "CptSpaw123",
+        "created": "2019-07-02"
+      },
+      {
+        "assetId": "3404932730",
+        "title": "Alex Kid - The Lost Stars (SMS): Ahhh!",
+        "creator": "marcosvinicius207",
+        "created": "2019-07-02"
+      },
+      {
+        "assetId": "3482374640",
+        "title": "PS2 Start up (loud)",
+        "creator": "faylett",
+        "created": "2019-07-16"
+      },
+      {
+        "assetId": "3572644080",
+        "title": "Peek A Boo Bear- Spirit Halloween",
+        "creator": "YoYoGaming07",
+        "created": "2019-08-01"
+      },
+      {
+        "assetId": "3599434273",
+        "title": "Altitude500",
+        "creator": "FrankAviator",
+        "created": "2019-08-05"
+      },
+      {
+        "assetId": "3599444347",
+        "title": "Altitude50",
+        "creator": "FrankAviator",
+        "created": "2019-08-05"
+      },
+      {
+        "assetId": "3599450095",
+        "title": "AltitudeMinimums",
+        "creator": "FrankAviator",
+        "created": "2019-08-05"
+      },
+      {
+        "assetId": "3610833859",
+        "title": "SinkRate",
+        "creator": "FrankAviator",
+        "created": "2019-08-07"
+      },
+      {
+        "assetId": "3611090854",
+        "title": "TooLowGear",
+        "creator": "FrankAviator",
+        "created": "2019-08-07"
+      },
+      {
+        "assetId": "3737090890",
+        "title": "Bruh",
+        "creator": "JJBIoxxer",
+        "created": "2019-08-26"
+      },
+      {
+        "assetId": "3900067524",
+        "title": "Train Horn LOUD (Audio made by iiiVurze)",
+        "creator": "iiiVurze",
+        "created": "2019-09-15"
+      },
+      {
+        "assetId": "3968140558",
+        "title": "(LOUD VOLUME) McDonalds new order noise.",
+        "creator": "PhoTheBowlOfNoodles",
+        "created": "2019-09-24"
+      },
+      {
+        "assetId": "4050460468",
+        "title": "Chicken Cluck",
+        "creator": "The Rainbow Omega Group",
+        "created": "2019-10-05"
+      },
+      {
+        "assetId": "4086021540",
+        "title": "clock",
+        "creator": "Paladinzzz2",
+        "created": "2019-10-09"
+      },
+      {
+        "assetId": "4203251375",
+        "title": "iphone alarm [loud]",
+        "creator": "Kiriakashi",
+        "created": "2019-10-24"
+      },
+      {
+        "assetId": "4316136477",
+        "title": "Super Mario On The PS4 (meme)",
+        "creator": "Shadow_TrapGaming",
+        "created": "2019-11-06"
+      },
+      {
+        "assetId": "4331052561",
+        "title": "Stone grind or sliding sfx",
+        "creator": "YellowCoolPokemonMan",
+        "created": "2019-11-08"
+      },
+      {
+        "assetId": "4594391700",
+        "title": "Clean Sweep Candy Crane - Credit",
+        "creator": "Pixelated_MC",
+        "created": "2020-01-12"
+      },
+      {
+        "assetId": "4704587577",
+        "title": "button_press",
+        "creator": "Horrorsounds5",
+        "created": "2020-02-18"
+      },
+      {
+        "assetId": "4769589095",
+        "title": "Can You Hear Me? (Loud)",
+        "creator": "ashyvers",
+        "created": "2020-03-11"
+      },
+      {
+        "assetId": "4863923483",
+        "title": "LOUD ACCELERATION",
+        "creator": "NordicRider",
+        "created": "2020-04-05"
+      },
+      {
+        "assetId": "4954866176",
+        "title": "EXTREMELY LOUD WARNING (CAREFUL!)",
+        "creator": "Preinstallable",
+        "created": "2020-04-28"
+      },
+      {
+        "assetId": "5113630674",
+        "title": "Sr Pelo Scream{LOUD}",
+        "creator": "TinyHxppy",
+        "created": "2020-05-30"
+      },
+      {
+        "assetId": "5143530626",
+        "title": "vietnamese man speaking",
+        "creator": "Jemzssee",
+        "created": "2020-06-06"
+      },
+      {
+        "assetId": "5156373841",
+        "title": "Tactical Nuke Alarm (cleanest)",
+        "creator": "hboogy101",
+        "created": "2020-06-09"
+      },
+      {
+        "assetId": "5351534657",
+        "title": "sound_test.wav",
+        "creator": "give me beans",
+        "created": "2020-07-15"
+      },
+      {
+        "assetId": "5354961019",
+        "title": "Wonder Weapon Pick Up - Call of Duty: Zombies",
+        "creator": "ArbyRandom",
+        "created": "2020-07-15"
+      },
+      {
+        "assetId": "5445402580",
+        "title": "You know the rules and so do i, Say goodbye",
+        "creator": "StoleMyMiIIions",
+        "created": "2020-07-27"
+      },
+      {
+        "assetId": "5560182875",
+        "title": "You know what, I give up, goodbye!",
+        "creator": "it's joke",
+        "created": "2020-08-14"
+      },
+      {
+        "assetId": "5644420401",
+        "title": "Ringside - Pose for the Fans! (1)",
+        "creator": "seh_vie",
+        "created": "2020-09-02"
+      },
+      {
+        "assetId": "5690650890",
+        "title": "Englishmese",
+        "creator": "anhkhoi123K",
+        "created": "2020-09-14"
+      },
+      {
+        "assetId": "5697965006",
+        "title": "DEAGLE / Desert Eagle Reload",
+        "creator": "cobalqt",
+        "created": "2020-09-16"
+      },
+      {
+        "assetId": "5797589944",
+        "title": "Ellis's Scream",
+        "creator": "Zehhy",
+        "created": "2020-10-06"
+      },
+      {
+        "assetId": "5825214929",
+        "title": "Windows 7 Startup (Loud)",
+        "creator": "darkcat735",
+        "created": "2020-10-13"
+      },
+      {
+        "assetId": "5902433136",
+        "title": "Beep",
+        "creator": "narswee",
+        "created": "2020-10-31"
+      },
+      {
+        "assetId": "5938361227",
+        "title": "Nicki Minaj Laughing 3",
+        "creator": "SurviveGameMaker",
+        "created": "2020-11-10"
+      },
+      {
+        "assetId": "5987688492",
+        "title": "ROBLOX Official Oof Sound",
+        "creator": "Cool_Boy200902",
+        "created": "2020-11-22"
+      },
+      {
+        "assetId": "6114150830",
+        "title": "OH YEAH WELL SEE HOW YOU LIKE IT, DUMB CAT",
+        "creator": "Kellenbot",
+        "created": "2020-12-20"
+      },
+      {
+        "assetId": "6311146242",
+        "title": "SCP-1033-RU - Damage2.ogg",
+        "creator": "Rufus14",
+        "created": "2021-01-28"
+      },
+      {
+        "assetId": "6385952274",
+        "title": "19 dollar fortnite card",
+        "creator": "Robloxian993081731",
+        "created": "2021-02-13"
+      },
+      {
+        "assetId": "6427919074",
+        "title": "Loud Drip Goku",
+        "creator": "Aaureliancosmartaeus",
+        "created": "2021-02-21"
+      },
+      {
+        "assetId": "6461722330",
+        "title": "Roblox Dance Potion Song (Louder)",
+        "creator": "missguad",
+        "created": "2021-03-01"
+      },
+      {
+        "assetId": "6475753526",
+        "title": "RMS Olympic Horn 1934 (Louder)",
+        "creator": "SpankyGamer2004",
+        "created": "2021-03-05"
+      },
+      {
+        "assetId": "6487873144",
+        "title": "WHEN YOUR MOM EATS ALL THE PIZZA ROLLS",
+        "creator": "wizards castle",
+        "created": "2021-03-07"
+      },
+      {
+        "assetId": "6520051750",
+        "title": "LES GOOOOOO",
+        "creator": "ArbyRandom",
+        "created": "2021-03-14"
+      },
+      {
+        "assetId": "6548925147",
+        "title": "SCP - 096 Angered | Chase | Kill",
+        "creator": "Mordazeth",
+        "created": "2021-03-21"
+      },
+      {
+        "assetId": "6673004638",
+        "title": "Random Sound Effect V2",
+        "creator": "Quusion",
+        "created": "2021-04-12"
+      },
+      {
+        "assetId": "6680495507",
+        "title": "funny meow",
+        "creator": "VirtualPalace",
+        "created": "2021-04-14"
+      },
+      {
+        "assetId": "6680801893",
+        "title": "gun sound effect (game development)",
+        "creator": "machport_alt",
+        "created": "2021-04-14"
+      },
+      {
+        "assetId": "6689498326",
+        "title": "String guitar",
+        "creator": "baesicss",
+        "created": "2021-04-16"
+      },
+      {
+        "assetId": "6721974349",
+        "title": "LOUD CAMRY HORN!",
+        "creator": "Kwerke_Individual",
+        "created": "2021-04-24"
+      },
+      {
+        "assetId": "6725699536",
+        "title": "Ba-Con-Ai-Dang-Gap-Cac-Van-De-Ve-Xuong-Khop-Ban-Go",
+        "creator": "ShinosukeOP",
+        "created": "2021-04-25"
+      },
+      {
+        "assetId": "6770303644",
+        "title": "Minecraft Chest",
+        "creator": "AlonsoxD204",
+        "created": "2021-05-05"
+      },
+      {
+        "assetId": "6778050734",
+        "title": "UI Hover",
+        "creator": "LilNasCyrus",
+        "created": "2021-05-06"
+      },
+      {
+        "assetId": "6787686247",
+        "title": "LOUD You've been trolled",
+        "creator": "LucSky_Walker",
+        "created": "2021-05-08"
+      },
+      {
+        "assetId": "6805032026",
+        "title": "Flute_Melody SoundEffect 1 (for Orchestra 1)",
+        "creator": "FreyZinnAlt",
+        "created": "2021-05-12"
+      },
+      {
+        "assetId": "6819593773",
+        "title": "camera click",
+        "creator": "nokiaysnowy",
+        "created": "2021-05-15"
+      },
+      {
+        "assetId": "6841685130",
+        "title": "ButtonPress_53",
+        "creator": "Muarci1899",
+        "created": "2021-05-20"
+      },
+      {
+        "assetId": "6844230235",
+        "title": "cybergun shot",
+        "creator": "tabsalthehehe",
+        "created": "2021-05-21"
+      },
+      {
+        "assetId": "6846591511",
+        "title": "Loud Camry Startup LOL",
+        "creator": "Kwerke_Individual",
+        "created": "2021-05-21"
+      },
+      {
+        "assetId": "6853070044",
+        "title": "Chainsaw",
+        "creator": "xxfares",
+        "created": "2021-05-23"
+      },
+      {
+        "assetId": "6872126938",
+        "title": "LaserGun_10",
+        "creator": "6akerYaMaker",
+        "created": "2021-05-27"
+      },
+      {
+        "assetId": "6893776529",
+        "title": "ambuent rain forest!!",
+        "creator": "LieuReal",
+        "created": "2021-06-01"
+      },
+      {
+        "assetId": "6910924129",
+        "title": "peter griffin says fortnite",
+        "creator": "Baghdad House of Wisdom",
+        "created": "2021-06-05"
+      },
+      {
+        "assetId": "6913550990",
+        "title": "FNAF 2 Song",
+        "creator": "YourBFFGretchen",
+        "created": "2021-06-05"
+      },
+      {
+        "assetId": "6924735395",
+        "title": "gun_shot_2",
+        "creator": "DexsityIsSoTrash",
+        "created": "2021-06-07"
+      },
+      {
+        "assetId": "6933147325",
+        "title": "cartoony",
+        "creator": "SwKiro",
+        "created": "2021-06-09"
+      },
+      {
+        "assetId": "6953898257",
+        "title": "bruh",
+        "creator": "RH0A",
+        "created": "2021-06-14"
+      },
+      {
+        "assetId": "6958846906",
+        "title": "Chinese Man Explaining",
+        "creator": "iiSharkBus",
+        "created": "2021-06-15"
+      },
+      {
+        "assetId": "6969537950",
+        "title": "Star Platinum The World Voiceline + SFX (SO)",
+        "creator": "cyberglunk",
+        "created": "2021-06-18"
+      },
+      {
+        "assetId": "6984999899",
+        "title": "bell_sfx.ogg",
+        "creator": "samuelsilvaloiola",
+        "created": "2021-06-21"
+      },
+      {
+        "assetId": "7014573768",
+        "title": "pew sfx",
+        "creator": "954g",
+        "created": "2021-06-27"
+      },
+      {
+        "assetId": "7019388713",
+        "title": "der peter will das ich ihm essen bringe",
+        "creator": "JungIeBeatzz",
+        "created": "2021-06-29"
+      },
+      {
+        "assetId": "7027478787",
+        "title": "John Cena Speaking Chinese With Ice Cream (Full)",
+        "creator": "Rogi's Epic Clothing :)",
+        "created": "2021-06-30"
+      },
+      {
+        "assetId": "7102104530",
+        "title": "Ship horn (LOUD)",
+        "creator": "Noxxical",
+        "created": "2021-07-15"
+      },
+      {
+        "assetId": "7108789306",
+        "title": "Anh bạn à",
+        "creator": "bunsembe",
+        "created": "2021-07-17"
+      },
+      {
+        "assetId": "7147215136",
+        "title": "GO TO SLEEP (LOUD)",
+        "creator": "ropeccool",
+        "created": "2021-07-24"
+      },
+      {
+        "assetId": "7203041731",
+        "title": "2017 Volkswagen Passat Loud horn",
+        "creator": "EmptyAden",
+        "created": "2021-08-04"
+      },
+      {
+        "assetId": "7269685040",
+        "title": "Among Us - Fix Wiring [Loud Wire]",
+        "creator": "Infinity CodeBlue Studio",
+        "created": "2021-08-17"
+      },
+      {
+        "assetId": "7280017311",
+        "title": "John Cena Ice Cream Meme",
+        "creator": "KAMAHTAYAN",
+        "created": "2021-08-19"
+      },
+      {
+        "assetId": "7363412529",
+        "title": "rickroll",
+        "creator": "clubmaggie342",
+        "created": "2021-08-30"
+      },
+      {
+        "assetId": "7400310997",
+        "title": "Minecraft Death Sound LOUD",
+        "creator": "ForestFeline032",
+        "created": "2021-09-04"
+      },
+      {
+        "assetId": "7405472944",
+        "title": "Siren Head chase (OLD) (LOOPS)",
+        "creator": "stroptz",
+        "created": "2021-09-04"
+      },
+      {
+        "assetId": "7420661272",
+        "title": "Mitsubishi jet towel hand dryer",
+        "creator": "GreenNatureGreat",
+        "created": "2021-09-06"
+      },
+      {
+        "assetId": "7428936867",
+        "title": "Regular show intro Loud",
+        "creator": "Disneyisthebomb",
+        "created": "2021-09-07"
+      },
+      {
+        "assetId": "7436185373",
+        "title": "Windows XP Critical Stop Loud",
+        "creator": "Guest_6914",
+        "created": "2021-09-08"
+      },
+      {
+        "assetId": "7662116657",
+        "title": "Left 4 Dead 2 Voice Line - Ellis On The Way!",
+        "creator": "PockyDemon",
+        "created": "2021-10-06"
+      },
+      {
+        "assetId": "7992960012",
+        "title": "rick roll but it has a twist (700+ TAKEN!!)",
+        "creator": "TwiistedMeowth",
+        "created": "2021-11-14"
+      },
+      {
+        "assetId": "8129499113",
+        "title": "guy making car noises vine",
+        "creator": "mih_ajIa",
+        "created": "2021-11-28"
+      },
+      {
+        "assetId": "8147012902",
+        "title": "4sec LiveAnotherDay",
+        "creator": "2Q_26",
+        "created": "2021-12-01"
+      },
+      {
+        "assetId": "8280193916",
+        "title": "[WARNING: LOUD] Triple trouble robotnik jumpscare",
+        "creator": "Pixelnyan_XD",
+        "created": "2021-12-18"
+      },
+      {
+        "assetId": "8280196339",
+        "title": "[WARNING: LOUD] Triple trouble tails jumpscare",
+        "creator": "Pixelnyan_XD",
+        "created": "2021-12-18"
+      },
+      {
+        "assetId": "8309623875",
+        "title": "sonic sign post sound",
+        "creator": "ScripterNumbers",
+        "created": "2021-12-21"
+      },
+      {
+        "assetId": "8502168540",
+        "title": "Pokemon Emerald Low HP Sound [LOUD]",
+        "creator": "L0jac",
+        "created": "2022-01-10"
+      },
+      {
+        "assetId": "8528441441",
+        "title": "Sonic Moving Spike",
+        "creator": "XL_Paranoid",
+        "created": "2022-01-13"
+      },
+      {
+        "assetId": "8603227350",
+        "title": "Clash Royale Angry King",
+        "creator": "caramelondi",
+        "created": "2022-01-21"
+      },
+      {
+        "assetId": "9064736028",
+        "title": "Laughing",
+        "creator": "Just Uninteresting Games (98)",
+        "created": "2022-03-11"
+      },
+      {
+        "assetId": "9111296673",
+        "title": "VERY LOUD SOUND",
+        "creator": "IBSDURV",
+        "created": "2022-03-15"
+      },
+      {
+        "assetId": "9114161522",
+        "title": "Talking Ben - No (High Quality)",
+        "creator": "Th3R0bl0x_K1tt3n",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9114162678",
+        "title": "Talking Ben - Laugh (High Quality)",
+        "creator": "Th3R0bl0x_K1tt3n",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9122009145",
+        "title": "4 z roblox intro omg",
+        "creator": "the_v4mpsAre0ut",
+        "created": "2022-03-17"
+      },
+      {
+        "assetId": "9124780123",
+        "title": "Sparo loop",
+        "creator": "EpicGqa",
+        "created": "2022-03-17"
+      }
+    ],
+    "recoveredPre2022OfficialAudioIds": [
+      {
+        "assetId": "1836280076",
+        "title": "Symphony #9 - Finale \"Ode To Joy\"",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1836281207",
+        "title": "William Tell Overture",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1836282791",
+        "title": "Hungarian Dance #5",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1836487068",
+        "title": "Mr Big Cha Cha",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1836786797",
+        "title": "Sonic Twistin",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1836894438",
+        "title": "The Spectre",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1837149094",
+        "title": "Thi Cam",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1837165448",
+        "title": "Than Hoa",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1837179071",
+        "title": "Viet Tri",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1837430799",
+        "title": "Mo Li Hua",
+        "creator": "APMOfficial",
+        "created": "2018-05-25"
+      },
+      {
+        "assetId": "1837474791",
+        "title": "Canon de Pachelbel",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1837879082",
+        "title": "Paradise Falls",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838367710",
+        "title": "Waiting For Bozo",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838457617",
+        "title": "Clair De Lune",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838591268",
+        "title": "Halloween March",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838603107",
+        "title": "William Tell",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838661547",
+        "title": "Old Cartoon (30s)",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838667039",
+        "title": "Ode To Christmas",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838881021",
+        "title": "Xian Ren",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838881033",
+        "title": "Zhong Guo Nu Ren",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838881087",
+        "title": "Wei Xian",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1838910172",
+        "title": "Spring In Saigon",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1839286187",
+        "title": "Jingle Bells Rock",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1839286325",
+        "title": "We Wish You A Merry Christmas Rock",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1839302619",
+        "title": "Auld Lang Syne Kitsch",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1839834293",
+        "title": "Driving Simulator",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840194801",
+        "title": "Can-Can",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840246654",
+        "title": "Symphony #9, Ode To Joy",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840271897",
+        "title": "Horror Atmosphere (A)",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840443935",
+        "title": "Entry Of The Gladiators",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840809865",
+        "title": "Ying Tong",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1840886500",
+        "title": "Malaysia",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1841049762",
+        "title": "Dixie",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1841140696",
+        "title": "Soviet March",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1841476350",
+        "title": "Happy-Go-Lively",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842104389",
+        "title": "Feel Good All the Time (a)",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842148154",
+        "title": "\"Eine Kleine Nachtmusik, 1st Mvt\"",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842150151",
+        "title": "Turkish March",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842306658",
+        "title": "Activity",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842325565",
+        "title": "Clasical Rock",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842492697",
+        "title": "Cen Tien Xi Guang",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842493021",
+        "title": "Guang Yu Ying",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842558494",
+        "title": "Skull Crusher",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842697190",
+        "title": "Doctor",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842767821",
+        "title": "Huan Ying",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842798784",
+        "title": "Dreaming Buddha",
+        "creator": "APMOfficial",
+        "created": "2018-05-26"
+      },
+      {
+        "assetId": "1842971889",
+        "title": "Canon in D",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1843290406",
+        "title": "Little Buddha",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1843404009",
+        "title": "Happy Song",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1843660600",
+        "title": "Horror",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1843660604",
+        "title": "Horror",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845015509",
+        "title": "Laughing",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845321082",
+        "title": "Chill Jazz",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845570402",
+        "title": "Jingle Bells",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845688177",
+        "title": "Cool Buddha",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845861160",
+        "title": "Tong Yon H",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845902048",
+        "title": "Sao Meo",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845902117",
+        "title": "Sao Ho Mong",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845902352",
+        "title": "Dao Nam",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845902473",
+        "title": "Qua Cau Gio Bay",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845916376",
+        "title": "Long Chi Yue",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845918407",
+        "title": "National Anthem Of China A",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845920580",
+        "title": "Xang Xe",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845920632",
+        "title": "Trong Chien",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845920681",
+        "title": "Dam Ma",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845922899",
+        "title": "National Anthem Of Viet-nam",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845965754",
+        "title": "Behind The Great Wall",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845965979",
+        "title": "On Buddha's Land",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1845968654",
+        "title": "Gong Xi Fa Cai A",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846088038",
+        "title": "Morning Mood (f.\"peer Gynt Suite No.1\")",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846091487",
+        "title": "Can Can",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846272124",
+        "title": "Hungarian Rhapsody No.2 D",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846272412",
+        "title": "Hungarian Rhapsody No.6 D",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846418194",
+        "title": "Beethoven's Ode To Joy",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846503777",
+        "title": "Chinese New Year A",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846600749",
+        "title": "Usa National Anthem B - America, The Beautiful",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846669668",
+        "title": "Sonic Station L",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1846821572",
+        "title": "We Wish You A Merry Christmas",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847124252",
+        "title": "SERENADE No.1 D-Maj. op.11-Allegro molto",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847145573",
+        "title": "Sonata For Harpsichord In C-major K.406",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847169170",
+        "title": "Brandenburg Concerto No.4 In G Major, Bwv 1049",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847409951",
+        "title": "Rock The Can-can A",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847569683",
+        "title": "Little Serenade",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847606521",
+        "title": "I'm Gonna Get Up Remix C",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1847795501",
+        "title": "Toreador From Carmen C",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1848045894",
+        "title": "\"Symphony #5 - Andante, Allegro\"",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1848053699",
+        "title": "Toreador Song From Carmen",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1848064569",
+        "title": "Grand Brilliant Waltz In E-flat Op.18",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1848067083",
+        "title": "Festival Overture 1812 Op.49",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "1848080541",
+        "title": "Salon-tiroler-polka",
+        "creator": "APMOfficial",
+        "created": "2018-05-27"
+      },
+      {
+        "assetId": "5409836121",
+        "title": "Aiobahn feat. Cozi Zuehlsdorff - Medusa",
+        "creator": "Monstercat",
+        "created": "2020-07-22"
+      },
+      {
+        "assetId": "5410082097",
+        "title": "Bad Computer & Danyka Nadeau - Chasing Clouds",
+        "creator": "Monstercat",
+        "created": "2020-07-22"
+      },
+      {
+        "assetId": "5410082346",
+        "title": "Hoaprox & Rogue - New World",
+        "creator": "Monstercat",
+        "created": "2020-07-22"
+      },
+      {
+        "assetId": "7023690024",
+        "title": "Direct & Essenger - Labyrinth",
+        "creator": "Monstercat",
+        "created": "2021-06-29"
+      },
+      {
+        "assetId": "7024101188",
+        "title": "Fransis Derelle & Josh Rubin - Same Mistake",
+        "creator": "Monstercat",
+        "created": "2021-06-30"
+      },
+      {
+        "assetId": "7024154355",
+        "title": "Laszlo - Feels Like Love",
+        "creator": "Monstercat",
+        "created": "2021-06-30"
+      },
+      {
+        "assetId": "7028977687",
+        "title": "Stonebank - What Are You Waiting For",
+        "creator": "Monstercat",
+        "created": "2021-07-01"
+      },
+      {
+        "assetId": "9038249898",
+        "title": "I Love You Cha Cha (Chinese Version)",
+        "creator": "APMOfficial",
+        "created": "2022-03-07"
+      },
+      {
+        "assetId": "9039981149",
+        "title": "Horror",
+        "creator": "APMOfficial",
+        "created": "2022-03-07"
+      },
+      {
+        "assetId": "9040049890",
+        "title": "Wheels On The Bus",
+        "creator": "APMOfficial",
+        "created": "2022-03-07"
+      },
+      {
+        "assetId": "9042572215",
+        "title": "Lift Your Eyes",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9042918665",
+        "title": "Fire Song (Tân yn Llyn) - 60 - Instrumental",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9045749260",
+        "title": "1812 Overture (b 60)",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9045749513",
+        "title": "William Tell Overture (b 60)",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9045766074",
+        "title": "The Four Seasons - Spring (a)",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9045770871",
+        "title": "Nocturne in E-Flat Major, Op. 9, No. 2 (60a)",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9046356479",
+        "title": "Don Giovanni - Fin Ch'han Dal Vino (Full)",
+        "creator": "APMOfficial",
+        "created": "2022-03-08"
+      },
+      {
+        "assetId": "9112777624",
+        "title": "Fan Swish Rhythmic 1 (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9112823197",
+        "title": "Lava Rumble 1 (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9113188672",
+        "title": "Assault Rifle 18 (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9119459900",
+        "title": "Spider Web Shoot Juicy Shots 4 (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9120251698",
+        "title": "Train Slow Pass By 2 (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-16"
+      },
+      {
+        "assetId": "9125713501",
+        "title": "Nightmare Yelling Bursts Of Distorted Scream (SFX)",
+        "creator": "ProSoundEffects",
+        "created": "2022-03-17"
+      },
+      {
+        "assetId": "9245552700",
+        "title": "Parry Gripp - TacoBot 3000",
+        "creator": "ParryGripp",
+        "created": "2022-03-31"
+      },
+      {
+        "assetId": "9245561450",
+        "title": "Parry Gripp - Chicken Nugget Dreamland",
+        "creator": "ParryGripp",
+        "created": "2022-03-31"
+      },
+      {
+        "assetId": "11265148479",
+        "title": "Sirfake - Amogus (Eurobeat Remix)",
+        "creator": "Clippsly",
+        "created": "2022-10-14"
+      }
+    ]
+  },
+  "socialExportAudit": {
+    "publicPostsAndCommentsRobloxHits": 0,
+    "directMessageRobloxMentions": 10,
+    "mentionYears": "2021–2023",
+    "topicsObserved": [
+      "Bee Swarm Simulator",
+      "General Roblox gaming"
+    ],
+    "robloxUrlsOrAssetIdsFound": 0,
+    "privacyNote": "Private direct message contents, friend names, and personal social profile links are strictly excluded per repository privacy policy (AGENTS.md)."
+  }
 }

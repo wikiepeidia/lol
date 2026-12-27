@@ -530,6 +530,7 @@
         <button type="button" class="tab-btn" data-tab="deep">Deep Forensics (2015–2026) <span class="tab-count" id="cnt-deep">0</span></button>
         <button type="button" class="tab-btn" data-tab="history">Full History Log <span class="tab-count" id="cnt-history">0</span></button>
         <button type="button" class="tab-btn" data-tab="media">YouTube, Twitch &amp; Web Archive <span class="tab-count" id="cnt-media">0</span></button>
+        <button type="button" class="tab-btn" data-tab="creator">Creator &amp; Dev Forensics <span class="tab-count" id="cnt-creator">0</span></button>
       </nav>
       <div class="search-wrap">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -545,6 +546,7 @@
     <div id="tab-deep" class="tab-panel hidden"></div>
     <div id="tab-history" class="tab-panel hidden"></div>
     <div id="tab-media" class="tab-panel hidden"></div>
+    <div id="tab-creator" class="tab-panel hidden"></div>
   </main>
 
   <script>
@@ -588,6 +590,8 @@
       let hideRedacted = false;
       let mediaFilter = "all";
       let mediaGame = "all";
+      let convCat = "all";
+      let oaAudioKind = "community";
       let query = "";
 
       document.getElementById("subtitle-meta").textContent =
@@ -601,6 +605,14 @@
       document.getElementById("cnt-history").textContent = timeline ? timeline.totalEntries : 0;
       document.getElementById("cnt-media").textContent = mediaExtras
         ? mediaExtras.summary.youtubeVideosTotal + mediaExtras.summary.twitchHighlightsTotal + mediaExtras.summary.internetArchiveItemsTotal
+        : 0;
+      document.getElementById("cnt-creator").textContent = mediaExtras?.creatorPortfolio && mediaExtras?.openaiRobloxForensics
+        ? (mediaExtras.summary.wikiepeidiaPlacesTotal || 0) +
+          (mediaExtras.summary.wikiepeidiaThumbnailsTotal || 0) +
+          (mediaExtras.summary.wikiepeidiaAudioUploadsTotal || 0) +
+          (mediaExtras.summary.openaiCleanConversationsTotal || 0) +
+          (mediaExtras.summary.openaiPre2022CommunityAudioIdsTotal || 0) +
+          (mediaExtras.summary.openaiPre2022OfficialAudioIdsTotal || 0)
         : 0;
 
       const kpis = [
@@ -1425,6 +1437,183 @@
         });
       }
 
+      function renderCreatorForensics() {
+        const el = document.getElementById("tab-creator");
+        if (!mediaExtras?.creatorPortfolio || !mediaExtras?.openaiRobloxForensics) {
+          el.innerHTML = '<div class="panel"><div class="empty-state">Creator &amp; OpenAI dev forensics not loaded.</div></div>';
+          return;
+        }
+        const cp = mediaExtras.creatorPortfolio;
+        const oa = mediaExtras.openaiRobloxForensics;
+        const sa = mediaExtras.socialExportAudit;
+        const q = query.toLowerCase();
+
+        const places = cp.publicPlaces.filter(
+          (p) => !q || p.placeId.includes(q) || p.name.toLowerCase().includes(q) || p.notes.toLowerCase().includes(q)
+        );
+        const ownAudios = cp.originalAudioUploads.filter(
+          (a) => !q || a.assetId.includes(q) || a.title.toLowerCase().includes(q) || a.created.includes(q)
+        );
+        const ownThumbs = cp.gameThumbnailsAndDecals.filter(
+          (im) => !q || im.assetId.includes(q) || im.name.toLowerCase().includes(q) || im.created.includes(q)
+        );
+        const convs = oa.curatedConversations.filter((c) => {
+          if (convCat !== "all" && c.category !== convCat) return false;
+          if (!q) return true;
+          return c.title.toLowerCase().includes(q) || c.category.toLowerCase().includes(q) || c.date.includes(q);
+        });
+        const oaAudioPool = oaAudioKind === "official" ? oa.recoveredPre2022OfficialAudioIds : oa.recoveredPre2022CommunityAudioIds;
+        const oaAudios = oaAudioPool.filter(
+          (a) => !q || a.assetId.includes(q) || a.title.toLowerCase().includes(q) || a.creator.toLowerCase().includes(q) || a.created.includes(q)
+        );
+
+        const catChips = [
+          ["all", `All Categories (${oa.curatedConversations.length})`],
+          ...Object.entries(oa.summary.byCategory).map(([cat, cnt]) => [cat, `${cat} (${cnt})`]),
+        ]
+          .map(([id, lbl]) => `<button type="button" class="chip ${convCat === id ? "active" : ""}" data-ccat="${esc(id)}">${esc(lbl)}</button>`)
+          .join("");
+
+        const audioKindChips = [
+          ["community", `Community Pre-2022 (${oa.recoveredPre2022CommunityAudioIds.length})`],
+          ["official", `Official APM / ProSoundEffects / Monstercat (${oa.recoveredPre2022OfficialAudioIds.length})`],
+        ]
+          .map(([id, lbl]) => `<button type="button" class="chip ${oaAudioKind === id ? "active" : ""}" data-oakind="${id}">${esc(lbl)}</button>`)
+          .join("");
+
+        el.innerHTML = `
+          <div class="callout">
+            <strong>@wikiepeidia Creator Portfolio (${esc(cp.span)}) &amp; Sanitized OpenAI Roblox Dev Forensics (${esc(oa.span)}):</strong>
+            <strong>${cp.publicPlaces.length}</strong> Roblox places (flagship <code>Sandbox</code> #2853570418 with <strong>25,579</strong> visits),
+            <strong>${cp.gameThumbnailsAndDecals.length}</strong> game thumbnails &amp; decals,
+            <strong>${cp.originalAudioUploads.length}</strong> clean original audio uploads,
+            <strong>${oa.summary.conversationsCleanCurated}</strong> clean Roblox dev/Studio conversations, and
+            <strong>${oa.summary.recoveredPre2022CommunityAudioIds + oa.summary.recoveredPre2022OfficialAudioIds}</strong> clean pre-2022 Studio soundboard Audio IDs.${sa ? ` Anonymized social export audit: <strong>${sa.publicPostsAndCommentsRobloxHits}</strong> public Roblox posts/URLs, <strong>${sa.directMessageRobloxMentions}</strong> casual ${esc(sa.mentionYears)} gaming chat mentions (private DMs excluded).` : ""}
+          </div>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">@wikiepeidia Public &amp; Discovered Roblox Places (${places.length} / ${cp.publicPlaces.length})</h2></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Place ID</th><th>Name</th><th>Created</th><th>Visits</th><th>Visibility</th><th>Notes</th></tr></thead>
+                <tbody>
+                  ${places
+                    .map(
+                      (p) => `<tr>
+                        <td class="mono" style="white-space:nowrap;"><span class="badge badge-green">${esc(p.placeId)}</span> <button type="button" class="copy-btn" data-copy="${esc(p.placeId)}">Copy</button></td>
+                        <td><strong>${esc(p.name)}</strong></td>
+                        <td class="mono">${esc(p.created)}</td>
+                        <td class="mono">${p.visits == null ? "—" : p.visits.toLocaleString()}</td>
+                        <td><span class="badge ${p.visibility === "Public" ? "badge-green" : "badge-vip"}">${esc(p.visibility)}</span></td>
+                        <td>${esc(p.notes)}</td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="two-col">
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">@wikiepeidia Original Audio Uploads (${ownAudios.length} / ${cp.originalAudioUploads.length})</h2></div>
+              <div class="table-wrap" style="max-height:380px;overflow-y:auto;">
+                <table>
+                  <thead><tr><th>Asset ID</th><th>Era</th><th>Created</th><th>Title</th></tr></thead>
+                  <tbody>
+                    ${ownAudios
+                      .map(
+                        (a) => `<tr>
+                          <td class="mono" style="white-space:nowrap;"><span class="badge badge-green">${esc(a.assetId)}</span> <button type="button" class="copy-btn" data-copy="${esc(a.assetId)}">Copy</button></td>
+                          <td><span class="badge ${a.era === "Pre-2022" ? "badge-vip" : "badge-group"}">${esc(a.era)}</span></td>
+                          <td class="mono">${esc(a.created)}</td>
+                          <td><strong>${esc(a.title)}</strong></td>
+                        </tr>`
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-header"><h2 class="panel-title">@wikiepeidia Game Thumbnails &amp; Decals (${ownThumbs.length} / ${cp.gameThumbnailsAndDecals.length})</h2></div>
+              <div class="table-wrap" style="max-height:380px;overflow-y:auto;">
+                <table>
+                  <thead><tr><th>Asset ID</th><th>Created</th><th>Name</th></tr></thead>
+                  <tbody>
+                    ${ownThumbs
+                      .map(
+                        (im) => `<tr>
+                          <td class="mono" style="white-space:nowrap;"><span class="badge badge-group">${esc(im.assetId)}</span> <button type="button" class="copy-btn" data-copy="${esc(im.assetId)}">Copy</button></td>
+                          <td class="mono">${esc(im.created)}</td>
+                          <td>${esc(im.name)}</td>
+                        </tr>`
+                      )
+                      .join("")}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">Sanitized OpenAI Roblox Dev Conversations (${convs.length} / ${oa.curatedConversations.length}, 2023–2026)</h2></div>
+            <div class="filter-row">${catChips}</div>
+            <div class="table-wrap" style="max-height:380px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Date</th><th>Category</th><th>Conversation Topic</th></tr></thead>
+                <tbody>
+                  ${convs
+                    .map(
+                      (c) => `<tr>
+                        <td class="mono" style="white-space:nowrap;">${esc(c.date)}</td>
+                        <td><span class="badge badge-group">${esc(c.category)}</span></td>
+                        <td><strong>${esc(c.title)}</strong></td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header"><h2 class="panel-title">Recovered Pre-2022 Roblox Studio Audio IDs (${oaAudios.length} / ${oaAudioPool.length} clean verified)</h2></div>
+            <div class="filter-row">${audioKindChips}</div>
+            <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+              <table>
+                <thead><tr><th>Asset ID</th><th>Original Title</th><th>Creator</th><th>Created</th></tr></thead>
+                <tbody>
+                  ${oaAudios
+                    .map(
+                      (a) => `<tr>
+                        <td class="mono" style="white-space:nowrap;"><span class="badge badge-green">${esc(a.assetId)}</span> <button type="button" class="copy-btn" data-copy="${esc(a.assetId)}">Copy</button></td>
+                        <td><strong>${esc(a.title)}</strong></td>
+                        <td class="mono">@${esc(a.creator)}</td>
+                        <td class="mono">${esc(a.created)}</td>
+                      </tr>`
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+
+        el.querySelectorAll("[data-ccat]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            convCat = btn.getAttribute("data-ccat");
+            renderCreatorForensics();
+          });
+        });
+        el.querySelectorAll("[data-oakind]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            oaAudioKind = btn.getAttribute("data-oakind");
+            renderCreatorForensics();
+          });
+        });
+      }
+
       function renderAll() {
         renderOverview();
         renderChats();
@@ -1434,6 +1623,7 @@
         renderDeepForensics();
         renderHistory();
         renderMediaExtras();
+        renderCreatorForensics();
       }
 
       document.getElementById("tab-list").addEventListener("click", (e) => {
