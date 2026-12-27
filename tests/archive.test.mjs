@@ -105,15 +105,19 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   assert.equal(dump.deepForensics.discoveredGroups.length, 10);
   assert.equal(dump.deepForensics.discoveredVisitedUsers.length, 10);
   assert.equal(dump.deepForensics.crossEraFriends.persistent2017To2019Count, 20);
-  assert.equal(dump.deepForensics.robloxAudioArchive.totalFiles, 49);
+  assert.equal(dump.deepForensics.robloxAudioArchive.totalFiles, 50);
   assert.equal(
     dump.deepForensics.robloxAudioArchive.files.every((f) => Boolean(f.assetId) && Boolean(f.status) && Boolean(f.notes)),
     true,
-    "all 49 audio archive entries must have Asset ID / Bypassed status and track notes"
+    "all 50 audio archive entries must have Asset ID / Bypassed status and track notes"
   );
   assert.ok(
     dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId === "8661559522"),
     "expected verified Asset ID 8661559522 for nh-c-t-t.ogg"
+  );
+  assert.ok(
+    dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId === "1040456848" && f.name === "Noi-Nay-Co-Co-MiNi-Anti.m4a"),
+    "expected verified Asset ID 1040456848 for Noi-Nay-Co-Co-MiNi-Anti.m4a"
   );
   assert.ok(
     dump.deepForensics.robloxAudioArchive.files.some((f) => f.assetId.includes("Bypassed audio")),
@@ -147,7 +151,7 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   );
 
   const bannedRe = /free[\s\-_]*robux|free-robuux|robuxhack|wearedevs\.net|dllinjector\.com|muarobux\.com|robuxviet\.com|robloxbot-roblox-free-rob|roblox\s*script\s*executor|roblox\s*exploit/i;
-  const emailOrPathRe = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|[A-Za-z]:\\Users\\|OneDrive/i;
+  const emailOrPathRe = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}|[A-Za-z]:\\Users\\|[A-Za-z]:\\Music|OneDrive/i;
   const leakedTl = tl.entries.filter(
     (e) => (!e.redacted && bannedRe.test(`${e.text} ${e.url || ""}`)) || emailOrPathRe.test(`${e.text} ${e.url || ""} ${e.account}`)
   );
@@ -159,17 +163,40 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   assert.equal(mx.summary.twitchHighlightsTotal, 46);
   assert.equal(mx.summary.internetArchiveItemsTotal, 11);
   assert.equal(mx.expiredPrivateServerLinks.length, 2);
+  assert.equal(mx.creatorPortfolio.publicPlaces.length, 5);
+  assert.ok(mx.creatorPortfolio.publicPlaces.some((p) => p.placeId === "2853570418" && p.visits === 25579));
+  assert.ok(mx.creatorPortfolio.publicPlaces.some((p) => p.placeId === "557007884"));
+  assert.equal(mx.creatorPortfolio.gameThumbnailsAndDecals.length, 53);
+  assert.ok(
+    mx.creatorPortfolio.gameThumbnailsAndDecals.every((im) => !/exploit/i.test(im.name)),
+    "creator thumbnails must not include exploit-titled assets"
+  );
+  assert.equal(mx.creatorPortfolio.originalAudioUploads.length, 27);
+  assert.equal(mx.openaiRobloxForensics.curatedConversations.length, 105);
+  assert.equal(mx.openaiRobloxForensics.recoveredPre2022CommunityAudioIds.length, 149);
+  assert.ok(
+    mx.openaiRobloxForensics.recoveredPre2022CommunityAudioIds.every(
+      (a) => a.created <= "2022-03-22" && a.creator.toLowerCase() !== "distrokidofficial"
+    ),
+    "recovered community audio IDs must be strictly pre-2022 and exclude bypassed Creator Store uploads"
+  );
+  assert.equal(mx.openaiRobloxForensics.recoveredPre2022OfficialAudioIds.length, 116);
+  assert.equal(mx.socialExportAudit.publicPostsAndCommentsRobloxHits, 0);
+  assert.equal(mx.socialExportAudit.directMessageRobloxMentions, 10);
   const mxRaw = JSON.stringify(mx);
   assert.ok(!emailOrPathRe.test(mxRaw), "roblox-media-extras.json must not contain emails or local paths");
   assert.ok(mxRaw.includes("16782112033716623803554946989799"), "expected re-added expired Bee Swarm VIP private server link");
   assert.ok(mxRaw.includes("ytBKQdFfak0"), "expected rescued RBLX04 vs Super Nostalgia Zone vs RETROBLOX video");
-  assert.ok(!bannedRe.test(mxRaw), "roblox-media-extras.json must not contain uncensored free robux / exploit / shop links");
+  assert.ok(!bannedRe.test(mxRaw), "roblox-media-extras.json must not contain uncensored free robux / exploit / shop / bypassed ID links");
 
   const md = fs.readFileSync(path.join(ROOT, "ARCHIVE-DUMP.md"), "utf8");
+  const bannedMdRe = /muarobux\.com|wearedevs\.net|free-robuux|robloxbot-roblox-free-rob|RobuxHack/i;
   assert.ok(md.includes("| File | Roblox Asset ID / Status | Track / Notes | Type | Size (KB) |"));
   assert.ok(md.includes("Bypassed audio (ID redacted)"));
+  assert.ok(md.includes("1040456848"));
   assert.ok(md.includes("## 13. YouTube Watch History"));
-  assert.ok(!/muarobux\.com|wearedevs\.net|free-robuux|robloxbot-roblox-free-rob|RobuxHack/i.test(md), "ARCHIVE-DUMP.md must not contain uncensored free robux / exploit / shop links");
+  assert.ok(md.includes("## 14. `@wikiepeidia` Creator Portfolio"));
+  assert.ok(!bannedMdRe.test(md), "ARCHIVE-DUMP.md must not contain uncensored free robux / exploit / shop / bypassed ID links");
   assert.ok(!emailOrPathRe.test(md), "ARCHIVE-DUMP.md must not contain email addresses or local user paths");
 
   assert.ok(
@@ -178,8 +205,8 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   );
   assert.ok(
     Array.isArray(dump.deepForensics.robloxAudioArchive.historicalCrossSourceAudioIds) &&
-      dump.deepForensics.robloxAudioArchive.historicalCrossSourceAudioIds.length >= 35,
-    "expected cross-source historical pre-2022 Roblox audio IDs registry"
+      dump.deepForensics.robloxAudioArchive.historicalCrossSourceAudioIds.length >= 50,
+    "expected >=50 cross-source historical pre-2022 Roblox audio IDs"
   );
 
   for (const doc of ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "ROBLOX-AUDIO-ARCHIVE.md"]) {
@@ -187,8 +214,11 @@ test("archive-dump.json contains complete forensic data with 42/42 resolved user
   }
   const audioMd = fs.readFileSync(path.join(ROOT, "ROBLOX-AUDIO-ARCHIVE.md"), "utf8");
   assert.ok(audioMd.includes("5401700046"));
+  assert.ok(audioMd.includes("1040456848"));
+  assert.ok(audioMd.includes("Noi-Nay-Co-Co-MiNi-Anti.m4a"));
   assert.ok(audioMd.includes("https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia"));
   assert.ok(!emailOrPathRe.test(audioMd), "ROBLOX-AUDIO-ARCHIVE.md must not contain emails or local paths");
+  assert.ok(!bannedMdRe.test(audioMd), "ROBLOX-AUDIO-ARCHIVE.md must not contain bypassed/exploit IDs");
 });
 
 test("all 6 reconstructed 2017-2018 pages and Time Machine hub exist with zero broken local refs", () => {

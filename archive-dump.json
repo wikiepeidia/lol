@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:03:10.877Z",
+  "generatedAt": "2026-12-27T10:33:35.160Z",
   "snapshotMeta": {
     "sourceFile": "ORIGINAL.html",
     "bytes": 520916,
@@ -42,11 +42,16 @@
     "deepForensicsLibrariesFound": 19,
     "deepForensicsGroupsFound": 10,
     "deepForensicsPersistentFriends": 20,
-    "deepForensicsAudioFiles": 49,
+    "deepForensicsAudioFiles": 50,
     "mediaExtrasYoutubeVideos": 371,
     "mediaExtrasArchiveMirrors": 39,
     "mediaExtrasTwitchHighlights": 46,
-    "mediaExtrasIaItems": 11
+    "mediaExtrasIaItems": 11,
+    "creatorPlacesCount": 5,
+    "creatorThumbnailsCount": 53,
+    "creatorAudioUploadsCount": 27,
+    "openaiCleanConversations": 105,
+    "openaiPre2022AudioIds": 265
   },
   "friendsList": [
     {
@@ -2822,8 +2827,8 @@
       ]
     },
     "robloxAudioArchive": {
-      "totalFiles": 49,
-      "totalBytes": 94766747,
+      "totalFiles": 50,
+      "totalBytes": 98717044,
       "files": [
         {
           "name": "1.PNG",
@@ -3050,6 +3055,14 @@
           "notes": "Faded NCS (Bypassed, archived Jul 3, 2026)"
         },
         {
+          "name": "Noi-Nay-Co-Co-MiNi-Anti.m4a",
+          "ext": ".m4a",
+          "bytes": 3950297,
+          "assetId": "1040456848",
+          "status": "public-id",
+          "notes": "Nơi này có cô [Mini Anti] (2017 Sơn Tùng M-TP 'Nơi Này Có Anh' school parody by MiNi Anti) uploaded by @MrZinbo (created 2017-09-11; verified via musiccoder.com + economy.roblox.com; original song IDs: 658230833, 942244418, 1015608884)"
+        },
+        {
           "name": "NotAlone - Creator Store.ogg",
           "ext": ".ogg",
           "bytes": 1252201,
@@ -3219,7 +3232,7 @@
         }
       ],
       "summary": {
-        "publicIds": 11,
+        "publicIds": 12,
         "bypassedAudios": 29,
         "pre2022Unrecorded": 1,
         "screenshots": 7,
@@ -3271,11 +3284,32 @@
           "source": "@wikiepeidia Favorites"
         },
         {
+          "assetId": "658230833",
+          "title": "Nơi này có anh || Sơn Tùng MTP",
+          "creator": "k3mv1",
+          "created": "2017-02-17",
+          "source": "Original song ref for MiNi Anti parody"
+        },
+        {
           "assetId": "880612615",
           "title": "Despacito (Removed for copyright 2020-09-02)",
           "creator": "cruxal",
           "created": "2017-06-24",
           "source": "Google Search CSV (2018-05-13)"
+        },
+        {
+          "assetId": "942244418",
+          "title": "Sơn Tùng M-TP - Nơi Này Có Anh",
+          "creator": "thuongcdv123",
+          "created": "2017-07-27",
+          "source": "Original song ref for MiNi Anti parody"
+        },
+        {
+          "assetId": "952358614",
+          "title": "Despacito Chế [Mini anti]",
+          "creator": "MrZinbo",
+          "created": "2017-08-01",
+          "source": "musiccoder.com (verified via economy.roblox.com)"
         },
         {
           "assetId": "984640921",
@@ -3285,11 +3319,32 @@
           "source": "robloxsong.com Search CSV (2021-03-26)"
         },
         {
+          "assetId": "1015608884",
+          "title": "Noi-Nay-Co-Anh-Son-Tung-M-TP",
+          "creator": "HaMilox",
+          "created": "2017-08-31",
+          "source": "Original song ref for MiNi Anti parody"
+        },
+        {
+          "assetId": "1040456848",
+          "title": "Nơi này có cô [Mini Anti]",
+          "creator": "MrZinbo",
+          "created": "2017-09-11",
+          "source": "Archived (Noi-Nay-Co-Co-MiNi-Anti.m4a) + musiccoder.com"
+        },
+        {
           "assetId": "1073996353",
           "title": "Đời Anh Xe Ôm (Despacito Parody) - LEG",
           "creator": "duonglbzu8",
           "created": "2017-09-28",
           "source": "screenshot_1705025481.png"
+        },
+        {
+          "assetId": "1107208252",
+          "title": "Windows XP Loud Startup",
+          "creator": "Pancake_UvU",
+          "created": "2017-10-14",
+          "source": "@wikiepeidia Audio Inventory + OpenAI Export"
         },
         {
           "assetId": "1188942091",
@@ -3397,13 +3452,6 @@
           "source": "screenshot_1705025481.png + Archived (My Video.mp3)"
         },
         {
-          "assetId": "1107208252",
-          "title": "Windows XP Loud Startup",
-          "creator": "wikiepeidia",
-          "created": "2020-05-14",
-          "source": "@wikiepeidia Audio Inventory"
-        },
-        {
           "assetId": "5065397274",
           "title": "gummystar (Bee Swarm Simulator)",
           "creator": "Onett",
@@ -3430,6 +3478,13 @@
           "creator": "MaxHasAutizzm",
           "created": "2020-06-04",
           "source": "Twitch chat CSV (2022-01-16)"
+        },
+        {
+          "assetId": "5383957234",
+          "title": "VÌ MỘT THẾ GIỚI NGÀY ### ver 2003",
+          "creator": "wikiepeidia",
+          "created": "2020-07-20",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
         },
         {
           "assetId": "5401700046",
@@ -3486,6 +3541,41 @@
           "creator": "jynz_l",
           "created": "2022-02-07",
           "source": "3.PNG + Archived (Rick-Roll-Even-more-Louder.ogg)"
+        },
+        {
+          "assetId": "9058614918",
+          "title": "NHẠC #### CA",
+          "creator": "wikiepeidia",
+          "created": "2022-03-10",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
+        },
+        {
+          "assetId": "9058640989",
+          "title": "VÌ NHÂN ### #### MÌNH",
+          "creator": "wikiepeidia",
+          "created": "2022-03-10",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
+        },
+        {
+          "assetId": "9058651984",
+          "title": "Vi Một Thế Giới Ngày ### VER 2002",
+          "creator": "wikiepeidia",
+          "created": "2022-03-10",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
+        },
+        {
+          "assetId": "9058665600",
+          "title": "Se Chien Thang full version",
+          "creator": "wikiepeidia",
+          "created": "2022-03-10",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
+        },
+        {
+          "assetId": "9058669163",
+          "title": "##### đến vinh ##### full version",
+          "creator": "wikiepeidia",
+          "created": "2022-03-10",
+          "source": "@wikiepeidia Upload (OpenAI Export)"
         },
         {
           "assetId": "9107020660",
@@ -3578,7 +3668,13 @@
       "twitchHighlightsTotal": 46,
       "implicitGoogleQueriesMerged": 32,
       "internetArchiveItemsTotal": 11,
-      "expiredPrivateServerLinksTotal": 2
+      "expiredPrivateServerLinksTotal": 2,
+      "wikiepeidiaPlacesTotal": 5,
+      "wikiepeidiaThumbnailsTotal": 53,
+      "wikiepeidiaAudioUploadsTotal": 27,
+      "openaiCleanConversationsTotal": 105,
+      "openaiPre2022CommunityAudioIdsTotal": 149,
+      "openaiPre2022OfficialAudioIdsTotal": 116
     }
   },
   "mediaExtrasSummary": {
@@ -3600,6 +3696,12 @@
     "twitchHighlightsTotal": 46,
     "implicitGoogleQueriesMerged": 32,
     "internetArchiveItemsTotal": 11,
-    "expiredPrivateServerLinksTotal": 2
+    "expiredPrivateServerLinksTotal": 2,
+    "wikiepeidiaPlacesTotal": 5,
+    "wikiepeidiaThumbnailsTotal": 53,
+    "wikiepeidiaAudioUploadsTotal": 27,
+    "openaiCleanConversationsTotal": 105,
+    "openaiPre2022CommunityAudioIdsTotal": 149,
+    "openaiPre2022OfficialAudioIdsTotal": 116
   }
 }

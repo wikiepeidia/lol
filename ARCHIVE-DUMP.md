@@ -1,6 +1,6 @@
 # 2019 Roblox Home Snapshot — Full Forensic Data Dump
 
-> Auto-generated from `ORIGINAL.html` (`520,916` bytes, `5,559` lines).
+> Auto-generated from `ORIGINAL.html` (`520.916` bytes, `5.559` lines).
 
 ## 1. Account & Snapshot Forensics
 
@@ -208,7 +208,7 @@
 
 ## 7. Account Evolution Timeline (2015–2019 Cross-Source Forensics)
 
-> Excavated from **28** Google `MyActivity.html` files across 4 accounts (Account #1, Account #2, Account #3, Account #4) totaling **1,724** Roblox activity entries and **179** unique `roblox.com` URLs.
+> Excavated from **28** Google `MyActivity.html` files across 4 accounts (Account #1, Account #2, Account #3, Account #4) totaling **1.724** Roblox activity entries and **179** unique `roblox.com` URLs.
 
 | Timestamp | Source | Age | Msgs | Friend Req | Milestone |
 |---|---|---|---|---|---|
@@ -373,9 +373,9 @@
 | 24 | roblox.com/user/3359213 | 2 |
 | 25 | roghoul roblox | 2 |
 
-## 12. Roblox Audio Archive Inventory (49 files, 90.4 MB)
+## 12. Roblox Audio Archive Inventory (50 files, 94.1 MB)
 
-> **Asset ID Breakdown (cross-verified via Roblox public API, `@wikiepeidia` Favorites, CSV/Twitch archives & 7 screenshots):** `11` verified public Roblox Audio IDs · `29` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · `1` pre-2022 archive with unrecorded ID · `7` reference screenshots · `1` upload draft HTML. **Live Internet Archive Mirror:** https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia (full cross-source catalog in `ROBLOX-AUDIO-ARCHIVE.md`).
+> **Asset ID Breakdown (cross-verified via Roblox public API, `@wikiepeidia` Favorites, CSV/Twitch archives & 7 screenshots):** `12` verified public Roblox Audio IDs · `29` bypassed Creator Store audios (IDs redacted for moderation / anti-spam compliance) · `1` pre-2022 archive with unrecorded ID · `7` reference screenshots · `1` upload draft HTML. **Live Internet Archive Mirror:** https://archive.org/details/roblox-pre2022-audio-archive-wikiepeidia (full cross-source catalog in `ROBLOX-AUDIO-ARCHIVE.md`).
 
 | File | Roblox Asset ID / Status | Track / Notes | Type | Size (KB) |
 |---|---|---|---|---|
@@ -407,6 +407,7 @@
 | nh-c-t-t-v2.ogg | `8698295959` | nhạc tết v2 / Đón Xuân (LOUD) by @edwqaqwd (created 2022-02-01; archived <Mar 2022; YT ref: PbgPSmVDQ2A) | `.ogg` | 1803.5 |
 | nh-c-t-t.ogg | `8661559522` | nhạc tết / Ngày Xuân Long Phụng Sum Vầy (LOUD) by @edwqaqwd (created 2022-01-28; archived <Mar 2022; YT ref: gXaSjdQMg3A) | `.ogg` | 2095.5 |
 | NLO - Creator Store.ogg | Bypassed audio (ID redacted) | Faded NCS (Bypassed, archived Jul 3, 2026) | `.ogg` | 2713.5 |
+| Noi-Nay-Co-Co-MiNi-Anti.m4a | `1040456848` | Nơi này có cô [Mini Anti] (2017 Sơn Tùng M-TP 'Nơi Này Có Anh' school parody by MiNi Anti) uploaded by @MrZinbo (created 2017-09-11; verified via musiccoder.com + economy.roblox.com; original song IDs: 658230833, 942244418, 1015608884) | `.m4a` | 3857.7 |
 | NotAlone - Creator Store.ogg | Bypassed audio (ID redacted) | Alan Walker — Alone (Bypassed, archived Dec 25, 2025) | `.ogg` | 1222.9 |
 | On and On - Creator Store.ogg | Bypassed audio (ID redacted) | NCS On & On (Bypassed, archived Dec 2, 2025) | `.ogg` | 1352.4 |
 | piggy - Creator Store.ogg | Bypassed audio (ID redacted) | Bad Piggies Theme (LOUD Bypassed, archived Feb 15, 2026) | `.ogg` | 1037.9 |
@@ -563,3 +564,121 @@
 |---|---|---|---|---|---|
 | 2019-03-11 | Bubble Gum Simulator (SHELL EVENT) | `2512643572` | ORIGINAL.html group chat #5 | Expired (2019) | https://www.roblox.com/games/2512643572/SHELL-EVENT-Bubble-Gum-Simulator?privateServerLinkCode=VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ |
 | 2026-03-18 20:58:33 | Bee Swarm Simulator | `1537690962` | Twitch chat CSV | Expired | https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator?privateServerLinkCode=16782112033716623803554946989799 |
+
+## 14. `@wikiepeidia` Creator Portfolio (2016–2026) & OpenAI Roblox Dev Forensics
+
+> Excavated from public Roblox creator metadata and sanitized OpenAI ChatGPT Roblox Studio logs (`2023-03-02 to 2026-09-05`; **105** clean curated Roblox dev conversations out of 201 scanned; exploit/bypass/profane/personal records excluded per `AGENTS.md`). Full dataset in `assets/roblox-media-extras.json` and browsable in `archive.html` (**Creator & Dev Forensics** tab).
+
+### `@wikiepeidia` Public & Discovered Roblox Experiences (5)
+
+| Place ID | Name | Created | Visits | Visibility | Notes |
+|---|---|---|---|---|---|
+| `557007884` | My first place | 2016-11-25 | 0 | Public | Original starter Roblox Studio place created Nov 25, 2016. |
+| `2631746215` | wikiepeidia's Place Number: 22 | 2018-12-08 | 4 | Public | Destruction sandbox template featured in @wikiepeidia's classic videos (previously used pre-2022 NCS audio). |
+| `2853570418` | Sandbox | 2019-02-14 | 25.579 | Public | Flagship F3X building sandbox (Build 36, ';startbuild' command) with 25,579 visits. |
+| `6445290450` | benchmark Your computer (Small quiz!) | 2021-02-26 | — | Discovered in OpenAI Export | 2021 GPU/computer benchmark experience referenced in GDPR erasure compliance inquiry. |
+| `104312261205509` | survive the planes | 2025-09-13 | 4 | Public | 2025 Studio arcade experience defending a neighborhood from AI planes. |
+
+### `@wikiepeidia` Clean Original Audio Uploads (27, 2019–2026)
+
+| Asset ID | Era | Created | Title |
+|---|---|---|---|
+| `2935204224` | Pre-2022 | 2019-03-08 | quc ## #### Nam  (vietnam's national anthem} |
+| `3034714316` | Pre-2022 | 2019-04-04 | Vietnam national anthem 2010 |
+| `5383957234` | Pre-2022 | 2020-07-20 | VÌ MỘT THẾ GIỚI NGÀY ### ver 2003 |
+| `9058614918` | Pre-2022 | 2022-03-10 | NHẠC #### CA |
+| `9058640989` | Pre-2022 | 2022-03-10 | VÌ NHÂN ### #### MÌNH |
+| `9058651984` | Pre-2022 | 2022-03-10 | Vi Một Thế Giới Ngày ### VER 2002 |
+| `9058665600` | Pre-2022 | 2022-03-10 | Se Chien Thang full version |
+| `9058669163` | Pre-2022 | 2022-03-10 | ##### đến vinh ##### full version |
+| `9107020660` | Pre-2022 | 2022-03-15 | SUPER IDOL making tombs |
+| `9107023696` | Pre-2022 | 2022-03-15 | SUPER IDOL AT NORTH-LOTTERY-PROGRAM |
+| `10279466765` | Post-2022 | 2022-07-19 | Samsung SGH E250 start up |
+| `10279468676` | Post-2022 | 2022-07-19 | Samsung SGH E250 shutdown |
+| `11365968099` | Post-2022 | 2022-10-24 | KFC  Chizza |
+| `11365969553` | Post-2022 | 2022-10-24 | kFC ad |
+| `11592035081` | Post-2022 | 2022-11-18 | LÊN ĐÀNG |
+| `11717053340` | Post-2022 | 2022-12-02 | Em Của Mùa World Cup |
+| `11877323156` | Post-2022 | 2022-12-21 | JVC aD |
+| `11885054728` | Post-2022 | 2022-12-22 | México 86 |
+| `13490872208` | Post-2022 | 2023-05-20 | Chúc T |
+| `13505244906` | Post-2022 | 2023-05-21 | LET-SHINE VERSION 1 9/3/22 |
+| `16405726004` | Post-2022 | 2024-02-17 | From a street intersection |
+| `17442921860` | Post-2022 | 2024-05-10 | Tu Liem district radio station opening |
+| `17443125821` | Post-2022 | 2024-05-10 | dan phuong district radio station |
+| `99861801994947` | Post-2022 | 2024-08-28 | manual army center alarm |
+| `104394387925027` | Post-2022 | 2026-07-05 | Autumn afternoon draws you, Past still has you. |
+| `123060059257824` | Post-2022 | 2026-07-05 | your train pass mountain, chaos night |
+| `86284743364311` | Post-2022 | 2026-08-02 | Em Cua Mua Euro - FIXED (vanhleg) |
+
+### `@wikiepeidia` Game Thumbnails & Decals (53, 2017–2024)
+
+| Asset ID | Kind | Created | Name |
+|---|---|---|---|
+| `1051665222` | Game Thumbnail / Image | 2017-09-17 | Insane Plane game_Image |
+| `1106175530` | Game Thumbnail / Image | 2017-10-14 | destroy stuff_Image |
+| `1120484583` | Game Thumbnail / Image | 2017-10-21 | free boombox_Image |
+| `1139086410` | Game Thumbnail / Image | 2017-10-29 | srry i cant find any good ship_Image |
+| `1245696925` | Game Thumbnail / Image | 2017-12-16 | free admin_Image |
+| `1413835110` | Game Thumbnail / Image | 2018-02-12 | admin destruction_Image |
+| `1778909646` | Game Thumbnail / Image | 2018-05-16 | pro's life_Image |
+| `1820096598` | Game Thumbnail / Image | 2018-05-22 | train simulator_Image |
+| `2853570437` | Game Thumbnail / Image | 2019-02-14 | shooting simulator_Image |
+| `2905305709` | Game Thumbnail / Image | 2019-02-28 | plane roleplay_Image |
+| `3015028985` | Game Thumbnail / Image | 2019-03-29 | group join |
+| `3110606165` | Game Thumbnail / Image | 2019-04-25 | football simulator_Image |
+| `5100808372` | Game Thumbnail / Image | 2020-05-28 | Free gear! (moved here) version 0.12 beta_Image |
+| `6442783281` | Game Thumbnail / Image | 2021-02-25 | Benchmark your GPU with this game _Image |
+| `7676053486` | Game Thumbnail / Image | 2021-10-08 | benchmark Your phone's GPU chipset _Image |
+| `7725619831` | Game Thumbnail / Image | 2021-10-13 | ship simulator_Image |
+| `7725627316` | Game Thumbnail / Image | 2021-10-13 | gun simulator_Image |
+| `7725630086` | Game Thumbnail / Image | 2021-10-13 | free admin_Image |
+| `7725632230` | Game Thumbnail / Image | 2021-10-13 | free ADmin_Image |
+| `7725639686` | Game Thumbnail / Image | 2021-10-13 | free admin_Image |
+| `7725640705` | Game Thumbnail / Image | 2021-10-13 | test_Image |
+| `8003814512` | Game Thumbnail / Image | 2021-11-15 | benchmark Your discrete graphic card (random item) |
+| `8003862491` | Game Thumbnail / Image | 2021-11-15 | benchmark Your phone's GPU chipset (random stuff)_ |
+| `8003863942` | Game Thumbnail / Image | 2021-11-15 | Benchmark your Intergrated Graphic( Building)_Imag |
+| `8003933998` | Game Thumbnail / Image | 2021-11-15 | The original ROBLOX terrain (UNCOPYLOCK)_Image |
+| `8261782360` | Game Thumbnail / Image | 2021-12-16 | wikiepeidia's Place Number: 22_Image |
+| `8526566652` | Game Thumbnail / Image | 2022-01-13 | Game for RTX 3090 or high end GPU_Image |
+| `8564795133` | Game Thumbnail / Image | 2022-01-17 | The ROBLOX's original baseplate (UNCOPYLOCK)_Image |
+| `8651597082` | Game Thumbnail / Image | 2022-01-27 | Game for RTX 3090 or high end GPU_Image |
+| `8901933126` | Game Thumbnail / Image | 2022-02-22 | Destroying zombie simulator _Image |
+| `8901959203` | Game Thumbnail / Image | 2022-02-22 | Destroying zombie simulator _Image |
+| `9052065598` | Game Thumbnail / Image | 2022-03-09 | Practice destroying zombies (update)_Image |
+| `9600361046` | Game Thumbnail / Image | 2022-05-11 | escape npc obby (build 25)_Image |
+| `9705630956` | Game Thumbnail / Image | 2022-05-23 | destructible world_Image |
+| `9705631605` | Game Thumbnail / Image | 2022-05-23 | destructible world_Image |
+| `10100245658` | Game Thumbnail / Image | 2022-07-03 | DESTROY&HANGOUT in ROBLOXIA town _Image |
+| `10217933574` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster?_Image |
+| `10218324113` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10218325072` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10218325987` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10218328074` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10218328577` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10218329117` | Game Thumbnail / Image | 2022-07-14 | Soldiers VS Monster but AI?_Image |
+| `10519273391` | Game Thumbnail / Image | 2022-08-08 | (update) HANGOUT in ROBLOXIA city_Image |
+| `10519274634` | Game Thumbnail / Image | 2022-08-08 | (update) HANGOUT in ROBLOXIA city_Image |
+| `10519902364` | Game Thumbnail / Image | 2022-08-08 | (update) HANGOUT in ROBLOXIA city_Image |
+| `10519904792` | Game Thumbnail / Image | 2022-08-08 | (update) HANGOUT in ROBLOXIA city_Image |
+| `10553343166` | Game Thumbnail / Image | 2022-08-11 | HANGOUT in ROBLOXIA city_Image |
+| `10553344874` | Game Thumbnail / Image | 2022-08-11 | HANGOUT in ROBLOXIA city_Image |
+| `11625285840` | Game Thumbnail / Image | 2022-11-21 | TU LIEM  district_Image |
+| `11625286153` | Game Thumbnail / Image | 2022-11-21 | TU LIEM  district_Image |
+| `11775582595` | Game Thumbnail / Image | 2022-12-09 | Soldiers VS Monster but AI?_Image |
+| `17469067511` | Decal | 2024-05-12 | map of sandbox |
+
+### Sanitized OpenAI Roblox Dev Forensics (105 Conversations · 265 Pre-2022 Studio Audio IDs)
+
+| Category | Curated Conversations |
+|---|---|
+| Roblox Studio & Lua Scripting | 48 |
+| Platform, Safety & History | 21 |
+| Audio & Sound IDs | 7 |
+| Client, Linux & Roblox VNG | 22 |
+| Bee Swarm & Macros | 7 |
+
+- **External Places Referenced:** `13242087637` (CodeSampleView_3 by `@rafaelwleq`), `13772394625` (Blade Ball by `@Wiggity.`), `126884695634066` ([⛄] Grow a Garden 🌶️ by `@The Garden Game`)
+- **Clean Pre-2022 Roblox Audio IDs Recovered from Studio Logs:** `149` community audio IDs + `116` official APM/ProSoundEffects/Monstercat IDs (full searchable table in `assets/roblox-media-extras.json` & `archive.html`).
+- **Anonymized Social Export Audit:** `0` public Roblox posts/comments, `0` Roblox URLs/IDs, `10` casual Roblox/Bee Swarm chat mentions (`2021–2023`; Private direct message contents, friend names, and personal social profile links are strictly excluded per repository privacy policy (AGENTS.md).).

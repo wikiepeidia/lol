@@ -773,6 +773,13 @@ function buildForensicDump(rawHtml, $, manifest) {
       mediaExtrasArchiveMirrors: manifest.mediaExtras?.summary?.youtubeWithAnyArchiveMirror || 0,
       mediaExtrasTwitchHighlights: manifest.mediaExtras?.summary?.twitchHighlightsTotal || 0,
       mediaExtrasIaItems: manifest.mediaExtras?.summary?.internetArchiveItemsTotal || 0,
+      creatorPlacesCount: manifest.mediaExtras?.summary?.wikiepeidiaPlacesTotal || 0,
+      creatorThumbnailsCount: manifest.mediaExtras?.summary?.wikiepeidiaThumbnailsTotal || 0,
+      creatorAudioUploadsCount: manifest.mediaExtras?.summary?.wikiepeidiaAudioUploadsTotal || 0,
+      openaiCleanConversations: manifest.mediaExtras?.summary?.openaiCleanConversationsTotal || 0,
+      openaiPre2022AudioIds:
+        (manifest.mediaExtras?.summary?.openaiPre2022CommunityAudioIdsTotal || 0) +
+        (manifest.mediaExtras?.summary?.openaiPre2022OfficialAudioIdsTotal || 0),
     },
     friendsList,
     allDiscoveredUsers: [...usersMap.values()].sort((a, b) => a.username.localeCompare(b.username)),
@@ -1050,6 +1057,58 @@ function renderMarkdownDump(dump, manifest) {
       lines.push("|---|---|---|---|---|---|");
       for (const v of mx.expiredPrivateServerLinks) {
         lines.push(`| ${v.date} | ${v.game} | \`${v.placeId}\` | ${v.source} | ${v.status} | ${v.url} |`);
+      }
+      lines.push("");
+    }
+
+    if (mx.creatorPortfolio && mx.openaiRobloxForensics) {
+      const cp = mx.creatorPortfolio;
+      const oa = mx.openaiRobloxForensics;
+      lines.push(`## 14. \`@wikiepeidia\` Creator Portfolio (2016–2026) & OpenAI Roblox Dev Forensics`);
+      lines.push("");
+      lines.push(
+        `> Excavated from public Roblox creator metadata and sanitized OpenAI ChatGPT Roblox Studio logs (\`${oa.span}\`; **${oa.summary.conversationsCleanCurated}** clean curated Roblox dev conversations out of ${oa.summary.conversationsScannedMatchingRoblox} scanned; exploit/bypass/profane/personal records excluded per \`AGENTS.md\`). Full dataset in \`assets/roblox-media-extras.json\` and browsable in \`archive.html\` (**Creator & Dev Forensics** tab).`
+      );
+      lines.push("");
+      lines.push(`### \`@wikiepeidia\` Public & Discovered Roblox Experiences (${cp.publicPlaces.length})`);
+      lines.push("");
+      lines.push("| Place ID | Name | Created | Visits | Visibility | Notes |");
+      lines.push("|---|---|---|---|---|---|");
+      for (const p of cp.publicPlaces) {
+        lines.push(
+          `| \`${p.placeId}\` | ${p.name.replaceAll("|", "\\|")} | ${p.created} | ${p.visits == null ? "—" : p.visits.toLocaleString()} | ${p.visibility} | ${p.notes.replaceAll("|", "\\|")} |`
+        );
+      }
+      lines.push("");
+      lines.push(`### \`@wikiepeidia\` Clean Original Audio Uploads (${cp.originalAudioUploads.length}, 2019–2026)`);
+      lines.push("");
+      lines.push("| Asset ID | Era | Created | Title |");
+      lines.push("|---|---|---|---|");
+      for (const a of cp.originalAudioUploads) {
+        lines.push(`| \`${a.assetId}\` | ${a.era} | ${a.created} | ${a.title.replaceAll("|", "\\|")} |`);
+      }
+      lines.push("");
+      lines.push(`### \`@wikiepeidia\` Game Thumbnails & Decals (${cp.gameThumbnailsAndDecals.length}, 2017–2024)`);
+      lines.push("");
+      lines.push("| Asset ID | Kind | Created | Name |");
+      lines.push("|---|---|---|---|");
+      for (const im of cp.gameThumbnailsAndDecals) {
+        lines.push(`| \`${im.assetId}\` | ${im.kind} | ${im.created} | ${im.name.replaceAll("|", "\\|")} |`);
+      }
+      lines.push("");
+      lines.push(`### Sanitized OpenAI Roblox Dev Forensics (${oa.summary.conversationsCleanCurated} Conversations · ${oa.summary.recoveredPre2022CommunityAudioIds + oa.summary.recoveredPre2022OfficialAudioIds} Pre-2022 Studio Audio IDs)`);
+      lines.push("");
+      lines.push("| Category | Curated Conversations |");
+      lines.push("|---|---|");
+      for (const [cat, cnt] of Object.entries(oa.summary.byCategory)) {
+        lines.push(`| ${cat} | ${cnt} |`);
+      }
+      lines.push("");
+      lines.push(`- **External Places Referenced:** ${oa.discoveredExternalPlaces.map((p) => `\`${p.placeId}\` (${p.name} by \`@${p.creator}\`)`).join(", ")}`);
+      lines.push(`- **Clean Pre-2022 Roblox Audio IDs Recovered from Studio Logs:** \`${oa.summary.recoveredPre2022CommunityAudioIds}\` community audio IDs + \`${oa.summary.recoveredPre2022OfficialAudioIds}\` official APM/ProSoundEffects/Monstercat IDs (full searchable table in \`assets/roblox-media-extras.json\` & \`archive.html\`).`);
+      if (mx.socialExportAudit) {
+        const sa = mx.socialExportAudit;
+        lines.push(`- **Anonymized Social Export Audit:** \`${sa.publicPostsAndCommentsRobloxHits}\` public Roblox posts/comments, \`${sa.robloxUrlsOrAssetIdsFound}\` Roblox URLs/IDs, \`${sa.directMessageRobloxMentions}\` casual Roblox/Bee Swarm chat mentions (\`${sa.mentionYears}\`; ${sa.privacyNote}).`);
       }
       lines.push("");
     }
