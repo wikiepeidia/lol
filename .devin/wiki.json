@@ -1,181 +1,296 @@
 {
   "repo_notes": [
     {
-      "content": ""
+      "content": "TRUE ORIGIN STORY: Do NOT treat clean windows trash.bat as the beginning of this repository. This repo (wikiepeidia/lol) began on April 4, 2019 (commits ab9bea5 and add1ffa) when a 13-year-old Roblox player (wikiepeidia, User ID 186311650, Non-BC, 0 Robux) accidentally pasted the entire 1,138-line / 520,916-byte raw HTML of their live March 2019 Roblox Home page (server WEB1860) straight into README.md. Minutes later (commit 9f5cb89, message 'fe'), they replaced README.md with a fake Inspect-Element HTML modal prank ('Hack Any Item You Want From The Catalog!' with an asymptotic 100 - (1.0 / sp) * 100 progress button). In April 2020 (e7392d3, 'claean windows tráh') they added clean windows trash.bat, and in Feb-Oct 2024 they deliberately ran both README.md and the batch script through Google Translate until they became surreal nonsense ('Aggressive guest [0.00%]', 'Robux Huy Tieu', '@kaitianquan', '0C Golden Song (Friends of Love)'). In December 2026 (commits f704d92 through PR #5), that forgotten April 4, 2019 commit add1ffa was excavated as read-only ORIGINAL.html and expanded into a full 2015-2026 personal Roblox digital-archaeology museum, 2017-2019 interactive Time Machine, and offline forensic archive."
+    },
+    {
+      "content": "EDITORIAL VOICE & DATA-FIRST FOCUS: Balance thorough technical documentation of the 2026 offline reconstruction with vivid, data-rich coverage of the actual excavated archive contents. Readers want to see the real nostalgic, chaotic, and hilariously cringey childhood artifacts directly on the wiki pages—quote real sanitized chat messages, Twitch Robux-begging logs, accidental Ctrl+A Google search pastes, chaotic game thumbnail names, loud pre-2022 meme audio tracks, and exact metrics from archive-dump.json, ARCHIVE-DUMP.md, ROBLOX-AUDIO-ARCHIVE.md, assets/deep-forensics-2017-2019.json, assets/roblox-timeline-full.json, and assets/roblox-media-extras.json—rather than only describing abstract JSON schemas. Still give full engineering rigor to the DOM restoration pipeline, asset recovery, Time Machine reconstruction, Archive Inspector UI, and test suite."
+    },
+    {
+      "content": "STRICT PRIVACY & MODERATION BOUNDARY (AGENTS.md / CLAUDE.md / GEMINI.md): Never invent or expose personal real names, email addresses, local filesystem paths, private DMs, uncensored free Robux scam URLs, Roblox exploit/executor links, third-party Robux shops, profanity, or redacted modern Creator Store bypassed audio IDs. Always refer to Google Activity sources strictly as Account #1 through Account #4, keep bypassed Creator Store IDs labeled 'Bypassed audio (ID redacted)', and document the 368 redacted timeline entries only in aggregate or using their neutral redacted category labels."
     }
   ],
   "pages": [
     {
-      "title": "Overview",
-      "purpose": "High-level overview of the roblox-2019-dom-archive repository (wikiepeidia/lol), its purpose as an offline 2017-2019 Roblox DOM restoration and forensic archive, and links to child pages. ",
+      "title": "Overview & The Accidental April 4, 2019 Origin",
+      "purpose": "High-level narrative and architectural overview of wikiepeidia/lol (roblox-2019-dom-archive): how an accidental April 4, 2019 Roblox HTML dump in README.md (commit add1ffa) sparked a full 2026 offline DOM restoration, 2017-2018 Time Machine, and 11-year (2015-2026) personal Roblox digital-archaeology archive.",
       "page_notes": [
         {
-          "content": ""
+          "content": "Lead with the contrast between the accidental 2019 teenage commit (add1ffa) and the 2026 archival museum. Summarize the headline numbers (520,916-byte ORIGINAL.html, 30 chats, 42 resolved users, 6 reconstructed 2017-2018 pages, 1,451 chronological 2015-2026 timeline entries, 50 audio archive files / 50 verified pre-2022 IDs, 371 Roblox YouTube videos, 46 Twitch chat highlights, 5 @wikiepeidia places, 53 game thumbnails, 105 sanitized OpenAI Roblox dev conversations) and include a clean architecture map linking all sections."
         }
       ]
     },
     {
-      "title": "Getting Started & Local Server",
-      "purpose": "Setup, npm scripts in package.json (build, reconstruct, recover, start, test), and the zero-dependency local HTTP preview server in scripts/serve.mjs with its URL routes.",
-      "parent": "Overview",
+      "title": "Repository Git Archaeology (2019-2026)",
+      "purpose": "Chronological git history of the repository from the April 4, 2019 accidental Roblox webpage paste on README.md (commit add1ffa), through the fake Inspect-Element prank modal (9f5cb89), 2020-2024 Google-Translated README.md and clean windows trash.bat era, to the full December 2026 reconstruction (PRs #1-#5).",
+      "parent": "Overview & The Accidental April 4, 2019 Origin",
       "page_notes": [
         {
-          "content": ""
+          "content": "Highlight the genuine historical comedy in README.md and clean windows trash.bat alongside the exact lineage: ab9bea5 (2019-04-04 Initial commit) -> add1ffa (2019-04-04 Create README.md with full 1,138-line WEB1860 Roblox Home DOM, preserved untouched as ORIGINAL.html) -> 9f5cb89 ('fe', replacing README with an asymptotic Inspect-Element joke modal) -> e7392d3 (2020-04-23 'claean windows tráh') -> Feb-Oct 2024 Google Translate mangling ('Aggressive guest [0.00%]', 'Robux Huy Tieu', 'Black Guest', '@kaitianquan', '0C Golden Song (Friends of Love)', '%pengpengku shisutemu%', 'Rest time') -> Dec 2026 restoration commits and PRs #1-#5. Never expose git author real names or emails."
         }
       ]
     },
     {
-      "title": "Repository Lineage & Legacy Artifacts",
-      "purpose": "Historical evolution of the repository from the legacy Windows temporary-file cleaner (clean windows trash.bat and README.md) to the Roblox forensic archive.",
-      "parent": "Overview",
+      "title": "Getting Started, Build Pipeline & Local Server",
+      "purpose": "Developer setup, npm scripts in package.json (build, reconstruct, recover, dev/start, test:unit, test:e2e, test), artifact generation flow, and the zero-dependency HTTP preview server in scripts/serve.mjs.",
+      "parent": "Overview & The Accidental April 4, 2019 Origin",
       "page_notes": [
         {
-          "content": ""
+          "content": "Document exact commands, port 2019 routes (/, /original, /archive, /time-machine, /metadata.html), path-traversal guard in scripts/serve.mjs, and a build-pipeline diagram connecting ORIGINAL.html + assets/*.json -> scripts/restore.mjs, scripts/build-reconstructed-pages.mjs, and scripts/embed-metadata.mjs -> HTML/JSON/Markdown outputs."
         }
       ]
     },
     {
-      "title": "2019 Roblox Home Restoration",
-      "purpose": "Overview of how the read-only March 2019 DOM snapshot (ORIGINAL.html) is transformed into an interactive offline experience (restored-2019.html), linking to child pages for the pipeline, interactivity/themes, and cached assets.",
+      "title": "Privacy, Redaction & Archival Safety Policy",
+      "purpose": "Repository governance and pre-commit privacy/moderation gates defined in AGENTS.md, CLAUDE.md, GEMINI.md, and .coderabbit.yaml.",
+      "parent": "Overview & The Accidental April 4, 2019 Origin",
       "page_notes": [
         {
-          "content": ""
+          "content": "Explain why ORIGINAL.html is strictly immutable, how Google Takeout sources are anonymized as Account #1-#4, how 368 timeline entries (100 free-robux, 238 roblox-exploit, 28 third-party-robux-shop, 2 local-command-output) are redacted while preserving timestamp slots, why modern Creator Store bypassed audio IDs remain redacted while pre-2022 public IDs are preserved, and why .coderabbit.yaml disables automatic PR reviews."
         }
       ]
     },
     {
-      "title": "DOM Restoration Pipeline (scripts/restore.mjs)",
-      "purpose": "Detailed walkthrough of scripts/restore.mjs: loading recovery manifests, downloading/localizing CSS and Wayback thumbnails, stripping Roblox+ extension artifacts and tracking scripts, and emitting restored-2019.html.",
-      "parent": "2019 Roblox Home Restoration",
+      "title": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "purpose": "Curated narrative hub for all excavated 2015-2026 personal Roblox datasets, highlighting how childhood chats, Robux begging, accidental Ctrl+A search pastes, loud boombox memes, chaotic game thumbnails, and decade-long Bee Swarm Simulator devotion paint a complete portrait of growing up on Roblox.",
       "page_notes": [
         {
-          "content": ""
+          "content": "Act as a vivid guide to the child data pages below. Include a 'Greatest Hits of Childhood Cringe & Nostalgia' summary table citing real, sanitized highlights across every source (2015 Sinking Ship Simulator origin, 2017 Promo Code '66555667676', Haitian Creole Friends accident, 2018 Twitch 'need 11k robux' & '72 rebirths', 2019 'would u give robux to mah sissy?' and the 25-friend March 5 Z->T spam blast, 2022 'SUPER IDOL making tombs', and 2026 full excavation)."
         }
       ]
     },
     {
-      "title": "Offline Interactivity & Themes (restored-2019.js, themes/)",
-      "purpose": "Client-side interactivity in assets/js/restored-2019.js and extracted Roblox+ theme stylesheets and artwork in themes/ (Vanilla 2019, OBC V2, Easter V2, Darkblox, Rockefeller Street Easter egg, Roblox+ UI toggle, and chat dock).",
-      "parent": "2019 Roblox Home Restoration",
+      "title": "Account Telemetry & Evolution (2015-2019)",
+      "purpose": "Deep-dive into wikiepeidia (User ID 186311650) account metadata, DFP ad targeting telemetry, and the 10-milestone evolution timeline from October 2015 to March 2019 in archive-dump.json and assets/deep-forensics-2017-2019.json.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
       "page_notes": [
         {
-          "content": ""
+          "content": "Surface concrete telemetry from ORIGINAL.html and deep-forensics-2017-2019.json: Oct 20, 2015 first visit (Sinking Ship Simulator v0.7.1, Place 69118166) and Oct 23 RobloxPlayerLauncher.exe install; Jun 23, 2017 Inspect Element mixed with Windows 10 CMD; progression from <13 (119 msgs, 2 friend requests in Jul 2017 -> 123 msgs, 67 req in Dec 2017 -> 129 msgs, 113 req in May 2018) to 13+ in late March 2019 (Age 13, Male, Non-BC, 0 Robux, 200 Friends, 266 Friend Requests, 140 Unread Messages, 3 Unread Chats, server WEB1860, region clue adservice.google.com.vn, pubads_impl_2019032901.js)."
         }
       ]
     },
     {
-      "title": "Cached Stylesheets, Fonts & Visual Assets (assets/)",
-      "purpose": "Organization of locally cached 2019 Roblox CSS bundles (base-gotham.css, microfrontends-2019.css, leanbase.css, page-home.css), 10 GothamSSm font files, SVG/image sprites (assets/img/), and thumbnail caches (assets/thumbs/).",
-      "parent": "2019 Roblox Home Restoration",
+      "title": "March 2019 Chat Logs, Robux Begging & The March 5 Blast",
+      "purpose": "Forensic breakdown of all 30 chat conversations (visible and hidden ng-hide spans) preserved in ORIGINAL.html and archive-dump.json, showcasing the funniest DMs, group chats, VIP server link, and the 25-friend March 5 spam blast.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
       "page_notes": [
         {
-          "content": ""
+          "content": "Quote and tabulate the real chat records from archive-dump.json / ARCHIVE-DUMP.md Section 2: (1) BaconWarrior201 unread Mar 26 'would u give robux to mah sissy?', (2) TheDabby_GURL Mar 12 'oh I mean elE vEn robux', (3) kio00087 and the 5-person Mar 24 group chat both sending just '.', (4) Mar 11 group chat #5 sharing the Bubble Gum Simulator SHELL EVENT VIP Private Server link (Place 2512643572, code VkMnk84asE6JMKOM9j1ErM35_jl2cfrZ), and (5) the legendary March 5 Blast where 25 friends in reverse-alphabetical order from ZiNyK down to Tobyisawesom were all mass-sent https://www.roblox.com/games/2805203007 (stored in both visible and hidden ng-hide Angular spans)."
+        }
+      ]
+    },
+    {
+      "title": "Social Graph & Cross-Era Friends (2017-2019)",
+      "purpose": "Analysis of all 42 discovered March 2019 users, the July 9, 2017 182-friend Chat & Party roster, the December 5, 2017 Following list, and the 20 persistent friends who spanned both 2017 and 2019.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Document the 42/42 resolved usernames and User IDs in archive-dump.json (including how group avatar title UIDs deduced infinituscafe = 298439189 across both group chats), notable classic 2017-2019 usernames (360NOSOPE_REPORTED, windows2000sp4, windows2000get0wn3d, BaconWarrior201, kio00087, vitquay, TheDabby_GURL), the July 9, 2017 roster breakdown (182 friends: 11 In Game, 6 Online, 165 Offline), the 18 Dec 2017 Followed creators (Pokediger1, SeeDank, TwistedPandora, etc.), and the full table of 20 persistent 2017<->2019 friends."
+        }
+      ]
+    },
+    {
+      "title": "2019 Home Game Shelf & Discovered Historical Places",
+      "purpose": "Catalog of the 24 Home page game cards (21 unique) in ORIGINAL.html, the 7 hidden Place IDs, and all 13 Places, 19 Library Assets, 2 GamePasses, 10 Groups, 10 Visited Profiles, and Chrome extensions excavated from 2015-2026 Google Activity.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Highlight the peak-2019 game taste in archive-dump.json and deep-forensics-2017-2019.json: Continue Playing ('Adonis Admin House', '[HD FIXED] Kohls Admin House Infinite Edition', 'Free Admin In Jailbreak!', 'Catalog Heaven', 'Car Crash Simulator', 'RoCitizens'), Favorites (including own 'plane roleplay' and 'Bubble Gum Simulator'), Friends Playing ('Welcome to Bloxburg [BETA]', 'Tradelands'), Recommended ('Pokemon Brick Bronze', 'Mining Simulator', 'Flee the Facility', 'Work at a Pizza Place'), the 5 VideoPreRollDFP.includedPlaceIds, plus classic library/profile finds ('Windows-Error-Simulator-v0-32', 'Noot-Noot-Script-1k-VISITS', 'blue-screen-of-death', 'FBI', 'Rick-Roll-Script', group 'No-owner-groups-claimer', and visiting Roblox #1, builderman #156, MyUsernamesThis, Pokediger1)."
+        }
+      ]
+    },
+    {
+      "title": "2015-2026 Activity Timeline & Peak Childhood Searches",
+      "purpose": "Analysis of the 1,451 exact-to-the-second Roblox activity entries (2015-10-20 to 2026-05-05) in assets/roblox-timeline-full.json, yearly activity waves, top 25 clean search queries, and the 32 rescued implicit game queries.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Showcase the funniest real search habits from topRobloxSearchQueries and roblox-timeline-full.json: googling one's own username 'wikiepeidia' 22 times, 'floppa - roblox' (8x), 'roblox cheez-it logo', 'outrageous builders club lifetime renews on: never! add extra robux!', 'roblox is now loading. get ready to play!', broken HTML snippets accidentally pasted into Google ('ttps://web.roblox.com/users/186311650/profile\">wikiepeidia'), and full Ctrl+A webpage dumps. Show the 2015-2026 yearly activity distribution (peaks in 2017: 228, 2018: 322, 2020: 235, 2025: 393; culminating in 2026 Roblox VN Play Store logs) and explain the 368 redacted entries structurally without repeating redacted URLs."
+        }
+      ]
+    },
+    {
+      "title": "2018-2026 Twitch Chat Confessions & VIP Server Links",
+      "purpose": "Complete look at the 46 clean Twitch Roblox chat highlights (2018-2026) and 2 archived expired VIP Private Server links in assets/roblox-media-extras.json.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Quote the absolute peak-cringe 2018 Twitch chat messages verbatim from ARCHIVE-DUMP.md Section 13 / roblox-media-extras.json: begging for 800 R$ for infinite backpack in Mining Simulator ('i got 72 rebirth in mining sim ... now i'm so op'), calling out 'this game is FAKE JAILBREAK', spelling out 'my ROBLOX USERNAME IS wikiepeidia (w-i-k-i-e-p-e-i-d-i-a)', demanding 'yOU NEED TO DRAW ROBLOX BEE SWARM SIMULATOR'S LOGO', flexing 'wikiepedia is the best player on roblox', begging 'i dont have event bees in bee swarm sim need 11k robux' and 'can u givae me 1000 robux', promoting 'follow 2 acc howtokillothers and wikiepeidia', 2022 boombox admin commands (';music 1449516092 ;pitch 0.8', spamming siren ID 389504418), and both expired VIP links (2019 Bubble Gum Simulator + 2026 Bee Swarm Simulator)."
+        }
+      ]
+    },
+    {
+      "title": "Roblox Audio Archive: Loud Memes, Parodies & Bypassed Era",
+      "purpose": "Forensic catalog of ROBLOX-AUDIO-ARCHIVE.md, the 50 archived files (49 uploaded to Internet Archive roblox-pre2022-audio-archive-wikiepeidia, 94.1 MB), 50 verified cross-source pre-2022 Roblox Audio IDs, and the 2022 audio privacy cliff.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Showcase the colorful audio lore in ROBLOX-AUDIO-ARCHIVE.md and deep-forensics-2017-2019.json: the March 2022 pre-privatization preservation sprint, Vietnamese LEG parodies (1251855028 Đại Ca Lớp 12A, 1449516092 Tết Nhà Bà Hoan, 4977761107 Động Thăng Thiên), newly recovered MiNi Anti ID 1040456848 ('Nơi này có cô [Mini Anti]' by @MrZinbo, 2017-09-11) + bonus 952358614, recovered 5401700046 (Bài Ca Hồ Chí Minh), loud ear-blaster classics (8661559522 nhạc tết, 8698295959 nhạc tết v2, 8763230124 Rick Roll loud, 9107020660 SUPER IDOL making tombs / Đắp Mộ Idol, Windows XP/7 Crazy Error), 29 redacted 2025-2026 Creator Store bypassed tracks, the 4 YouTube demo reference IDs, and why Description.html failed to upload to Internet Archive."
+        }
+      ]
+    },
+    {
+      "title": "YouTube Watch History & Wayback / Internet Archive Shelf",
+      "purpose": "Exploration of the 371 Roblox YouTube videos watched (39 preserved on Wayback Machine / Archive.org, 202 implicit game-only titles) and the 11 live Internet Archive preservation items in assets/roblox-media-extras.json.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Break down the obsession stats from roblox-media-extras.json: 247/371 videos are Bee Swarm Simulator alone (plus 88 General Roblox, 16 Classic/Popular, Bubble Gum Sim, Mining Sim, Phantom Forces, Jailbreak). Highlight iconic Wayback/IA-mirrored videos ('Let's Play ROBLOX - R.I.P. Windows XP 2001-2014 Simulator', 'I Added 100 VIRUSES TO MY Roblox GAME!!!! *LOL*', 'PLAYING WITH ONETT!', 'The Removal Of Roblox Guests', 'RBLX04 vs Super Nostalgia Zone vs RETROBLOX', 'Roblox Deleted a lot of My Clothes', BSlick Bubble Gum Simulator OSTs) and all 11 live Archive.org items (Audio Archive + 10 historical Bee Swarm Simulator Zez/Natro/AHK/Jitbit macro archives)."
+        }
+      ]
+    },
+    {
+      "title": "@wikiepeidia Creator Portfolio (2016-2026)",
+      "purpose": "Chronicle of @wikiepeidia's own Roblox game-dev creations from creatorPortfolio in assets/roblox-media-extras.json: 5 Roblox places, 53 game thumbnails & decals (2017-2024), and 27 clean original audio uploads (2019-2026).",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Highlight the genuinely charming and hilarious evolution of a young Roblox Studio creator: the 5 places (557007884 'My first place' from Nov 25, 2016; 2631746215 'wikiepeidia's Place Number: 22' destruction sandbox; flagship 2853570418 'Sandbox' with 25,579 visits and ';startbuild' F3X tools; 6445290450 'benchmark Your computer (Small quiz!)'; 104312261205509 'survive the planes'), iconic thumbnail titles ('Insane Plane game_Image', 'destroy stuff_Image', 'srry i cant find any good ship_Image', 'pro's life_Image', 'Game for RTX 3090 or high end GPU_Image', 'Soldiers VS Monster but AI?_Image', 'TU LIEM district_Image', 'map of sandbox'), and quirky audio uploads ('SUPER IDOL AT NORTH-LOTTERY-PROGRAM', 'Samsung SGH E250 start up/shutdown', 'KFC Chizza', 'Tu Liem district radio station opening', 'Em Cua Mua Euro - FIXED (vanhleg)')."
+        }
+      ]
+    },
+    {
+      "title": "2023-2026 OpenAI Dev Forensics & Studio Soundboard",
+      "purpose": "Analysis of the 105 sanitized ChatGPT Roblox dev conversations, 3 referenced external places, 265 clean pre-2022 Studio soundboard Audio IDs, and anonymized social export audit in assets/roblox-media-extras.json.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Show how the childhood player grew into a 2023-2026 tinkerer using ChatGPT for 48 Studio/Lua scripts (leaderstats, DataStores, excavator breaking, vehicle/car physics, zombie infection, TV scripts), 22 Client/Linux/VNG troubleshooting threads ('Roblox CSS Issue Vietnam', 'Play Roblox on Ubuntu', 'Update Sober Roblox Linux', 'Bloxstrap vs Fishtrap Comparison', 'Roblox VNG Issues'), 21 Platform/Safety/History threads (GDPR 'Right to Erasure Compliance', 'Wikiepeidia Retro Website Idea', 'Roblox Age Verification Debate'), 7 Bee Swarm & Macro threads ('Natro Macro to HIVE HUB', AHK v2, 'Grow a Garden Game'), and 7 Audio threads. Summarize the 149 clean pre-2022 community soundboard IDs + 116 official APM/ProSoundEffects/Monstercat IDs (e.g., Spring In Saigon 1838910172, Windows XP Loud Startup 1107208252) and note the anonymized social export audit (0 public Roblox posts/URLs, 10 casual 2021-2023 Bee Swarm mentions, private DMs excluded)."
+        }
+      ]
+    },
+    {
+      "title": "2019 Platform Internals & Roblox+ Extension Forensics",
+      "purpose": "Technical archaeology of the 2019 Roblox web platform captured inside ORIGINAL.html: all 47 Roblox.EnvironmentUrls microservices, sponsored events, hidden DOM overlays, and Roblox+ Chrome extension mutations.",
+      "parent": "The 2015-2026 Cringe & Nostalgia Data Museum",
+      "page_notes": [
+        {
+          "content": "Document the 47 2019 Roblox.EnvironmentUrls endpoints preserved in archive-dump.json (api.roblox.com, chat.roblox.com, midas.roblox.com, gamesite.roblox.com, friendsite.roblox.com, etc.), the 2019 left-nav sponsored events, the 6 hidden modal overlays (#PlaceLauncherStatusPanel, #ProtocolHandlerClickAlwaysAllowed, #videoPrerollPanel, #InstallationInstructions, #notification-stream, #rplus-quickinfo), and the exact Roblox+ extension (jfbnmfgkohlfclfnplnlenbalpppohkm) artifacts: 3 hidden CSS themes, 5 injected styles/nodes, and how Roblox+ hijacked the top-nav 'Robux' link into 'Trade' (/my/money.aspx#/#TradeItems_tab)."
+        }
+      ]
+    },
+    {
+      "title": "2019 Roblox Home DOM Restoration",
+      "purpose": "Architectural overview of how the immutable March 2019 snapshot (ORIGINAL.html) is cleaned, localized, visually restored, and brought back to life offline as restored-2019.html.",
+      "page_notes": [
+        {
+          "content": "Explain the core restoration challenge: in 2026, 2019 t*.rbxcdn.com thumbnail hashes are dead, live Roblox APIs require auth or changed endpoints, and Vietnam ISP routing breaks live roblox.com assets. Summarize how the pipeline achieves a 100% offline, zero-404, pixel-authentic 2019 Home page while keeping ORIGINAL.html byte-for-byte untouched (520,916 bytes)."
+        }
+      ]
+    },
+    {
+      "title": "DOM Cleaning & Build Pipeline (scripts/restore.mjs)",
+      "purpose": "Step-by-step engineering walkthrough of scripts/restore.mjs: forensic extraction, Roblox+ stripping, tracking/script removal, CSS/font/image localization, 4-tier thumbnail fallback resolution, and output emission.",
+      "parent": "2019 Roblox Home DOM Restoration",
+      "page_notes": [
+        {
+          "content": "Trace all 6 build phases in scripts/restore.mjs: (1) loading manifests (recovery-manifest.json, reconstructed/manifest.json, deep-forensics-2017-2019.json, roblox-media-extras.json), (2) caching & localizing 3 live rbxcdn CSS bundles and wiring 10 GothamSSm @font-face paths, (3) caching OBC/Easter theme artwork & favicon, (4) running buildForensicDump() and renderMarkdownDump() to emit archive-dump.json and 14-section ARCHIVE-DUMP.md, (5) extracting the 3 hidden Roblox+ themes, removing 5 injected R+ nodes & 68 dead scripts, restoring both 'Robux' nav links, and applying the 4-tier image fallback (Wayback 2019 exact hashes -> verified Place icons -> real Roblox avatar headshots -> deterministic MD5 SVG placeholders), and (6) writing restored-2019.html."
+        }
+      ]
+    },
+    {
+      "title": "Deep Asset Recovery & Cached 2019 Assets",
+      "purpose": "How scripts/recover-deep.mjs and assets/recovery-manifest.json recovered authentic 2019 fonts, Wayback thumbnails, Roblox avatars, game icons, and CSS/image sprites for offline playback.",
+      "parent": "2019 Roblox Home DOM Restoration",
+      "page_notes": [
+        {
+          "content": "Document the asset archaeology in scripts/recover-deep.mjs and assets/: 10 authentic 2019 GothamSSm WOFF/TTF font files wired into assets/css/base-gotham.css, 4 localized 2019 CSS bundles (base-gotham.css, leanbase.css, page-home.css, microfrontends-2019.css), 9 authentic 2019 Wayback Machine exact-hash thumbnails, 8 verified classic Place icons, 36 real Roblox user avatar headshots, 42/42 resolved Username->UserId mappings, and local images.rbxcdn.com UI sprites in assets/img/."
+        }
+      ]
+    },
+    {
+      "title": "Hidden Roblox+ Themes & Offline Interactivity",
+      "purpose": "Client-side restoration of 2019 UI behavior in assets/js/restored-2019.js and the extracted hidden Roblox+ themes and artwork in themes/.",
+      "parent": "2019 Roblox Home DOM Restoration",
+      "page_notes": [
+        {
+          "content": "Detail the 3 extracted hidden themes preserved from ORIGINAL.html (themes/obc-theme-v2.css + obc-bg.jpg, themes/easter-theme-v2.css + authentic Roblox+ GitHub EasterBackground.png / EasterBar.png / EasterIcons.svg, themes/darkblox-theme.css), the opt-in Roblox+ 2019 UI mode (themes/rplus/rplus-ui.css, icon_32x32.png, navicon.png), the Rockefeller Street '1273' rainbow Easter egg, universal navbar search dropdown, notification bell popover, and the interactive 2019 bottom-right Chat dock (search filtering, opening DM/group dialogs, reading preserved messages, and sending simulated outbound replies)."
         }
       ]
     },
     {
       "title": "Time Machine: Reconstructed 2017-2018 Pages",
-      "purpose": "Overview of the 2017-2018 Time Machine hub (restored-pages/) reconstructed from verbatim Ctrl+A Google Activity search pastes, linking to child pages for the generator and individual pages.",
+      "purpose": "Overview of the 2017-2018 Time Machine (restored-pages/index.html) that resurrects 6 historical Roblox pages from verbatim Ctrl+A webpage text accidentally pasted into Google Search during 2017-2018.",
       "page_notes": [
         {
-          "content": ""
+          "content": "Explain the hilarious 'Ctrl+A Google Search Archaeology' discovery: during 2017-2018, young wikiepeidia repeatedly hit Ctrl+A, Ctrl+C on live Roblox pages and pasted thousands of characters straight into the Google Search box, accidentally preserving complete textual snapshots of vanished 2017-2018 Roblox pages inside Google MyActivity.html. Summarize all 7 cards in the Time Machine hub (6 reconstructed 2017-2018 pages + restored 2019 Home)."
         }
       ]
     },
     {
       "title": "Page Reconstruction Engine (build-reconstructed-pages.mjs)",
-      "purpose": "How scripts/build-reconstructed-pages.mjs builds theme-compatible offline HTML pages using cached 2019 CSS, deterministic SVG avatar/tile generators, and assets/thumbs/reconstructed/manifest.json.",
+      "purpose": "Technical walkthrough of scripts/build-reconstructed-pages.mjs and assets/thumbs/reconstructed/manifest.json for generating theme-compatible offline 2017-2018 Roblox HTML pages.",
       "parent": "Time Machine: Reconstructed 2017-2018 Pages",
       "page_notes": [
         {
-          "content": ""
+          "content": "Document how scripts/build-reconstructed-pages.mjs shares the cached 2019 CSS/GothamSSm fonts and Roblox+ theme switcher across all reconstructed pages, resolves 40+ cached 2017 user avatars, 12+ classic game icons, 768x432 hero banners (Bee Swarm Simulator & Mining Simulator), and 3 authentic Bee Swarm Honey Badges (1M, 10M, 100M) from assets/thumbs/reconstructed/manifest.json, falls back to deterministic SVG generators, and embeds verbatim Ctrl+A source inspection drawers."
         }
       ]
     },
     {
-      "title": "Reconstructed Historical Pages (restored-pages/)",
-      "purpose": "Catalog of the 6 reconstructed 2017-2018 Roblox pages (Promocodes, SFS Flight Simulator, OBC Redeem with DOSarrest 502 toggle, Friends Haitian Creole, Bee Swarm Simulator, Mining Simulator) and their interactive features.",
+      "title": "2017 Reconstructed Pages: Promo Codes, SFS, OBC & Haitian Creole",
+      "purpose": "Detailed showcase of the four reconstructed 2017 pages in restored-pages/, combining their authentic childhood/historical quirks with their interactive offline UI controls.",
       "parent": "Time Machine: Reconstructed 2017-2018 Pages",
       "page_notes": [
         {
-          "content": ""
+          "content": "Cover all four 2017 pages in rich detail: (1) 2017-07-09-promocodes.html — trying fake code '66555667676' during the Roblox Forum era with a live-searchable 182-friend Chat & Party dock (including kio00087 In Game); (2) 2017-07-10-sfs-flight-simulator.html — SFS Flight Simulator v2.7.9 reconstructed from an Inspect Element <meta> paste; (3) 2017-08-29-obc-redeem.html — Outrageous Builders Club Annual ($129.95, Renews 8/29/2018) vs Lifetime ('Renews: Never!') toggle plus an authentic DOSarrest 502 Bad Gateway outage toggle; and (4) 2017-12-05-friends-haitian.html — the Friends/Following page accidentally translated to Haitian Creole ('Zanmi mwen yo', 'Jwèt') with 18 Following avatars and a live Haitian Creole <-> English toggle."
         }
       ]
     },
     {
-      "title": "Forensic Archive & Data Inspector",
-      "purpose": "Overview of the forensic excavation datasets spanning 2015-2026 and the browser-based inspection tools (archive.html, metadata.html), linking to child pages for the UI and datasets.",
+      "title": "2018 Reconstructed Pages: Bee Swarm & Mining Simulator",
+      "purpose": "Detailed showcase of the two reconstructed 2018 simulator-era pages in restored-pages/ (May 16, 2018 Bee Swarm Simulator and July 3, 2018 Mining Simulator).",
+      "parent": "Time Machine: Reconstructed 2017-2018 Pages",
       "page_notes": [
         {
-          "content": ""
+          "content": "Highlight both 2018 time capsules: (1) 2018-05-16-bee-swarm-simulator.html — Tabby Bee release week snapshot (9,986 playing, 70M+ visits, wikiepeidia: <13, 3 authentic Honey Badges, Adopt Me sitting at just 3,602 playing in Recommended), complete with About/Store tabs, Play launcher modal, and raw Ctrl+A drawer; and (2) 2018-07-03-mining-simulator.html — logged-out 22,151 playing / 179M+ visits / 1M+ favorites snapshot with a bilingual English <-> Vietnamese Chrome-Translate toggle ('Trình mô phỏng khai phá')."
         }
       ]
     },
     {
-      "title": "Archive Inspector UI (archive.html) & Offline Metadata (metadata.html)",
-      "purpose": "Client-side architecture of archive.html (async JSON loading, KPI grid, 9 interactive tabs, global search, JSON export) and how scripts/embed-metadata.mjs bundles all JSON datasets into standalone metadata.html.",
-      "parent": "Forensic Archive & Data Inspector",
+      "title": "Archive Inspector & Offline Metadata Tools",
+      "purpose": "Overview of the two interactive browser interfaces (archive.html and standalone metadata.html) for searching, filtering, and exporting all 2015-2026 forensic datasets.",
       "page_notes": [
         {
-          "content": ""
+          "content": "Contrast archive.html (curated 9-tab forensic dashboard served via HTTP) with metadata.html (single-file zero-network raw dataset explorer that works offline even via file:// or offline browser context) and link to both child pages."
         }
       ]
     },
     {
-      "title": "Core Forensic Datasets (archive-dump.json & ARCHIVE-DUMP.md)",
-      "purpose": "Schema and contents of archive-dump.json and ARCHIVE-DUMP.md: account telemetry, 2019 environmentUrls microservices, social graphs, visible/ng-hide chats, game sections, hidden Place IDs, and VIP server links.",
-      "parent": "Forensic Archive & Data Inspector",
+      "title": "Archive Inspector Dashboard (archive.html)",
+      "purpose": "Frontend architecture and feature breakdown of archive.html: async dataset loading, KPI cards, global search, copy/export utilities, and all 9 interactive forensic tabs.",
+      "parent": "Archive Inspector & Offline Metadata Tools",
       "page_notes": [
         {
-          "content": ""
+          "content": "Document the 9 tabs in archive.html (Overview, Chats with unread/group/personal/link filters, Users & Friends, Games & Hidden Place IDs, Hidden DOM & 2019 APIs, Deep Forensics 2015-2026 with audio archive + cross-source pre-2022 IDs, Full History Log with year/action/Hide Redacted filters across 1,451 entries, YouTube/Twitch/Web Archive with Wayback/IA mirror & game filters, and Creator & Dev Forensics with @wikiepeidia's portfolio, 105 OpenAI dev conversations, and 265 pre-2022 Studio soundboard IDs)."
         }
       ]
     },
     {
-      "title": "Deep Forensics, Timeline & Audio Archive",
-      "purpose": "Multi-account 2015-2026 Google MyActivity logs in assets/deep-forensics-2017-2019.json and assets/roblox-timeline-full.json, creator portfolio and media extras in assets/roblox-media-extras.json, and the 50-track ROBLOX-AUDIO-ARCHIVE.md.",
-      "parent": "Forensic Archive & Data Inspector",
+      "title": "Standalone Offline Metadata Catalogue (metadata.html)",
+      "purpose": "How scripts/embed-metadata.mjs bundles archive-dump.json and every JSON file under assets/ into a self-contained, offline-searchable metadata.html explorer.",
+      "parent": "Archive Inspector & Offline Metadata Tools",
       "page_notes": [
         {
-          "content": ""
+          "content": "Explain how scripts/embed-metadata.mjs reads archive-dump.json and recursively embeds all assets/**/*.json files into a <script id='datasets' type='application/json'> block inside metadata.html, enabling full offline collection switching, path/value searching, pagination (40 records/page), and exact byte-level data parity verified by both unit and offline Playwright tests."
         }
       ]
     },
     {
-      "title": "Testing & Quality Assurance",
-      "purpose": "Overview of automated verification covering dataset integrity, binary asset validation, PII/banned-term redaction, and Playwright browser end-to-end tests.",
+      "title": "Testing, Forensic Integrity & Playwright E2E Suite",
+      "purpose": "Automated verification architecture in tests/archive.test.mjs (8 Node unit/privacy tests) and tests/e2e.spec.mjs (10 Playwright browser E2E tests).",
       "page_notes": [
         {
-          "content": ""
+          "content": "Detail both test suites: tests/archive.test.mjs verifies metadata.html dataset parity, ORIGINAL.html 520,916-byte immutability, zero chrome-extension:// leaks and restored 'Robux' nav links in restored-2019.html, all 10 GothamSSm fonts, PNG/JPEG magic bytes for Roblox+ themes, 42/42 resolved user IDs, 1,451 timeline entries (368 redacted), 50 audio files including 1040456848 and 5401700046, creator portfolio & OpenAI counts, structural privacy/moderation regexes (zero emails, local paths, exploit thumbnails, or post-2022 bypassed IDs), and all 7 Time Machine pages. tests/e2e.spec.mjs runs 10 real Chromium tests covering offline metadata browsing, 2019 Home themes/Easter eggs/chat dock, all /archive tabs/filters, and every 2017-2018 reconstructed page with zero console errors or broken images."
         }
       ]
     },
     {
-      "title": "Unit & Forensic Integrity Tests (tests/archive.test.mjs)",
-      "purpose": "Node.js test runner suite validating metadata.html dataset parity, ORIGINAL.html byte size, local HTML references, GothamSSm fonts, image magic bytes, timeline counts, and security redaction regexes.",
-      "parent": "Testing & Quality Assurance",
+      "title": "Archival Glossary & Lore Reference",
+      "purpose": "Quick-reference glossary of repository lore, Roblox platform terminology, and forensic reconstruction concepts with exact pointers to source files.",
       "page_notes": [
         {
-          "content": ""
-        }
-      ]
-    },
-    {
-      "title": "End-to-End Playwright Suite (tests/e2e.spec.mjs)",
-      "purpose": "Playwright browser tests validating zero console/HTTP errors, visible image loading, offline metadata browsing, theme/Easter-egg toggles, Archive Inspector tabs, and all 6 Time Machine pages.",
-      "parent": "Testing & Quality Assurance",
-      "page_notes": [
-        {
-          "content": ""
-        }
-      ]
-    },
-    {
-      "title": "Glossary",
-      "purpose": "Definitions of codebase-specific terms, Roblox platform jargon, forensic concepts, and abbreviations (e.g., Place ID, VIP Server Link, OBC, Roblox+, GothamSSm, ng-hide, DFP Targeting, DOSarrest, March 5 Blast, Time Machine) with code pointers.",
-      "page_notes": [
-        {
-          "content": ""
+          "content": "Define key terms and inside lore: add1ffa (April 4, 2019 accidental Roblox README.md commit), WEB1860, ORIGINAL.html, Place ID, VIP Server Link, March 5 Blast (25-friend Z->T spam of Place 2805203007), OBC / Non-BC, Roblox+ (jfbnmfgkohlfclfnplnlenbalpppohkm), GothamSSm, ng-hide, DFP Targeting, DOSarrest 502, Ctrl+A Reconstruction, Bypassed Audio (ID redacted), LEG & MiNi Anti parodies (1040456848), Natro/Zez Macros, and Roblox VNG."
         }
       ]
     }
