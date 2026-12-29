@@ -1,3 +1,5 @@
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/wikiepeidia/lol)
+
 # q and a
 WHAT IS THIS?
 this IS MY OLD REPO ABOUT MY TRASH FILE DELETER. FOR NEWER, CHECK https://github.com/wikiepeidia/clean-temporary-files-script
